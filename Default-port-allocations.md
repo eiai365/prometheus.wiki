@@ -584,7 +584,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9661 | [Hashpipe Exporter](https://github.com/david-macmahon/rb-hashpipe) |
 | 9662 | [PMS5003 Particulate Matter Sensor Exporter](https://github.com/mhansen/breathe) |
 | 9663 | [SAP NWRFC Exporter](https://github.com/ulranh/sapnwrfc_exporter) |
-| 9964 | [ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) |
+| 9664 | [Linux HA ClusterLabs exporter](https://github.com/ClusterLabs/ha_cluster_exporter) |
 | 9665 | [Senderscore Exporter](https://github.com/MauveSoftware/senderscore_exporter) |
 | 9666 | [Alertmanager Silences Exporter](https://github.com/FXinnovation/alertmanager-silences-exporter) |
 | 9667 | [SMTPD Exporter](https://github.com/xsteadfastx/smtpd_exporter) |
