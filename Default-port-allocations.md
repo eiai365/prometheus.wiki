@@ -593,6 +593,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9670 | [flare native metrics](https://github.com/Feeld/flare) |
 | 9671 | [AWS EC2 Spot Exporter](https://github.com/patcadelina/ec2-spot-exporter) |
 | 9672 | [AirControl CO2 Exporter](https://github.com/gebi/co2exporter) |
+| 9673 | [CO2 Monitor Exporter](https://github.com/markuslindenberg/co2monitor_exporter) |
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
