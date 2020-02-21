@@ -597,7 +597,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9674 | [Google Analytics Exporter](https://github.com/xplorfin/googleanalytics_exporter) |
 | 9675 | [Docker Swarm Exporter](https://github.com/tomcat-engineering/docker_swarm_exporter) |
 | 9676 | [Hetzner Traffic Exporter](https://github.com/UweOhse/hetzner-traffic-exporter) |
-| 9677 | AWS ECS Exporter (WIP @bevers222) |
+| 9677 | [AWS ECS Exporter](https://github.com/bevers222/ecs-exporter)|
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
