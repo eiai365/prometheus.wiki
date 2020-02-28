@@ -600,6 +600,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9677 | [AWS ECS Exporter](https://github.com/bevers222/ecs-exporter)|
 | 9678 | [IRCd user exporter](https://github.com/dgl/prometheus-ircd-user-exporter)
 | 9679 | [AWS Health Exporter (WIP)](https://github.com/vladvasiliu/aws-health-exporter-rs) |
+| 9680 | [SAP Host Exporter (WIP)](https://github.com/SUSE/sap_host_exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
