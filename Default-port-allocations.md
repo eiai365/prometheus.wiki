@@ -618,6 +618,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 8089 | [prom2teams](https://github.com/idealista/prom2teams) |
 | 8292 | [Phabricator webhook for Alertmanager](https://github.com/knyar/phalerts) |
 | 8404 | [HA Proxy (v2+)](https://www.haproxy.com/blog/haproxy-exposes-a-prometheus-metrics-endpoint/) |
+| 9042 | [rds_exporter](https://github.com/percona/rds_exporter) |
 | 9087 | [Telegram bot for Alertmanager](https://github.com/inCaller/prometheus_bot) |
 | 9097 | [JIRAlert](https://github.com/alin-sinpalean/jiralert) |
 | 9098 | Alert2Log |
