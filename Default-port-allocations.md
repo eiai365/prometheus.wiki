@@ -602,6 +602,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9679 | [AWS Health Exporter (WIP)](https://github.com/vladvasiliu/aws-health-exporter-rs) |
 | 9680 | [SAP Host Exporter (WIP)](https://github.com/SUSE/sap_host_exporter) |
 | 9681 | [MyFitnessPal Exporter](https://github.com/lausser/myfitnesspal_exporter) |
+| 9682 | [Powder Monkey](https://github.com/sapcc/powder-monkey) (WIP) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
