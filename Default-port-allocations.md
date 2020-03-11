@@ -605,6 +605,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9682 | [Powder Monkey](https://github.com/sapcc/powder-monkey) (WIP) |
 | 9683 | [Infiniband Exporter](https://github.com/guilbaults/infiniband-exporter) |
 | 9684 | [Kibana Standalone Exporter](https://github.com/chamilad/kibana-prometheus-exporter) (WIP) |
+| 9685 | [Eideticom](http://www.eideticom.com) NoLoad Metric Exporter (WIP) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
