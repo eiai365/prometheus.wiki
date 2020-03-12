@@ -607,6 +607,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9684 | [Kibana Standalone Exporter](https://github.com/chamilad/kibana-prometheus-exporter) (WIP) |
 | 9685 | [Eideticom](http://www.eideticom.com) NoLoad Metric Exporter (WIP) |
 | 9686 | [AWS EC2 Exporter](https://github.com/0x0I/aws_ec2_exporter) (WIP) |
+| 9687 | [Gitaly Blackbox Exporter](https://gitlab.com/gitlab-org/gitaly) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
