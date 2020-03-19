@@ -611,6 +611,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9688 | [BigBlueButton Exporter](https://github.com/baltuonis/prometheus-bigbluebutton-exporter) |
 | 9689 | [LAN Server Modbus Exporter](https://github.com/MarcusCalidus/lan-server-modbus) |
 | 9690 | [TCP Longterm Connection Exporter](https://github.com/culpinnis/tcp_established_exporter) |
+| 9691 | [Celery/Redis Exporter](https://github.com/ZeitOnline/celery_redis_prometheus) |
 
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
