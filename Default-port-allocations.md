@@ -613,7 +613,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9690 | [TCP Longterm Connection Exporter](https://github.com/culpinnis/tcp_established_exporter) |
 | 9691 | [Celery/Redis Exporter](https://github.com/ZeitOnline/celery_redis_prometheus) |
 | 9692 | [GCP GCE Exporter](https://github.com/0x0I/gcp-gce-exporter) (WIP) |
-
+| 9693 | [Sigma Air Manager Exporter](https://github.com/MarcusCalidus/sigma-air-manager-exporter) (WIP) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
