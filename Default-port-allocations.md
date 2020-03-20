@@ -606,12 +606,13 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9683 | [Infiniband Exporter](https://github.com/guilbaults/infiniband-exporter) |
 | 9684 | [Kibana Standalone Exporter](https://github.com/chamilad/kibana-prometheus-exporter) |
 | 9685 | [Eideticom](http://www.eideticom.com) NoLoad Metric Exporter (WIP) |
-| 9686 | [AWS EC2 Exporter](https://github.com/0x0I/aws_ec2_exporter) (WIP) |
+| 9686 | [AWS EC2 Exporter](https://github.com/0x0I/aws_ec2_exporter) |
 | 9687 | [Gitaly Blackbox Exporter](https://gitlab.com/gitlab-org/gitaly) |
 | 9688 | [BigBlueButton Exporter](https://github.com/baltuonis/prometheus-bigbluebutton-exporter) |
 | 9689 | [LAN Server Modbus Exporter](https://github.com/MarcusCalidus/lan-server-modbus) |
 | 9690 | [TCP Longterm Connection Exporter](https://github.com/culpinnis/tcp_established_exporter) |
 | 9691 | [Celery/Redis Exporter](https://github.com/ZeitOnline/celery_redis_prometheus) |
+| 9692 | [GCP GCE Exporter](https://github.com/0x0I/gcp-gce-exporter) (WIP) |
 
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
