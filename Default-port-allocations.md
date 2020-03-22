@@ -615,6 +615,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9692 | [GCP GCE Exporter](https://github.com/0x0I/gcp-gce-exporter) (WIP) |
 | 9693 | [Sigma Air Manager Exporter](https://github.com/MarcusCalidus/sigma-air-manager-exporter) (WIP) |
 | 9694 | [Per-User usage Exporter for Cisco XE LNSs](https://github.com/TheHolm/cisco-lns-promethius-exported) |
+| 9695 | [CIFS Exporter](https://github.com/shibumi/cifs-exporter) (WIP) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
