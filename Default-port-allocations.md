@@ -617,6 +617,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9694 | [Per-User usage Exporter for Cisco XE LNSs](https://github.com/TheHolm/cisco-lns-promethius-exported) |
 | 9695 | [CIFS Exporter](https://github.com/shibumi/cifs-exporter) (WIP) |
 | 9696 | [Jitsi Videobridge Exporter](https://github.com/slrz/jvb-exporter) (WIP) |
+| 9697 | [Tendermint Blockchain Exporter](https://github.com/dmitry-ee/tendermint-prometheus-exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
