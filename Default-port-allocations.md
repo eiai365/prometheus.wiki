@@ -618,6 +618,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9695 | [CIFS Exporter](https://github.com/shibumi/cifs-exporter) (WIP) |
 | 9696 | [Jitsi Videobridge Exporter](https://github.com/slrz/jvb-exporter) (WIP) |
 | 9697 | [Tendermint Blockchain Exporter](https://github.com/dmitry-ee/tendermint-prometheus-exporter) |
+| 9697 | [Tendermint Blockchain Exporter](https://github.com/dmitry-ee/tendermint-prometheus-exporter) |
+| 9698 | [Integrated Dell Remote Access Controller (iDRAC) Exporter](https://github.com/greenpau/idrac_exporter) (WIP) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
