@@ -621,7 +621,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9698 | [Integrated Dell Remote Access Controller (iDRAC) Exporter](https://github.com/greenpau/idrac_exporter) (WIP) |
 | 9699 | [Pyncette Exporter](https://github.com/tibordp/pyncette/blob/master/src/pyncette/prometheus.py) (WIP)
 | 9700 | [Jitsi Meet Exporter](https://github.com/xsteadfastx/jitsiexporter) | 
-
+| 9701 | [Workbook exporter](https://github.com/tobiasbp/workbook_exporter) |
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
