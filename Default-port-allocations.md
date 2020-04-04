@@ -4,13 +4,13 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 
 ## Core components starting at 9090
 
-| Port | Component |
-| ---- | --------  |
-| 9090 | Prometheus server |
-| 9091 | Pushgateway |
-| 9092 | UNALLOCATED (to avoid collision with Kafka) |
-| 9093 | Alertmanager |
-| 9094 | Alertmanager clustering |
+| Port | Protocol | Component |
+| ---- | -------- | --------- |
+| 9090 | http | Prometheus server |
+| 9091 | ? | Pushgateway |
+| 9092 | n/a | UNALLOCATED (to avoid collision with Kafka) |
+| 9093 | ? | Alertmanager |
+| 9094 | ? | Alertmanager clustering |
 
 ## Exporters starting at 9100
 
