@@ -625,6 +625,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9702 | [HomePlug PLC exporter](https://github.com/brandond/homeplug_exporter) |
 | 9703 | [Vircadia](https://github.com/kasenvr/project-athena) (WIP) |
 | 9704 | [Linux TC exporter](https://github.com/fbegyn/tc_exporter) (WIP) |
+| 9705 | [UPC Connect Box Exporter](https://github.com/mbugert/connectbox-prometheus) |
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
