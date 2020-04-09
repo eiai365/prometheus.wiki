@@ -628,7 +628,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9705 | [UPC Connect Box Exporter](https://github.com/mbugert/connectbox-prometheus) |
 | 9706 | [Postfix exporter](https://github.com/vinted/postfix-exporter) |
 | 9707 | [Radarr exporter](https://github.com/onedr0p/radarr-exporter) |
-| 9708 | (Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
+| 9708 | [Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
+| 9709 | [Lidarr exporter (WIP)](https://github.com/onedr0p) |
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
