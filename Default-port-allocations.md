@@ -608,7 +608,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9685 | [Eideticom](http://www.eideticom.com) NoLoad Metric Exporter (WIP) |
 | 9686 | [AWS EC2 Exporter](https://github.com/0x0I/aws_ec2_exporter) |
 | 9687 | [Gitaly Blackbox Exporter](https://gitlab.com/gitlab-org/gitaly) |
-| 9688 | [BigBlueButton Exporter](https://github.com/baltuonis/prometheus-bigbluebutton-exporter) |
+| 9688 | BigBlueButton Exporter: [Go](https://github.com/baltuonis/prometheus-bigbluebutton-exporter), [Python](https://github.com/greenstatic/bigbluebutton-exporter) |
 | 9689 | [LAN Server Modbus Exporter](https://github.com/MarcusCalidus/lan-server-modbus) |
 | 9690 | [TCP Longterm Connection Exporter](https://github.com/culpinnis/tcp_established_exporter) |
 | 9691 | [Celery/Redis Exporter](https://github.com/ZeitOnline/celery_redis_prometheus) |
