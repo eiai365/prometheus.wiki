@@ -631,6 +631,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9708 | [Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
 | 9709 | [Lidarr exporter (WIP)](https://github.com/onedr0p) |
 | 9710 | NIC saturation exporter [(WIP)](https://github.com/cdanis) |
+| 9711 | [Cloudflare Flan Scan report exporter](https://github.com/MauveSoftware/flan_exporter) |
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
