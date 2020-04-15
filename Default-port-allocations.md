@@ -634,7 +634,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9711 | [Cloudflare Flan Scan report exporter](https://github.com/MauveSoftware/flan_exporter) |
 | 9712 | [Siemens S7 PLC exporter](https://github.com/MarcusCalidus/s7-plc-exporter) |
 | 9713 | [GlusterFS Exporter](https://github.com/gluster/gluster-prometheus) (WIP) |
-| 9714 | [Fritzbox exporter](https://github.com/pkern/prometheus-fritzbox-exporter) |
+| 9714 | [Fritzbox exporter](https://github.com/pkern/prometheus-fritzbox-exporter) WIP |
+| 9715 | [TwinCAT ADS Web Service exporter](https://github.com/MarcusCalidus/twincat-ads-webservice-exporter) |
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
