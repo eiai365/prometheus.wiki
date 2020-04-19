@@ -637,6 +637,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9714 | [Fritzbox exporter](https://github.com/pkern/prometheus-fritzbox-exporter) |
 | 9715 | [TwinCAT ADS Web Service exporter](https://github.com/MarcusCalidus/twincat-ads-webservice-exporter) |
 | 9716 | [Signald webhook receiver](https://github.com/dgl/alertmanager-webhook-signald) | 
+| 9717 | [TPLink EasySmart Switch Exporter](https://github.com/thelastguardian/tplinkexporter) (WIP) | 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
