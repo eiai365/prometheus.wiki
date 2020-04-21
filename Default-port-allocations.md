@@ -633,7 +633,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9710 | NIC saturation exporter [(WIP)](https://github.com/cdanis) |
 | 9711 | [Cloudflare Flan Scan report exporter](https://github.com/MauveSoftware/flan_exporter) |
 | 9712 | [Siemens S7 PLC exporter](https://github.com/MarcusCalidus/s7-plc-exporter) |
-| 9713 | [GlusterFS Exporter](https://github.com/gluster/gluster-prometheus) (WIP) |
+| 9713 | [GlusterFS Exporter](https://github.com/gluster/gluster-prometheus) |
 | 9714 | [Fritzbox exporter](https://github.com/pkern/prometheus-fritzbox-exporter) |
 | 9715 | [TwinCAT ADS Web Service exporter](https://github.com/MarcusCalidus/twincat-ads-webservice-exporter) |
 | 9716 | [Signald webhook receiver](https://github.com/dgl/alertmanager-webhook-signald) | 
