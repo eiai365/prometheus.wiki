@@ -640,6 +640,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9717 | [TPLink EasySmart Switch Exporter](https://github.com/thelastguardian/tplinkexporter) (WIP) | 
 | 9718 | [Warp10 Exporter](https://github.com/centreon/warp10-sensision-exporter) | 
 | 9719 | [Pgpool-II Exporter](https://github.com/pengbo0328/pgpool2_exporter) (WIP) | 
+| 9720 | [Moodle DB Exporter](https://github.com/debugloop/moodledb_exporter) | 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
