@@ -643,6 +643,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9720 | [Moodle DB Exporter](https://github.com/debugloop/moodledb_exporter) | 
 | 9721 | StorageOS (WIP) |
 | 9722 | Miele Exporter (WIP by @gebn) |
+| 9723 | Akamai GTM RTS Exporter (WIP) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
