@@ -644,6 +644,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9721 | StorageOS (WIP) |
 | 9722 | [Miele Exporter](https://github.com/gebn/miele_exporter) (WIP) |
 | 9723 | Akamai GTM RTS Exporter (WIP) |
+| 9724 | [FreeSWITCH Exporter](https://github.com/znerol/prometheus-freeswitch-exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
