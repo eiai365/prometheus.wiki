@@ -48,7 +48,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9129 | [HAProxy Log exporter](http://git.cbaines.net/prometheus-haproxy-log-exporter/) |
 | 9130 | [UniFi Poller](https://github.com/unifi-poller/unifi-poller) and [UniFi exporter](https://github.com/mdlayher/unifi_exporter) |
 | 9131 | [Varnish exporter](https://github.com/jonnenauha/prometheus_varnish_exporter) |
-| 9132 | [EdgeMAX exporter](https://github.com/mdlayher/edgemax_exporter) |
+| 9132 | [EdgeMAX exporter (deprecated)](https://github.com/mdlayher/edgemax_exporter) |
 | 9133 | [Fritz!Box exporter](https://github.com/ndecker/fritzbox_exporter) |
 | 9134 | [ZFS exporter](https://github.com/eliothedeman/zfs_exporter) / [ZFS exporter (pdf)](https://github.com/pdf/zfs_exporter) |
 | 9135 | [rTorrent exporter](https://github.com/mdlayher/rtorrent_exporter) |
