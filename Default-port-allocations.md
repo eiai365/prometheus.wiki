@@ -647,6 +647,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9724 | [FreeSWITCH Exporter](https://github.com/znerol/prometheus-freeswitch-exporter) |
 | 9725 | [sunnyboy_exporter](https://github.com/roidelapluie/sunnyboy_exporter) |
 | 9726 | [Python RQ Exporter](https://github.com/mdawar/rq-exporter) |
+| 9727 | [CTDB Exporter](https://github.com/jf-guillou/ctdb-exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
