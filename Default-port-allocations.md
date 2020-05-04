@@ -649,6 +649,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9726 | [Python RQ Exporter](https://github.com/mdawar/rq-exporter) |
 | 9727 | [CTDB Exporter](https://github.com/jf-guillou/ctdb_exporter) |
 | 9728 | [NGINX-RTMP Exporter](https://github.com/mauricioabreu/nginx_rtmp_prometheus) |
+| 9729 | [libvirtd_exporter](https://git.cyberia.club/services/libvirtd_exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
