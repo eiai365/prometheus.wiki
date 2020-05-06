@@ -653,6 +653,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9730 | [lynis_exporter](https://github.com/MauveSoftware/lynis_exporter) |
 | 9731 | [Nebula MAM Exporter](https://github.com/nebulabroadcast/nebula-prometheus-exporter) |
 | 9732 | [iptables_exporter](https://github.com/ynsta/iptables_exporter) |
+| 9733 | [honeypot_exporter](WIP) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
