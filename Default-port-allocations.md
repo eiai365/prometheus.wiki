@@ -652,8 +652,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9729 | [libvirtd_exporter](https://git.cyberia.club/services/libvirtd_exporter) |
 | 9730 | [lynis_exporter](https://github.com/MauveSoftware/lynis_exporter) |
 | 9731 | [Nebula MAM Exporter](https://github.com/nebulabroadcast/nebula-prometheus-exporter) |
-| 9732 | [nftables_exporter](https://github.com/ynsta/nftables_exporter) |
-| 9733 | [honeypot_exporter](WIP) |
+| 9732 | [nftables_exporter](https://github.com/Intrinsec/nftables_exporter) |
+| 9733 | [honeypot_exporter](https://github.com/Intrinsec/honeypot_exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
