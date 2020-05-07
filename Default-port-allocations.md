@@ -654,6 +654,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9731 | [Nebula MAM Exporter](https://github.com/nebulabroadcast/nebula-prometheus-exporter) |
 | 9732 | [nftables_exporter](https://github.com/Intrinsec/nftables_exporter) |
 | 9733 | [honeypot_exporter](https://github.com/Intrinsec/honeypot_exporter) |
+| 9734 | [A10 Prometheus Exporter](https://github.com/a10networks/PrometheusExporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
