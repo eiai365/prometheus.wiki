@@ -656,6 +656,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9733 | [honeypot_exporter](https://github.com/Intrinsec/honeypot_exporter) |
 | 9734 | [A10-Networks Prometheus Exporter](https://github.com/a10networks/PrometheusExporter) |
 | 9735 | [WebWeaver](https://www.webweaver.de) |
+| 9736 | [MongoDB Query Exporter](https://github.com/patrick246/mongodb-query-exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
