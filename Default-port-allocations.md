@@ -659,7 +659,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9736 | [MongoDB Query Exporter](https://github.com/patrick246/mongodb-query-exporter) |
 | 9737 | [Folding@home Exporter](https://github.com/jtai/foldingathome_exporter) |
 | 9738 | [Processor Counter Monitor Exporter](https://github.com/opcm/pcm) |
-| 9739 | [Kafka Consumer Lag Monitoring](https://github.com/omarsmak/kafka-consumer-lag-monitoring)
+| 9739 | [Kafka Consumer Lag Monitoring](https://github.com/omarsmak/kafka-consumer-lag-monitoring) |
+| 9780 | [flightdeck](https://github.com/mdlayher/flightdeck) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
