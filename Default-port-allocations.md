@@ -71,7 +71,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9150 | [Memcached exporter](https://github.com/prometheus/memcached_exporter) |
 | 9151 | [Varnish Request exporter](https://github.com/stigsb/varnish_request_exporter) |
 | 9152 | [Command runner exporter](https://github.com/tomwilkie/prom-run) |
-| 9153 | [Mandrill Exporter](https://github.com/hypoport/mandrill-prometheus-exporter) |
+| 9153 | [CoreDNS](https://coredns.io/plugins/metrics/) |
 | 9154 | [Postfix Exporter](https://github.com/kumina/postfix_exporter) |
 | 9155 | [vSphere Graphite](https://github.com/cblomart/vsphere-graphite)|
 | 9156 | [WebDriver Exporter](https://github.com/mattbostock/webdriver_exporter) |
