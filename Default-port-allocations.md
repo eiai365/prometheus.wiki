@@ -50,7 +50,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9129 | [HAProxy Log exporter](http://git.cbaines.net/prometheus-haproxy-log-exporter/) |
 | 9130 | [UniFi Poller](https://github.com/unifi-poller/unifi-poller) and [UniFi exporter (archived, use UniFi Poller or SNMP instead)](https://github.com/mdlayher/unifi_exporter) |
 | 9131 | [Varnish exporter](https://github.com/jonnenauha/prometheus_varnish_exporter) |
-| 9132 | [EdgeMAX exporter (deprecated)](https://github.com/mdlayher/edgemax_exporter) |
+| 9132 | "FREE" |
 | 9133 | [Fritz!Box exporter](https://github.com/ndecker/fritzbox_exporter) |
 | 9134 | [ZFS exporter](https://github.com/eliothedeman/zfs_exporter) / [ZFS exporter (pdf)](https://github.com/pdf/zfs_exporter) |
 | 9135 | [rTorrent exporter](https://github.com/mdlayher/rtorrent_exporter) |
@@ -83,7 +83,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9162 | [apcupsd exporter](https://github.com/mdlayher/apcupsd_exporter) |
 | 9163 | [zgres exporter](https://github.com/jinty/zgres/blob/master/zgres/prometheus.py) |
 | 9164 | [s6_exporter](https://github.com/imgix/s6_exporter) |
-| 9165 | [lmsensors exporter](https://github.com/mdlayher/lmsensors_exporter) |
+| 9165 | "FREE" |
 | 9166 | [Dovecot exporter](https://github.com/kumina/dovecot_exporter) |
 | 9167 | [Unbound exporter](https://github.com/kumina/unbound_exporter) |
 | 9168 | [gitlab-monitor](https://gitlab.com/gitlab-org/gitlab-monitor/) |
@@ -313,7 +313,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9390 | [Kannel Exporter](https://github.com/apostvav/kannel_exporter) |
 | 9391 | [Concourse Prometheus Metrics](https://concourse.ci/metrics.html) |
 | 9392 | [Generic Command Line Output Exporter](https://github.com/MarioMartReq/generic-exporter) |
-| 9393 | [Arris exporter](https://github.com/mdlayher/arris_exporter) |
+| 9393 | "FREE" |
 | 9393 | [Alertmanager Github Webhook Receiver](https://github.com/m-lab/alertmanager-github-receiver) |
 | 9394 | [Ruby Prometheus Exporter](https://github.com/discourse/prometheus_exporter) |
 | 9395 | [LDAP Exporter](https://github.com/titisan/ldap_exporter) |
