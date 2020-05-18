@@ -2,6 +2,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
+If you do not have a public repository with working code, please do not allocate a port. If a project is work-in-progress/WIP, please wait until you are ready to share it with others.
+
 ## Core components starting at 9090
 
 | Port | Protocol | Component |
@@ -71,7 +73,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9152 | [Command runner exporter](https://github.com/tomwilkie/prom-run) |
 | 9153 | [Mandrill Exporter](https://github.com/hypoport/mandrill-prometheus-exporter) |
 | 9154 | [Postfix Exporter](https://github.com/kumina/postfix_exporter) |
-| 9155 | ~~[vSphere Exporter](https://github.com/brandonweeks/vsphere_exporter) (archived)~~ <br> [vSphere Graphite](https://github.com/cblomart/vsphere-graphite)|
+| 9155 | [vSphere Graphite](https://github.com/cblomart/vsphere-graphite)|
 | 9156 | [WebDriver Exporter](https://github.com/mattbostock/webdriver_exporter) |
 | 9157 | [IBM MQ exporter](https://github.com/ibm-messaging/mq-golang) |
 | 9158 | [Pingdom Exporter](https://github.com/strike-team/pingdom_exporter) |
@@ -99,7 +101,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9180 | [ScyllaDB exporter](https://github.com/scylladb/scylla) |
 | 9181 | [Openstack Ceilometer exporter](https://github.com/carlpett/openstack-ceilometer_exporter) |
 | 9182 | [WMI exporter](https://github.com/martinlindhe/wmi_exporter/) |
-| 9183 | [Openstack exporter](https://github.com/CanonicalLtd/prometheus-openstack-exporter) (WIP) |
+| 9183 | [Openstack exporter](https://github.com/CanonicalLtd/prometheus-openstack-exporter)  |
 | 9184 | [Twitch exporter](https://github.com/damoun/twitch_exporter) |
 | 9185 | [Kafka topic exporter](https://github.com/ogibayashi/kafka-topic-exporter) |
 | 9186 | [Cloud Foundry Firehose exporter](https://github.com/bosh-prometheus/firehose_exporter) |
@@ -144,7 +146,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9225 | [mailexporter](https://github.com/cherti/mailexporter) |
 | 9226 | [allas](https://github.com/johto/allas) |
 | 9227 | [proc_exporter](https://github.com/arnarg/proc_exporter) |
-| 9228 | [Flussonic exporter](https://github.com/vsperson/flussonic-exporter) (WIP) |
+| 9228 | [Flussonic exporter](https://github.com/vsperson/flussonic-exporter)  |
 | 9229 | [gitlab-workhorse](https://gitlab.com/gitlab-org/gitlab-workhorse) |
 | 9230 | [Network UPS Tools exporter](https://github.com/dominikh/go-nut/tree/master/cmd/nut_exporter) |
 | 9231 | [Solr exporter](https://github.com/noony/prometheus-solr-exporter) |
@@ -201,11 +203,11 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9281 | [Fastd Exporter](https://github.com/freifunk-darmstadt/fastd-exporter) |
 | 9282 | [FreeSWITCH Exporter](https://github.com/moises-silva/mod_prometheus) |
 | 9283 | [Ceph ceph-mgr "prometheus" plugin](https://github.com/ceph/ceph) |
-| 9284 | [Gobetween](https://github.com/yyyar/gobetween) (WIP) |
+| 9284 | [Gobetween](https://github.com/yyyar/gobetween)  |
 | 9285 | [Database exporter](https://github.com/Corundex/database_exporter) (oracle/postgres/mssql/mysql sql queries)x |
 | 9286 | [VDO Compression and deduplication exporter](https://github.com/pcuzner/vdo_exporter)  |
 | 9287 | [Ceph iSCSI Gateway Statistics](https://github.com/ceph/ceph-iscsi) |
-| 9288 | Intel NNPI exporter (WIP) |
+| 9288 | "FREE" |
 | 9289 | [Lovoo's IPMI Exporter](https://github.com/lovoo/ipmi_exporter) (to be run on the IPMI host itself) |
 | 9290 | [SoundCloud's IPMI Exporter](https://github.com/soundcloud/ipmi_exporter) (querying IPMI externally, blackbox-exporter style) |
 | 9291 | [IBM Z HMC Exporter](https://github.com/zhmcclient/zhmc-prometheus-exporter) |
@@ -251,7 +253,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9331 | [influx-spout Prometheus Metrics](https://github.com/jumptrading/influx-spout/) |
 | 9332 | [Network Exporter](https://github.com/Selfnet/prometheus-network-exporter) |
 | 9333 | [Vault PKI Exporter](https://github.com/aarnaud/vault-pki-exporter) |
-| 9334 | [Ejabberd exporter (WIP)](https://github.com/greizgh/ejabberd_exporter) |
+| 9334 | [Ejabberd exporter ](https://github.com/greizgh/ejabberd_exporter) |
 | 9335 | [nexsan exporter](https://github.com/yrro/nexsan-exporter)  |
 | 9336 | [Mediacom Internet Usage Exporter](https://github.com/jcollie/mediacom-internet-usage-exporter) |
 | 9337 | [mqttgateway](https://github.com/inuits/mqttgateway) |
@@ -273,40 +275,40 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9353 | [Ceph Exporter](https://github.com/vinted/ceph-exporter) |
 | 9354 | [Deluge Exporter](https://github.com/tobbez/deluge_exporter) |
 | 9355 | [Nightwatch.js Exporter](https://github.com/nmcclain/nightwatchjs_exporter) |
-| 9356 | [Pacemaker Exporter](https://github.com/mjtrangoni/pacemaker_exporter) (WIP) |
-| 9357 | [P1 Exporter](https://github.com/rgruyters/prometheus-p1-exporter) (WIP) |
-| 9358 | [Performance Counters Exporter](https://github.com/rgl/PerformanceCountersExporter) (WIP) |
+| 9356 | [Pacemaker Exporter](https://github.com/mjtrangoni/pacemaker_exporter)  |
+| 9357 | [P1 Exporter](https://github.com/rgruyters/prometheus-p1-exporter)  |
+| 9358 | [Performance Counters Exporter](https://github.com/rgl/PerformanceCountersExporter)  |
 | 9359 | [Sidekiq Prometheus](https://github.com/fastly/sidekiq-prometheus) |
-| 9360 | [PowerShell Exporter](https://github.com/rgl/PowerShellExporter) (WIP) |
+| 9360 | [PowerShell Exporter](https://github.com/rgl/PowerShellExporter)  |
 | 9361 | [Scaleway SD Exporter](https://github.com/scaleway/prometheus-scw-sd) |
 | 9362 | [Cisco Exporter](https://github.com/lwlcom/cisco_exporter) |
 | 9363 | [ClickHouse](https://github.com/ClickHouse/ClickHouse) |
 | 9364 | [Continent8 Exporter](https://github.com/shift/continent8_exporter) |
 | 9365 | [Cumulus Linux Exporter](https://github.com/tynany/cumulus_exporter) |
 | 9366 | [HAProxy Stick Table Exporter](https://github.com/sportradar/HAProxy-stick-tables-exporter) |
-| 9367 | [teamspeak3_exporter](https://gitea.lubiland.de/lub/teamspeak3_exporter) (WIP) |
+| 9367 | [teamspeak3_exporter](https://gitea.lubiland.de/lub/teamspeak3_exporter)  |
 | 9368 | [Ethereum Client Exporter](https://github.com/31z4/ethereum-prometheus-exporter) |
-| 9369 | [Prometheus PushProx](https://github.com/RobustPerception/PushProx) (WIP) |
+| 9369 | [Prometheus PushProx](https://github.com/RobustPerception/PushProx)  |
 | 9370 | [u-bmc](https://github.com/u-root/u-bmc) |
 | 9371 | [conntrack-stats-exporter](https://github.com/traum-ferienwohnungen/conntrack-stats-exporter) |
 | 9372 | [AppMetrics/Prometheus](https://github.com/AppMetrics/AppMetrics) |
 | 9373 | [GCP Service Discovery](https://github.com/m-lab/gcp-service-discovery) |
 | 9374 | ["Smokeping" prober"](https://github.com/SuperQ/smokeping_exporter) |
-| 9375 | [Particle Exporter](https://github.com/DazWilkin/particle-exporter) (WIP) |
+| 9375 | [Particle Exporter](https://github.com/DazWilkin/particle-exporter)  |
 | 9376 | [Falco](https://github.com/falcosecurity/falco) |
 | 9377 | [Cisco ACI Exporter](https://github.com/RavuAlHemio/prometheus_aci_exporter) |
 | 9378 | [etcd gRPC Proxy Exporter](https://github.com/coreos/etcd) |
 | 9379 | [etcd Exporter](https://github.com/coreos/etcd) |
 | 9380 | [MythTV Exporter](https://github.com/thknepper/mythtv_exporter) |
 | 9381 | [Kafka ZooKeeper Exporter](https://github.com/cloudflare/kafka_zookeeper_exporter) |
-| 9382 | [FRRouting Exporter (WIP)](https://github.com/snapserv/prometheus-frr-exporter) |
+| 9382 | [FRRouting Exporter ](https://github.com/snapserv/prometheus-frr-exporter) |
 | 9383 | [AWS Health Exporter](https://github.com/Jimdo/aws-health-exporter) |
 | 9384 | [AWS SQS Exporter](https://github.com/jmal98/sqs_exporter) |
 | 9385 | [apcupsdexporter](https://github.com/tynsh/apcupsdexporter) |
 | 9386 | [httpd-exporter](https://github.com/technicalguru/httpd-exporter) |
 | 9386 | [Tankerkönig API Exporter](https://github.com/lukasmalkmus/tankerkoenig_exporter) |
 | 9387 | [SABnzbd Exporter](https://github.com/msroest/sabnzbd_exporter) |
-| 9388 | [Linode Exporter](https://github.com/DazWilkin/linode-exporter) (WIP) |
+| 9388 | [Linode Exporter](https://github.com/DazWilkin/linode-exporter)  |
 | 9389 | [Scylla-Cluster-Tests Exporter](https://github.com/scylladb/scylla-cluster-tests/) |
 | 9390 | [Kannel Exporter](https://github.com/apostvav/kannel_exporter) |
 | 9391 | [Concourse Prometheus Metrics](https://concourse.ci/metrics.html) |
@@ -321,7 +323,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9399 | [Prometheus SQL Exporter](https://github.com/free/sql_exporter) |
 | 9400 | [RIPE Atlas Exporter](https://github.com/czerwonk/atlas_exporter) |
 | 9401 | [1-Wire Exporter](https://github.com/bugroger/onewire-exporter) |
-| 9402 | [Google Cloud Platform Exporter](https://github.com/DazWilkin/gcp-exporter) (WIP) |
+| 9402 | [Google Cloud Platform Exporter](https://github.com/DazWilkin/gcp-exporter)  |
 | 9403 | [Zerto Exporter](https://github.com/claranet/zerto-exporter) |
 | 9404 | [JMX Exporter](https://github.com/prometheus/jmx_exporter) |
 | 9405 | [Discourse Exporter](https://github.com/discourse/discourse-prometheus) |
@@ -340,7 +342,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9418 | [Gearman Exporter](https://github.com/bakins/gearman-exporter) |
 | 9419 | [RabbitMQ Exporter](https://github.com/kbudde/rabbitmq_exporter) |
 | 9420 | [Couchbase Exporter](https://github.com/brunopsoares/prometheus_couchbase_exporter) |
-| 9421 | [APIcast](https://github.com/3scale/apicast) ([WIP](https://github.com/3scale/apicast/pull/629)) |
+| 9421 | [APIcast](https://github.com/3scale/apicast) |
 | 9422 | [jolokia_exporter](https://github.com/scalify/jolokia_exporter) |
 | 9423 | [HP RAID Exporter](https://github.com/ProdriveTechnologies/hpraid_exporter) |
 | 9424 | [InfluxDB Stats Exporter](https://github.com/carlpett/influxdb_stats_exporter) |
@@ -358,7 +360,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9436 | [mikrotik-exporter](https://github.com/nshttpd/mikrotik-exporter) |
 | 9437 | [Dell EMC Isilon Exporter](https://github.com/paychex/prometheus-isilon-exporter) |
 | 9438 | [Dell EMC ECS Exporter](https://github.com/paychex/prometheus-emcecs-exporter) |
-| 9439 | [Bitcoind exporter](https://github.com/LePetitBloc/bitcoind-exporter) (WIP) |
+| 9439 | [Bitcoind exporter](https://github.com/LePetitBloc/bitcoind-exporter)  |
 | 9440 | [RavenDB Exporter](https://github.com/marcinbudny/ravendb_exporter) |
 | 9441 | [Nomad Exporter](https://github.com/pcarranza/nomad-exporter) |
 | 9442 | [Mcrouter Exporter](https://github.com/Dev25/mcrouter_exporter) |
@@ -368,7 +370,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9446 | [Orange Livebox DSL modem Exporter](https://github.com/jeanfabrice/livebox-exporter) |
 | 9447 | [Resque Exporter](https://github.com/kaorimatz/resque_exporter) |
 | 9448 | [EventStore Exporter](https://github.com/marcinbudny/eventstore_exporter) |
-| 9449 | [OMERO.server Exporter (WIP)](https://github.com/IDR/omero-prometheus-tools) |
+| 9449 | [OMERO.server Exporter ](https://github.com/IDR/omero-prometheus-tools) |
 | 9450 | [Habitat Exporter](https://github.com/chef/habitat_exporter) |
 | 9451 | [Reindexer Exporter](https://github.com/igtulm/reindexer_exporter) |
 | 9452 | [FreeBSD Jail Exporter](https://github.com/phyber/jail_exporter) |
@@ -376,14 +378,14 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9454 | [NVIDIA SMI Exporter](https://github.com/a0s/nvidia-smi-exporter) |
 | 9455 | [iptables Exporter](https://github.com/retailnext/iptables_exporter) |
 | 9456 | [AWS Lambda Exporter](https://github.com/mtanda/aws_lambda_exporter) |
-| 9457 | [Files Content Exporter](https://github.com/a0s/files-content-exporter) (WIP) |
+| 9457 | [Files Content Exporter](https://github.com/a0s/files-content-exporter)  |
 | 9458 | [Rocket.Chat Exporter](https://github.com/RocketChat/Rocket.Chat) |
 | 9459 | [Yarn Exporter](https://github.com/soloradish/yarn_exporter) |
 | 9460 | [HANA Exporter](https://github.com/jenningsloy318/hana_exporter) |
 | 9461 | [AWS Lambda read adapter](https://github.com/mtanda/aws_lambda_read_adapter) |
-| 9462 | [PHP OPcache Exporter](https://github.com/czhujer/php_opcache_exporter) (WIP) |
-| 9463 | [Virgin Media/Liberty Global Hub3 Exporter](https://github.com/welbymcroberts/hub3_exporter) [WIP] |
-| 9464 | [Opencensus-nodejs Prometheus Exporter](https://github.com/census-instrumentation/opencensus-node/) (WIP) |
+| 9462 | [PHP OPcache Exporter](https://github.com/czhujer/php_opcache_exporter)  |
+| 9463 | [Virgin Media/Liberty Global Hub3 Exporter](https://github.com/welbymcroberts/hub3_exporter) |
+| 9464 | [Opencensus-nodejs Prometheus Exporter](https://github.com/census-instrumentation/opencensus-node/)  |
 | 9465 | [Hetzner Cloud k8s Cloud Controller Manager](https://github.com/hetznercloud/hcloud-cloud-controller-manager) |
 | 9466 | [MQTT push gateway](https://github.com/Svedrin/mqtt-pushgateway) |
 | 9467 | [nginx-prometheus-shiny-exporter](https://github.com/serge-name/nginx-prometheus-shiny-exporter) |
@@ -395,8 +397,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9473 | [stellar-core-exporter](https://github.com/stellar/packages/blob/master/stellar-core-prometheus-exporter/stellar-core-prometheus-exporter.py) |
 | 9474 | [libvirtd_exporter](https://github.com/vexxhost/libvirtd_exporter) |
 | 9475 | [wgipamd](https://github.com/mdlayher/wgipam) |
-| 9476 | [Open Virtual Network (OVN) exporter |
-| 9477 | Rubrik Backup Exporter (coming soon) |
+| 9476 | "FREE" |
+| 9477 | "FREE" |
 | 9478 | [Sentinel exporter](https://github.com/sportradar/sentinel-exporter) |
 | 9479 | [Elasticbeat exporter](https://github.com/trustpilot/beat-exporter)  (filebeat, metricbeat, packetbeat, etc...)  |
 | 9480 | [Brigade exporter](https://github.com/slok/brigade-exporter) |
@@ -411,13 +413,13 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9489 | [Tezos node metrics exporter](https://github.com/ecadlabs/tezos_exporter) |
 | 9490 | [Exporter for Docker Libnetwork Plugin for OVN](https://github.com/ovnworks/docker-ovn-driver) |
 | 9491 | [Docker Container Stats exporter (`docker ps`)](https://github.com/MOZGIII/docker-ps-exporter) |
-| 9492 | [Azure Exporter (Monitor and Usage)](https://gitlab.com/gavinkflam/azure-exporter) (WIP) |
+| 9492 | [Azure Exporter (Monitor and Usage)](https://gitlab.com/gavinkflam/azure-exporter)  |
 | 9493 | [ProSAFE Exporter](https://github.com/dalance/prosafe_exporter) |
 | 9494 | [Kamailio Exporter](https://github.com/florentchauveau/kamailio_exporter) |
 | 9495 | [Ingestor Exporter](https://github.com/bosh-prometheus/ingestor_exporter) |
 | 9496 | [389ds/IPA Exporter](https://github.com/terrycain/389ds_exporter) |
-| 9497 | [ImmuDB exporter](https://github.com/codenotary/immudb) (WIP) |
-| 9498 | [tp-link HS110 exporter](https://github.com/misach/hs110-exporter.git) (WIP) |
+| 9497 | [ImmuDB exporter](https://github.com/codenotary/immudb)  |
+| 9498 | [tp-link HS110 exporter](https://github.com/misach/hs110-exporter.git)  |
 | 9499 | [Smartthings exporter](https://github.com/kadaan/smartthings_exporter) |
 | 9500 | [Cassandra exporter](https://github.com/zegelin/cassandra-exporter) |
 | 9501 | [HetznerCloud exporter](https://github.com/promhippie/hcloud_exporter) |
@@ -442,7 +444,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9520 | [Swift Health Exporter](https://github.com/sapcc/swift-health-exporter)|
 | 9521 | [Ruuvi exporter](https://github.com/joneskoo/ruuvi-prometheus) |
 | 9522 | [TFTP Exporter](https://github.com/adobe/prometheus_tftp_exporter) |
-| 9523 | 3CX Exporter (https://github.com/digineo/3cx_exporter/) |
+| 9523 | [3CX Exporter](https://github.com/digineo/3cx_exporter/) |
 | 9524 | [loki_exporter](https://github.com/ricoberger/loki_exporter) |
 | 9525 | [Alibaba Cloud Exporter](https://github.com/aylei/aliyun-exporter) |
 | 9526 | [kafka_lag_exporter](https://github.com/mbode/kafka_lag_exporter) |
@@ -458,7 +460,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9536 | [IPsec exporter](https://github.com/dennisstritzke/ipsec_exporter) |
 | 9537 | [CRI-O](https://github.com/kubernetes-sigs/cri-o) |
 | 9538 | [Bull Queue](https://github.com/UpHabit/bull_exporter) |
-| 9539 | LoraServer Gateways Exporter (WIP) |
+| 9539 | "FREE" |
 | 9540 | [EMQ exporter](https://github.com/nuvo/emq_exporter) |
 | 9541 | [smartmon_exporter](https://github.com/tobbez/smartmon_exporter) |
 | 9542 | [SakuraCloud exporter](https://github.com/sacloud/sakuracloud_exporter) |
@@ -473,8 +475,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9551 | [hostapd exporter](https://bitbucket.i2cat.net/scm/~miguel_catalan/hostapd_prometheus_exporter.git)
 | 9552 | [Alpine apk exporter](https://github.com/DerKnerd/apk-exporter)|
 | 9552 | [AWS Elastic Beanstalk Exporter](https://github.com/jeremietharaud/elasticbeanstalk-exporter)|
-| 9553 | [Apt exporter](https://github.com/DerKnerd/apt-exporter) WIP |
-| 9554 | [ACC Server Manager Exporter](https://github.com/grimsi/accservermanager-backend) WIP |
+| 9553 | [Apt exporter](https://github.com/DerKnerd/apt-exporter) |
+| 9554 | [ACC Server Manager Exporter](https://github.com/grimsi/accservermanager-backend) |
 | 9555 | [SONA exporter](https://wiki.onosproject.org/display/ONOS/SONA%3A+DC+Network+Virtualization)|
 | 9556 | [routinator exporter](https://github.com/NLnetLabs/routinator)|
 | 9557 | [mysql count exporter](https://github.com/errm/mysql_count_exporter) |
@@ -482,20 +484,20 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9559 | [ntp exporter](https://github.com/sapcc/ntp_exporter) |
 | 9560 | [SQL queries exporter](https://github.com/albertodonato/query-exporter) | 
 | 9561 | [qBittorrent exporter](https://github.com/fru1tstand/qbittorrent-exporter) | 
-| 9562 | [PTV xServer exporter](https://github.com/concrest/ptv-xserver-exporter) WIP |
+| 9562 | [PTV xServer exporter](https://github.com/concrest/ptv-xserver-exporter) |
 | 9563 | [Kibana exporter](https://github.com/vladvasiliu/kibana-prometheus-exporter-py) |
 | 9564 | [PurpleAir exporter](https://github.com/vlowe/purpleair_exporter) |
 | 9565 | [Bminer exporter](https://github.com/hashrabbit/prometheus-bminer-exporter) |
 | 9566 | [RabbitMQ CLI Consumer](https://github.com/corvus-ch/rabbitmq-cli-consumer) |
 | 9567 | [Alertsnitch](https://gitlab.com/yakshaving.art/alertsnitch) |
-| 9568 | [Dell PowerEdge IPMI exporter](https://github.com/CaptainVascular/poweredge_exporter) (WIP) |
+| 9568 | [Dell PowerEdge IPMI exporter](https://github.com/CaptainVascular/poweredge_exporter)  |
 | 9569 | [HVPA Controller](https://github.com/gardener/hvpa-controller) |
 | 9570 | [VPA Exporter](https://github.com/gardener/vpa-exporter) |
 | 9571 | [Helm Exporter](https://github.com/sstarcher/helm-exporter) |
 | 9572 | [ctld exporter](https://github.com/Gandi/ctld_exporter) |
-| 9573 | JKStatus Exporter (https://github.com/romulofagundes/jkstatus_exporter)|
+| 9573 | [JKStatus Exporter](https://github.com/romulofagundes/jkstatus_exporter)|
 | 9574 | [opentracker Exporter](https://github.com/sbruder/opentracker_exporter) |
-| 9575 | [PowerAdmin Server Monitor Exporter](https://github.com/FXinnovation/poweradmin_exporter) (WIP) |
+| 9575 | [PowerAdmin Server Monitor Exporter](https://github.com/FXinnovation/poweradmin_exporter)  |
 | 9576 | [ExaBGP Exporter](https://github.com/lusis/exabgp_exporter) |
 | 9577 | [Syslog-NG Exporter](https://github.com/brandond/syslog_ng_exporter) |
 | 9578 | [aria2 Exporter](https://github.com/sbruder/aria2_exporter) |
@@ -514,12 +516,12 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9591 | [SRCDS Exporter](https://github.com/991jo/srcds_exporter) |
 | 9592 | [GCP Quota Exporter](https://github.com/mintel/gcp-quota-exporter) |
 | 9593 | [Lighthouse Exporter](https://github.com/pkesc/prometheus_lighthouse_exporter) |
-| 9594 | [Plex Exporter](https://github.com/arnarg/plex_exporter) (WIP) |
-| 9595 | [Netio Exporter](https://github.com/tomsajan/netio-exporter) WIP  |
+| 9594 | [Plex Exporter](https://github.com/arnarg/plex_exporter)  |
+| 9595 | [Netio Exporter](https://github.com/tomsajan/netio-exporter) |
 | 9596 | [Azure Elastic SQL Exporter](https://github.com/benclapp/azure_elastic_sql_exporter) |
 | 9597 | [GitHub Vulnerability Alerts Exporter](https://github.com/ZeitOnline/github_vulnerability_exporter) |
 | 9598 | [Vector Logs & Metrics Router Exporter](https://github.com/timberio/vector) |
-| 9599 | [Pirograph Exporter (WIP)](https://github.com/marco-m/pirograph) |
+| 9599 | [Pirograph Exporter ](https://github.com/marco-m/pirograph) |
 | 9600 | [CircleCI Exporter](https://github.com/kronostechnologies/prometheus-exporter-circleci) |
 | 9601 | [MessageBird Exporter](https://github.com/roaldnefs/messagebird_exporter) |
 | 9602 | [Modbus Exporter](https://github.com/mxinden/modbus_exporter) |
@@ -532,38 +534,38 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9609 | [netapp exporter](https://github.com/jenningsloy318/netapp_exporter) |
 | 9610 | [kubernetes_exporter](https://github.com/shalb-docker/kubernetes_exporter) |
 | 9611 | [speedport_exporter](https://gitlab.com/chrko/speedport-exporter) |
-| 9612 | Opflex Exporter (WIP) |
-| 9613 | [Azure Health Exporter](https://github.com/FXinnovation/azure-health-exporter) (WIP) |
+| 9612 | "FREE" |
+| 9613 | [Azure Health Exporter](https://github.com/FXinnovation/azure-health-exporter)  |
 | 9614 | [NUT upsc Exporter](https://github.com/jzck/prometheus-upsc-exporter) |
 | 9615 | [Mellanox mlx5 Exporter](https://github.com/david-macmahon/prometheus-mlx5-exporter) |
 | 9616 | [Mailgun Exporter](https://github.com/missionlane/prometheus-mailgun-exporter) |
 | 9617 | [PI-Hole Exporter](https://github.com/eko/pihole-exporter) |
-| 9618 | [stellar-account-exporter](https://github.com/stellar/stellar-account-prometheus-exporter) (WIP) |
-| 9619 | [stellar-horizon-exporter](https://github.com/stellar/stellar-horizon-prometheus-exporter) (WIP) |
+| 9618 | [stellar-account-exporter](https://github.com/stellar/stellar-account-prometheus-exporter)  |
+| 9619 | [stellar-horizon-exporter](https://github.com/stellar/stellar-horizon-prometheus-exporter)  |
 | 9620 | [rundeck_exporter](https://github.com/phsmith/rundeck_exporter) |
 | 9621 | [OpenNebula exporter](https://github.com/jorisdevrede/one_exporter) |
-| 9622 | [BMC exporter](https://github.com/gebn/bmc_exporter) (WIP) |
+| 9622 | [BMC exporter](https://github.com/gebn/bmc_exporter)  |
 | 9623 | [TC4400 exporter](https://github.com/markuslindenberg/tc4400_exporter) |
-| 9624 | [Pact Broker Exporter](https://github.com/pperzyna/pactbroker_exporter) (WIP) |
-| 9625 | [Bareos Exporter](https://github.com/dreyau/bareos_exporter/) (WIP) |
-| 9626 | [hockeypuck](https://github.com/hockeypuck/hockeypuck) (WIP) @jetpackdanger |
-| 9627 | [Artifactory Exporter](https://github.com/mikejoh/artifactory-exporter) (WIP) |
+| 9624 | [Pact Broker Exporter](https://github.com/pperzyna/pactbroker_exporter)  |
+| 9625 | [Bareos Exporter](https://github.com/dreyau/bareos_exporter/)  |
+| 9626 | [hockeypuck](https://github.com/hockeypuck/hockeypuck) |
+| 9627 | [Artifactory Exporter](https://github.com/mikejoh/artifactory-exporter)  |
 | 9628 | [Solace PubSub+ Exporter](https://github.com/dabgmx/solace_exporter) |
 | 9629 | [Prometheus GitLab notifier](https://github.com/FUSAKLA/prometheus-gitlab-notifier) |
 | 9630 | [nftables exporter](https://github.com/Sheridan/nftables_exporter) |
 | 9631 | [A OP5 Monitor exporter](https://github.com/opsdis/monitor-exporter) |
-| 9632 | PerfSONAR Esmond Exporter (WIP) |
+| 9632 | "FREE" |
 | 9633 | [smartctl exporter](https://github.com/Sheridan/smartctl_exporter) |
 | 9634 | [Aerospike ttl exporter](https://github.com/Alb0t/aerospike-ttl-exporter) |
 | 9635 | [Fail2Ban Exporter](https://github.com/lfuelling/fail2ban-exporter) |
-| 9636 | FreeSWITCH Exporter (WIP) |
+| 9636 | "FREE" |
 | 9637 | [KubeVersion Exporter](https://github.com/ricoberger/kubeversion-exporter)
 | 9638 | [A Icinga2 exporter](https://github.com/opsdis/icinga2-exporter) |
-| 9639 | Arcsys Requests Exporter (WIP) |
+| 9639 | "FREE" |
 | 9640 | [Logstash Output Exporter](https://github.com/SpencerMalone/logstash-output-prometheus) |
-| 9641 | NetApp Cloud Volumes Exporter (WIP) |
+| 9641 | "FREE" |
 | 9642 | [Bugsnag Exporter](https://github.com/ZeitOnline/bugsnag_exporter) |
-| 9643 | [cuotos](https://github.com/cuotos) (WIP) |
+| 9643 | "FREE" |
 | 9644 | [Exporter for grouped process](https://github.com/k1LoW/grouped_process_exporter) |
 | 9645 | [Burp exporter](https://github.com/svalouch/burp_exporter) |
 | 9646 | [Locust Exporter](https://github.com/ContainerSolutions/locust_exporter) |
@@ -574,12 +576,12 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9651 | [Storj Exporter](https://github.com/anclrii/Storj-Exporter) |
 | 9652 | [Praefect Exporter](https://gitlab.com/gitlab-org/gitaly/tree/master/cmd/praefect) |
 | 9653 | [Jira Issues Exporter](https://github.com/ZeitOnline/jira_exporter) |
-| 9654 | [Gdnsd Exporter](WIP) |
-| 9655 | sas2ircu Exporter (WIP by czhujer) |
+| 9654 | "FREE" |
+| 9655 | "FREE" |
 | 9656 | [Matrix](https://github.com/matrix-org/synapse/blob/master/docs/metrics-howto.md) |
 | 9657 | [Krill exporter](https://github.com/NLnetLabs/krill) |
 | 9658 | [SAP Hana SQL Exporter](https://github.com/ulranh/hana_sql_exporter) |
-| 9659 | tcptraceroute exporter (WIP by @jeanfabrice) |
+| 9659 | "FREE" |
 | 9660 | [Kaiterra Laser Egg Exporter](https://github.com/mhansen/kaiterra_laser_egg_exporter) |
 | 9661 | [Hashpipe Exporter](https://github.com/david-macmahon/rb-hashpipe) |
 | 9662 | [PMS5003 Particulate Matter Sensor Exporter](https://github.com/mhansen/breathe) |
@@ -599,51 +601,51 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 | 9676 | [Hetzner Traffic Exporter](https://github.com/UweOhse/hetzner-traffic-exporter) |
 | 9677 | [AWS ECS Exporter](https://github.com/bevers222/ecs-exporter)|
 | 9678 | [IRCd user exporter](https://github.com/dgl/prometheus-ircd-user-exporter)
-| 9679 | [AWS Health Exporter (WIP)](https://github.com/vladvasiliu/aws-health-exporter-rs) |
+| 9679 | [AWS Health Exporter ](https://github.com/vladvasiliu/aws-health-exporter-rs) |
 | 9680 | [SAP Host Exporter](https://github.com/SUSE/sap_host_exporter) |
 | 9681 | [MyFitnessPal Exporter](https://github.com/lausser/myfitnesspal_exporter) |
-| 9682 | [Powder Monkey](https://github.com/sapcc/powder-monkey) (WIP) |
+| 9682 | [Powder Monkey](https://github.com/sapcc/powder-monkey)  |
 | 9683 | [Infiniband Exporter](https://github.com/guilbaults/infiniband-exporter) |
 | 9684 | [Kibana Standalone Exporter](https://github.com/chamilad/kibana-prometheus-exporter) |
-| 9685 | [Eideticom](http://www.eideticom.com) NoLoad Metric Exporter (WIP) |
+| 9685 | [Eideticom](http://www.eideticom.com) NoLoad Metric Exporter  |
 | 9686 | [AWS EC2 Exporter](https://github.com/0x0I/aws_ec2_exporter) |
 | 9687 | [Gitaly Blackbox Exporter](https://gitlab.com/gitlab-org/gitaly) |
 | 9688 | BigBlueButton Exporter: [Go](https://github.com/baltuonis/prometheus-bigbluebutton-exporter), [Python](https://github.com/greenstatic/bigbluebutton-exporter) |
 | 9689 | [LAN Server Modbus Exporter](https://github.com/MarcusCalidus/lan-server-modbus) |
 | 9690 | [TCP Longterm Connection Exporter](https://github.com/culpinnis/tcp_established_exporter) |
 | 9691 | [Celery/Redis Exporter](https://github.com/ZeitOnline/celery_redis_prometheus) |
-| 9692 | [GCP GCE Exporter](https://github.com/0x0I/gcp-gce-exporter) (WIP) |
+| 9692 | [GCP GCE Exporter](https://github.com/0x0I/gcp-gce-exporter)  |
 | 9693 | [Sigma Air Manager Exporter](https://github.com/MarcusCalidus/sigma-air-manager-exporter) |
 | 9694 | [Per-User usage Exporter for Cisco XE LNSs](https://github.com/TheHolm/cisco-lns-promethius-exported) |
-| 9695 | [CIFS Exporter](https://github.com/shibumi/cifs-exporter) (WIP) |
-| 9696 | [Jitsi Videobridge Exporter](https://github.com/slrz/jvb-exporter) (WIP) |
+| 9695 | [CIFS Exporter](https://github.com/shibumi/cifs-exporter)  |
+| 9696 | [Jitsi Videobridge Exporter](https://github.com/slrz/jvb-exporter)  |
 | 9697 | [Tendermint Blockchain Exporter](https://github.com/dmitry-ee/tendermint-prometheus-exporter) |
-| 9698 | [Integrated Dell Remote Access Controller (iDRAC) Exporter](https://github.com/greenpau/idrac_exporter) (WIP) |
-| 9699 | [Pyncette Exporter](https://github.com/tibordp/pyncette/blob/master/src/pyncette/prometheus.py) (WIP)
+| 9698 | [Integrated Dell Remote Access Controller (iDRAC) Exporter](https://github.com/greenpau/idrac_exporter)  |
+| 9699 | [Pyncette Exporter](https://github.com/tibordp/pyncette/blob/master/src/pyncette/prometheus.py) 
 | 9700 | [Jitsi Meet Exporter](https://github.com/xsteadfastx/jitsiexporter) | 
 | 9701 | [Workbook exporter](https://github.com/tobiasbp/workbook_exporter) |
 | 9702 | [HomePlug PLC exporter](https://github.com/brandond/homeplug_exporter) |
-| 9703 | [Vircadia](https://github.com/kasenvr/project-athena) (WIP) |
-| 9704 | [Linux TC exporter](https://github.com/fbegyn/tc_exporter) (WIP) |
+| 9703 | [Vircadia](https://github.com/kasenvr/project-athena)  |
+| 9704 | [Linux TC exporter](https://github.com/fbegyn/tc_exporter)  |
 | 9705 | [UPC Connect Box Exporter](https://github.com/mbugert/connectbox-prometheus) |
 | 9706 | [Postfix exporter](https://github.com/vinted/postfix-exporter) |
 | 9707 | [Radarr exporter](https://github.com/onedr0p/radarr-exporter) |
 | 9708 | [Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
-| 9709 | [Lidarr exporter (WIP)](https://github.com/onedr0p) |
-| 9710 | NIC saturation exporter [(WIP)](https://github.com/cdanis) |
+| 9709 | "FREE" |
+| 9710 | "FREE" |
 | 9711 | [Cloudflare Flan Scan report exporter](https://github.com/MauveSoftware/flan_exporter) |
 | 9712 | [Siemens S7 PLC exporter](https://github.com/MarcusCalidus/s7-plc-exporter) |
 | 9713 | [GlusterFS Exporter](https://github.com/gluster/gluster-prometheus) |
 | 9714 | [Fritzbox exporter](https://github.com/pkern/prometheus-fritzbox-exporter) |
 | 9715 | [TwinCAT ADS Web Service exporter](https://github.com/MarcusCalidus/twincat-ads-webservice-exporter) |
 | 9716 | [Signald webhook receiver](https://github.com/dgl/alertmanager-webhook-signald) | 
-| 9717 | [TPLink EasySmart Switch Exporter](https://github.com/thelastguardian/tplinkexporter) (WIP) | 
+| 9717 | [TPLink EasySmart Switch Exporter](https://github.com/thelastguardian/tplinkexporter)  | 
 | 9718 | [Warp10 Exporter](https://github.com/centreon/warp10-sensision-exporter) | 
-| 9719 | [Pgpool-II Exporter](https://github.com/pengbo0328/pgpool2_exporter) (WIP) | 
+| 9719 | [Pgpool-II Exporter](https://github.com/pengbo0328/pgpool2_exporter)  | 
 | 9720 | [Moodle DB Exporter](https://github.com/debugloop/moodledb_exporter) | 
-| 9721 | StorageOS (WIP) |
-| 9722 | [Miele Exporter](https://github.com/gebn/miele_exporter) (WIP) |
-| 9723 | Akamai GTM RTS Exporter (WIP) |
+| 9721 | "FREE" |
+| 9722 | [Miele Exporter](https://github.com/gebn/miele_exporter)  |
+| 9723 | "FREE" |
 | 9724 | [FreeSWITCH Exporter](https://github.com/znerol/prometheus-freeswitch-exporter) |
 | 9725 | [sunnyboy_exporter](https://github.com/roidelapluie/sunnyboy_exporter) |
 | 9726 | [Python RQ Exporter](https://github.com/mdawar/rq-exporter) |
@@ -665,6 +667,8 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
+If you do not have a public repository with working code, please do not allocate a port. If a project is work-in-progress/WIP, please wait until you are ready to share it with others.
+
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
 
 ## Exporters outside of the standard port ranges:
@@ -682,10 +686,8 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 9042 | [rds_exporter](https://github.com/percona/rds_exporter) |
 | 9087 | [Telegram bot for Alertmanager](https://github.com/inCaller/prometheus_bot) |
 | 9097 | [JIRAlert](https://github.com/alin-sinpalean/jiralert) |
-| 9098 | Alert2Log |
 | 9099 | [SNMP Trapper](https://github.com/chrusty/prometheus_webhook_snmptrapper) |
 | 9100 <br/> 9... | **_see standard port range above!_** |
-| 9876 | Sachet |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | 9547 | [Kea Exporter](https://github.com/mweinelt/kea-exporter) |
 | 9665 | [Juniper Junos Exporter](https://github.com/lampwins/junos_exporter) |
