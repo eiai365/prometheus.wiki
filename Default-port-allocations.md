@@ -468,7 +468,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9544 | [pgio exporter](https://gitlab.com/ongresinc/pgio) |
 | 9545 | [HP iLo4 Exporter](https://github.com/MauveSoftware/ilo4_exporter) |
 | 9546 | [pwrstat-exporter](https://github.com/ksanislo/pwrstat-exporter) |
-| 9547 | [Patroni exporter](https://github.com/Showmax/patroni-exporter) |
+| 9547 | [Patroni exporter](https://github.com/Showmax/patroni-exporter) / [Kea Exporter](https://github.com/mweinelt/kea-exporter) |
 | 9548 | [trafficserver exporter](https://github.com/poblahblahblah/trafficserver_exporter) |
 | 9549 | [raspberry exporter](https://github.com/DerKnerd/raspberry-exporter) |
 | 9550 | [rtl_433 exporter](https://github.com/mhansen/rtl_433_prometheus) |
@@ -587,7 +587,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9662 | [PMS5003 Particulate Matter Sensor Exporter](https://github.com/mhansen/breathe) |
 | 9663 | [SAP NWRFC Exporter](https://github.com/ulranh/sapnwrfc_exporter) |
 | 9664 | [Linux HA ClusterLabs exporter](https://github.com/ClusterLabs/ha_cluster_exporter) |
-| 9665 | [Senderscore Exporter](https://github.com/MauveSoftware/senderscore_exporter) |
+| 9665 | [Senderscore Exporter](https://github.com/MauveSoftware/senderscore_exporter) / [Juniper Junos Exporter](https://github.com/lampwins/junos_exporter) |
 | 9666 | [Alertmanager Silences Exporter](https://github.com/FXinnovation/alertmanager-silences-exporter) |
 | 9667 | [SMTPD Exporter](https://github.com/xsteadfastx/smtpd_exporter) |
 | 9668 | [hanadb_exporter](https://github.com/SUSE/hanadb_exporter) |
@@ -664,6 +664,16 @@ If you do not have a public repository with working code, please do not allocate
 | 9739 | [Kafka Consumer Lag Monitoring](https://github.com/omarsmak/kafka-consumer-lag-monitoring) |
 | 9740 | [flightdeck](https://github.com/mdlayher/flightdeck) |
 | 9741 | [IBM Spectrum Exporter](https://github.com/topine/ibm-spectrum-exporter) |
+| ... | "FREE" (pick a port in between here please) |
+| 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
+| 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
+| 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
+| 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
+| 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter)|
+| 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
+| 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
+| 9990 | [Wildfly Exporter](https://docs.wildfly.org/18/Admin_Guide.html#MicroProfile_Metrics_SmallRye) |
+| 9999 | [Exporter exporter](https://github.com/QubitProducts/exporter_exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
@@ -687,18 +697,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 9087 | [Telegram bot for Alertmanager](https://github.com/inCaller/prometheus_bot) |
 | 9097 | [JIRAlert](https://github.com/alin-sinpalean/jiralert) |
 | 9099 | [SNMP Trapper](https://github.com/chrusty/prometheus_webhook_snmptrapper) |
-| 9100 <br/> 9... | **_see standard port range above!_** |
-| 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
-| 9547 | [Kea Exporter](https://github.com/mweinelt/kea-exporter) |
-| 9665 | [Juniper Junos Exporter](https://github.com/lampwins/junos_exporter) |
-| 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
-| 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
-| 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
-| 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter)|
-| 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
-| 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
-| 9990 | [Wildfly Exporter](https://docs.wildfly.org/18/Admin_Guide.html#MicroProfile_Metrics_SmallRye) |
-| 9999 | [Exporter exporter](https://github.com/QubitProducts/exporter_exporter) |
+| 9100 - 9999 | **_see standard port range above!_** |
 | 16995 | [Storidge exporter](https://github.com/Storidge/cio-user-docs/blob/master/integrations/prometheus.md) |
 | 19091 | [Transmission Exporter](https://github.com/metalmatze/transmission-exporter) |
 | 19999 | [Netdata](https://github.com/firehol/netdata) |
