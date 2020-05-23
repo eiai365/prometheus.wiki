@@ -83,7 +83,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9162 | [apcupsd exporter](https://github.com/mdlayher/apcupsd_exporter) |
 | 9163 | [zgres exporter](https://github.com/jinty/zgres/blob/master/zgres/prometheus.py) |
 | 9164 | [s6_exporter](https://github.com/imgix/s6_exporter) |
-| 9165 | "FREE" |
+| 9165 | [AWS instance health exporter](https://github.com/bobtfish/aws-instance-health-exporter) |
 | 9166 | [Dovecot exporter](https://github.com/kumina/dovecot_exporter) |
 | 9167 | [Unbound exporter](https://github.com/kumina/unbound_exporter) |
 | 9168 | [gitlab-monitor](https://gitlab.com/gitlab-org/gitlab-monitor/) |
