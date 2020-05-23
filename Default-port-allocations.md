@@ -664,6 +664,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9739 | [Kafka Consumer Lag Monitoring](https://github.com/omarsmak/kafka-consumer-lag-monitoring) |
 | 9740 | [flightdeck](https://github.com/mdlayher/flightdeck) |
 | 9741 | [IBM Spectrum Exporter](https://github.com/topine/ibm-spectrum-exporter) |
+| 9742 | [Nature Remo E series Exporter](https://github.com/sorah/remo-e-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
