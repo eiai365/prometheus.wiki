@@ -459,7 +459,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9536 | [IPsec exporter](https://github.com/dennisstritzke/ipsec_exporter) |
 | 9537 | [CRI-O](https://github.com/kubernetes-sigs/cri-o) |
 | 9538 | [Bull Queue](https://github.com/UpHabit/bull_exporter) |
-| 9539 | WIP: Dedibox Exporter (FinweVI) |
+| 9539 | [Dedibox Exporter](https://github.com/FinweVI/dedibox-exporter) |
 | 9540 | [EMQ exporter](https://github.com/nuvo/emq_exporter) |
 | 9541 | [smartmon_exporter](https://github.com/tobbez/smartmon_exporter) |
 | 9542 | [SakuraCloud exporter](https://github.com/sacloud/sakuracloud_exporter) |
