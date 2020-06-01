@@ -100,7 +100,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9179 | [Shield exporter](https://github.com/bosh-prometheus/shield_exporter) |
 | 9180 | [ScyllaDB exporter](https://github.com/scylladb/scylla) |
 | 9181 | [Openstack Ceilometer exporter](https://github.com/carlpett/openstack-ceilometer_exporter) |
-| 9182 | [WMI exporter](https://github.com/martinlindhe/wmi_exporter/) |
+| 9182 | [Windows exporter](https://github.com/prometheus-community/windows_exporter/) _(Formerly wmi_exporter)_ |
 | 9183 | [Openstack exporter](https://github.com/CanonicalLtd/prometheus-openstack-exporter)  |
 | 9184 | [Twitch exporter](https://github.com/damoun/twitch_exporter) |
 | 9185 | [Kafka topic exporter](https://github.com/ogibayashi/kafka-topic-exporter) |
