@@ -669,6 +669,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9745 | [Cryptowat Exporter](https://github.com/nbarrientos/cryptowat_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
+| 9911 | [Skipper Exporter](https://opensource.zalando.com/skipper/operation/operation/#prometheus) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
