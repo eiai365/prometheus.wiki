@@ -562,7 +562,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9638 | [A Icinga2 exporter](https://github.com/opsdis/icinga2-exporter) |
 | 9639 | [Tinkerforge Brickd Exporter](https://github.com/vetinari/brickd_exporter) |
 | 9640 | [Logstash Output Exporter](https://github.com/SpencerMalone/logstash-output-prometheus) |
-| 9641 | "FREE" |
+| 9641 | [MQTT2Prometheus](https://github.com/hikhvar/mqtt2prometheus) |
 | 9642 | [Bugsnag Exporter](https://github.com/ZeitOnline/bugsnag_exporter) |
 | 9643 | "FREE" |
 | 9644 | [Exporter for grouped process](https://github.com/k1LoW/grouped_process_exporter) |
