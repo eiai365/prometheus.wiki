@@ -556,8 +556,8 @@ If you do not have a public repository with working code, please do not allocate
 | 9632 | [Belkin Wemo Insight exporter (WIP)](https://github.com/sbates130272/wemo-exporter) |
 | 9633 | [smartctl exporter](https://github.com/Sheridan/smartctl_exporter) |
 | 9634 | [Aerospike ttl exporter](https://github.com/Alb0t/aerospike-ttl-exporter) |
-| 9635 | [Fail2Ban Exporter](https://github.com/lfuelling/fail2ban-exporter) |
-| 9636 | "FREE" |
+| 9635 | [PuppetDB Exporter](https://github.com/camptocamp/prometheus-puppetdb-exporter) |
+| 9636 | [Fail2Ban Exporter](https://github.com/lfuelling/fail2ban-exporter) |
 | 9637 | [KubeVersion Exporter](https://github.com/ricoberger/kubeversion-exporter)
 | 9638 | [A Icinga2 exporter](https://github.com/opsdis/icinga2-exporter) |
 | 9639 | [Tinkerforge Brickd Exporter](https://github.com/vetinari/brickd_exporter) |
