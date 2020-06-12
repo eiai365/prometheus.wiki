@@ -630,7 +630,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9706 | [Postfix exporter](https://github.com/vinted/postfix-exporter) |
 | 9707 | [Radarr exporter](https://github.com/onedr0p/radarr-exporter) |
 | 9708 | [Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
-| 9709 | "FREE" |
+| 9709 | [float_exporter](https://github.com/tobiasbp/float_exporter) |
 | 9710 | [Fortigate exporter](https://github.com/bluecmd/fortigate_exporter) |
 | 9711 | [Cloudflare Flan Scan report exporter](https://github.com/MauveSoftware/flan_exporter) |
 | 9712 | [Siemens S7 PLC exporter](https://github.com/MarcusCalidus/s7-plc-exporter) |
