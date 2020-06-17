@@ -696,6 +696,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 8088 | [Fawkes](https://www.fawkesrobotics.org) |
 | 8089 | [prom2teams](https://github.com/idealista/prom2teams) |
 | 8292 | [Phabricator webhook for Alertmanager](https://github.com/knyar/phalerts) |
+| 8334 | [Bitcoin exporter](https://github.com/jvstein/bitcoin-prometheus-exporter/) |
 | 8404 | [HA Proxy (v2+)](https://www.haproxy.com/blog/haproxy-exposes-a-prometheus-metrics-endpoint/) |
 | 9042 | [rds_exporter](https://github.com/percona/rds_exporter) |
 | 9087 | [Telegram bot for Alertmanager](https://github.com/inCaller/prometheus_bot) |
