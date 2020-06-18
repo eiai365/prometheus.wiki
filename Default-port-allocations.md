@@ -2,7 +2,7 @@ See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
-If you do not have a public repository with working code, please do not allocate a port. If a project is work-in-progress/WIP, please wait until you are ready to share it with others.
+If you do not have a public repository with working code or you do not intend to immediately begin work on a project, please do not allocate a port.
 
 ## Core components starting at 9090
 
@@ -681,7 +681,7 @@ If you do not have a public repository with working code, please do not allocate
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
-If you do not have a public repository with working code, please do not allocate a port. If a project is work-in-progress/WIP, please wait until you are ready to share it with others.
+If you do not have a public repository with working code or you do not intend to immediately begin work on a project, please do not allocate a port.
 
 Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the last entry.
 
