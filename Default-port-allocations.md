@@ -644,7 +644,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9720 | [Moodle DB Exporter](https://github.com/debugloop/moodledb_exporter) | 
 | 9721 | "FREE" |
 | 9722 | [Miele Exporter](https://github.com/gebn/miele_exporter)  |
-| 9723 | "FREE" |
+| 9723 | [FEST](https://github.com/bluecmd/fest) frontend / proxy |
 | 9724 | [FreeSWITCH Exporter](https://github.com/znerol/prometheus-freeswitch-exporter) |
 | 9725 | [sunnyboy_exporter](https://github.com/roidelapluie/sunnyboy_exporter) |
 | 9726 | [Python RQ Exporter](https://github.com/mdawar/rq-exporter) |
