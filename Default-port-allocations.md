@@ -667,6 +667,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9743 | [GitLab CI Server Exporter](https://gitlab.com/rsrchboy/gitlab_ciserver_exporter) |
 | 9744 | [NSX-T Exporter](https://github.com/jk8s/nsxt_exporter) |
 | 9745 | [Cryptowat Exporter](https://github.com/nbarrientos/cryptowat_exporter) |
+| 9746 | [LDAP_exporter.py](https://github.com/CJosso/ldap_exporter.py) |
 | ... | "FREE" (pick a port in between here please) |
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
 | 9911 | [Skipper Exporter](https://opensource.zalando.com/skipper/operation/operation/#prometheus) |
