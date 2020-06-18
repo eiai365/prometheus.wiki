@@ -677,6 +677,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
 | 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
 | 9990 | [Wildfly Exporter](https://docs.wildfly.org/18/Admin_Guide.html#MicroProfile_Metrics_SmallRye) |
+| 9995 | [NUT Exporter (by HON95)](https://github.com/HON95/prometheus-nut-exporter) |
 | 9999 | [Exporter exporter](https://github.com/QubitProducts/exporter_exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
