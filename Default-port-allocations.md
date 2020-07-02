@@ -139,7 +139,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9218 | [promql-guard](https://github.com/kfdm/promql-guard) |
 | 9219 | [SSL Certificate exporter](https://github.com/ribbybibby/ssl_exporter) |
 | 9220 | [NetApp Trident exporter](https://github.com/NetApp/trident) |
-| 9221 | [Proxmox VE Exporter](https://github.com/znerol/prometheus-pve-exporter) |
+| 9221 | [Proxmox VE Exporter](https://github.com/prometheus-pve/prometheus-pve-exporter) |
 | 9222 | [AWS ECS exporter](https://github.com/slok/ecs-exporter) |
 | 9223 | [BladePSGI exporter](https://github.com/johto/BladePSGI_exporter) |
 | 9224 | [fluentd exporter](https://github.com/wyukawa/fluentd_exporter) |
