@@ -590,7 +590,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9665 | [Senderscore Exporter](https://github.com/MauveSoftware/senderscore_exporter) / [Juniper Junos Exporter](https://github.com/lampwins/junos_exporter) |
 | 9666 | [Alertmanager Silences Exporter](https://github.com/FXinnovation/alertmanager-silences-exporter) |
 | 9667 | [SMTPD Exporter](https://github.com/xsteadfastx/smtpd_exporter) |
-| 9668 | [hanadb_exporter](https://github.com/SUSE/hanadb_exporter) |
+| 9668 | [SUSE's SAP HANA Exporter](https://github.com/SUSE/hanadb_exporter) |
 | 9669 | [panopticon native metrics](https://github.com/Feeld/panopticon) |
 | 9670 | [flare native metrics](https://github.com/Feeld/flare) |
 | 9671 | [AWS EC2 Spot Exporter](https://github.com/patcadelina/ec2-spot-exporter) |
@@ -602,7 +602,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9677 | [AWS ECS Exporter](https://github.com/bevers222/ecs-exporter)|
 | 9678 | [IRCd user exporter](https://github.com/dgl/prometheus-ircd-user-exporter)
 | 9679 | [AWS Health Exporter ](https://github.com/vladvasiliu/aws-health-exporter-rs) |
-| 9680 | [SAP Host Exporter](https://github.com/SUSE/sap_host_exporter) |
+| 9680 | [SUSE's SAP Host Exporter](https://github.com/SUSE/sap_host_exporter) |
 | 9681 | [MyFitnessPal Exporter](https://github.com/lausser/myfitnesspal_exporter) |
 | 9682 | [Powder Monkey](https://github.com/sapcc/powder-monkey)  |
 | 9683 | [Infiniband Exporter](https://github.com/guilbaults/infiniband-exporter) |
