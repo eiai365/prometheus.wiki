@@ -397,7 +397,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9473 | [stellar-core-exporter](https://github.com/stellar/packages/blob/master/stellar-core-prometheus-exporter/stellar-core-prometheus-exporter.py) |
 | 9474 | [libvirtd_exporter](https://github.com/vexxhost/libvirtd_exporter) |
 | 9475 | [wgipamd](https://github.com/mdlayher/wgipam) |
-| 9476 | "FREE" |
+| 9476 | [OVN Metrics Exporter](https://github.com/ovn-org/ovn-kubernetes/) |
 | 9477 | "FREE" |
 | 9478 | [Sentinel exporter](https://github.com/sportradar/sentinel-exporter) |
 | 9479 | [Elasticbeat exporter](https://github.com/trustpilot/beat-exporter)  (filebeat, metricbeat, packetbeat, etc...)  |
