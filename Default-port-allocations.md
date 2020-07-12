@@ -313,7 +313,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9390 | [Kannel Exporter](https://github.com/apostvav/kannel_exporter) |
 | 9391 | [Concourse Prometheus Metrics](https://concourse.ci/metrics.html) |
 | 9392 | [Generic Command Line Output Exporter](https://github.com/MarioMartReq/generic-exporter) |
-| 9393 | "FREE" |
+| 9393 | [Patroni Exporter](https://github.com/ccakes/patroni_exporter) |
 | 9393 | [Alertmanager Github Webhook Receiver](https://github.com/m-lab/alertmanager-github-receiver) |
 | 9394 | [Ruby Prometheus Exporter](https://github.com/discourse/prometheus_exporter) |
 | 9395 | [LDAP Exporter](https://github.com/titisan/ldap_exporter) |
