@@ -398,7 +398,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9474 | [libvirtd_exporter](https://github.com/vexxhost/libvirtd_exporter) |
 | 9475 | [wgipamd](https://github.com/mdlayher/wgipam) |
 | 9476 | [OVN Metrics Exporter](https://github.com/ovn-org/ovn-kubernetes/) |
-| 9477 | "FREE" |
+| 9477 | [CSP Violation Report exporter](https://git.burwell.io/csp_exporter) |
 | 9478 | [Sentinel exporter](https://github.com/sportradar/sentinel-exporter) |
 | 9479 | [Elasticbeat exporter](https://github.com/trustpilot/beat-exporter)  (filebeat, metricbeat, packetbeat, etc...)  |
 | 9480 | [Brigade exporter](https://github.com/slok/brigade-exporter) |
