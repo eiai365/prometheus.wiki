@@ -576,7 +576,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9651 | [Storj Exporter](https://github.com/anclrii/Storj-Exporter) |
 | 9652 | [Praefect Exporter](https://gitlab.com/gitlab-org/gitaly/tree/master/cmd/praefect) |
 | 9653 | [Jira Issues Exporter](https://github.com/ZeitOnline/jira_exporter) |
-| 9654 | "FREE" |
+| 9654 | [Ansible Galaxy Exporter](https://github.com/mesaguy/galaxy-exporter) |
 | 9655 | [kube-netc Exporter](https://github.com/nirmata/kube-netc) |
 | 9656 | [Matrix](https://github.com/matrix-org/synapse/blob/master/docs/metrics-howto.md) |
 | 9657 | [Krill exporter](https://github.com/NLnetLabs/krill) |
