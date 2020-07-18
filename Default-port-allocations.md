@@ -665,6 +665,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9740 | [flightdeck](https://github.com/mdlayher/flightdeck) |
 | 9741 | [IBM Spectrum Exporter](https://github.com/topine/ibm-spectrum-exporter) |
 | 9742 | [transmission-exporter](https://github.com/dominikh/go-transmission/tree/master/cmd/transmission-exporter)
+| 9743 | [sma-exporter](https://github.com/dr0ps/sma_exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | ... | "FREE" (pick a port in between here please) |
