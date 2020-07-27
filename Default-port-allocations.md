@@ -690,6 +690,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | Port | Exporter |
 | ---- | -------- |
 | 3903 | [mtail](https://github.com/google/mtail) |
+| 5555 | [prometheus-jdbc-exporter](https://github.com/sysco-middleware/prometheus-jdbc-exporter), any Java DB driver |
 | 7300 | [MidoNet agent](https://github.com/midonet/midonet) |
 | 8080 | [cAdvisor (Container Advisor)](https://github.com/google/cadvisor) / [Traefik](https://docs.traefik.io/observability/metrics/prometheus/) |
 | 8082 | [trickster](https://github.com/Comcast/trickster) |
