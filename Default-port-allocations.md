@@ -631,7 +631,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9706 | [Postfix exporter](https://github.com/vinted/postfix-exporter) |
 | 9707 | [Radarr exporter](https://github.com/onedr0p/radarr-exporter) |
 | 9708 | [Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
-| 9709 | "FREE" |
+| 9709 | [Hadoop HDFS FSImage Exporter](https://github.com/marcelmay/hadoop-hdfs-fsimage-exporter) |
 | 9710 | [nut-exporter](https://github.com/twiedenbein/prometheus-nut-exporter) |
 | 9711 | [Cloudflare Flan Scan report exporter](https://github.com/MauveSoftware/flan_exporter) |
 | 9712 | [Siemens S7 PLC exporter](https://github.com/MarcusCalidus/s7-plc-exporter) |
