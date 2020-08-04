@@ -565,7 +565,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9640 | [Logstash Output Exporter](https://github.com/SpencerMalone/logstash-output-prometheus) |
 | 9641 | [CoTURN exporter](https://github.com/coturn/coturn) |
 | 9642 | [Bugsnag Exporter](https://github.com/ZeitOnline/bugsnag_exporter) |
-| 9643 | "FREE" |
+| 9643 | [Cisco ACI exporter](https://github.com/opsdis/aci-exporter) |
 | 9644 | [Exporter for grouped process](https://github.com/k1LoW/grouped_process_exporter) |
 | 9645 | [Burp exporter](https://github.com/svalouch/burp_exporter) |
 | 9646 | [Locust Exporter](https://github.com/ContainerSolutions/locust_exporter) |
