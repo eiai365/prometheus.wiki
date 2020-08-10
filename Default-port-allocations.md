@@ -274,7 +274,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9352 | [Nature Remo Exporter](https://github.com/kenfdev/remo-exporter) |
 | 9353 | [Ceph Exporter](https://github.com/vinted/ceph-exporter) |
 | 9354 | [Deluge Exporter](https://github.com/tobbez/deluge_exporter) |
-| 9355 | [Nightwatch.js Exporter](https://github.com/nmcclain/nightwatchjs_exporter) |
+| 9355 | [Nightwatch.js Exporter](https://github.com/nmcclain/nightwatchjs_exporter) / [Redis Sentinel Exporter](https://github.com/leominov/redis_sentinel_exporter) |
 | 9356 | [Pacemaker Exporter](https://github.com/mjtrangoni/pacemaker_exporter)  |
 | 9357 | [P1 Exporter](https://github.com/rgruyters/prometheus-p1-exporter)  |
 | 9358 | [Performance Counters Exporter](https://github.com/rgl/PerformanceCountersExporter)  |
