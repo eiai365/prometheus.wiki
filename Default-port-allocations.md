@@ -581,7 +581,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9656 | [Matrix](https://github.com/matrix-org/synapse/blob/master/docs/metrics-howto.md) |
 | 9657 | [Krill exporter](https://github.com/NLnetLabs/krill) |
 | 9658 | [SAP Hana SQL Exporter](https://github.com/ulranh/hana_sql_exporter) |
-| 9659 | "FREE" |
+| 9659 | [Absent Metrics Operator](https://github.com/sapcc/absent-metrics-operator)|
 | 9660 | [Kaiterra Laser Egg Exporter](https://github.com/mhansen/kaiterra_laser_egg_exporter) |
 | 9661 | [Hashpipe Exporter](https://github.com/david-macmahon/rb-hashpipe) |
 | 9662 | [PMS5003 Particulate Matter Sensor Exporter](https://github.com/mhansen/breathe) |
