@@ -668,6 +668,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9743 | [sma-exporter](https://github.com/dr0ps/sma_exporter)
 | 9744 | [Waveplus Radon Sensor Exporter](https://github.com/jeremybz/waveplus_exporter)
 | 9745 | [sma-inverter-exporter](https://github.com/dr0ps/sma_inverter_exporter)
+| 9746 | [supercronic](https://github.com/aptible/supercronic/)
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | ... | "FREE" (pick a port in between here please) |
