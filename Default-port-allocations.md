@@ -632,7 +632,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9707 | [Radarr exporter](https://github.com/onedr0p/radarr-exporter) |
 | 9708 | [Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
 | 9709 | [Hadoop HDFS FSImage Exporter](https://github.com/marcelmay/hadoop-hdfs-fsimage-exporter) |
-| 9710 | [nut-exporter](https://github.com/twiedenbein/prometheus-nut-exporter) |
+| 9710 | [fortigate_exporter](https://github.com/bluecmd/fortigate_exporter) as well as [nut-exporter](https://github.com/twiedenbein/prometheus-nut-exporter) |
 | 9711 | [Cloudflare Flan Scan report exporter](https://github.com/MauveSoftware/flan_exporter) |
 | 9712 | [Siemens S7 PLC exporter](https://github.com/MarcusCalidus/s7-plc-exporter) |
 | 9713 | [GlusterFS Exporter](https://github.com/gluster/gluster-prometheus) |
