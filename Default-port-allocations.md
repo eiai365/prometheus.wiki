@@ -671,6 +671,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9746 | [supercronic](https://github.com/aptible/supercronic/)
 | 9747 | [spectrum_virtualize_exporter](https://github.com/bluecmd/spectrum_virtualize_exporter)
 | 9748 | [cloudstats_exporter](https://launchpad.net/cloudstats)
+| 9749 | [Maddy Mail Server metrics endpoint](https://github.com/foxcpp/maddy) |
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | ... | "FREE" (pick a port in between here please) |
