@@ -673,6 +673,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9748 | [cloudstats_exporter](https://launchpad.net/cloudstats)
 | 9749 | [Maddy Mail Server metrics endpoint](https://github.com/foxcpp/maddy) |
 | 9750 | [c-lightning prometheus exporter](https://github.com/lightningd/plugins/tree/master/prometheus) |
+| 9751 | [OpenRCT2 Prometheus Exporter](https://github.com/terinjokes/openrct2-prometheus-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | ... | "FREE" (pick a port in between here please) |
