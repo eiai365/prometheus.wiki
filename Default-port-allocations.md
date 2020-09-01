@@ -385,7 +385,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9461 | [AWS Lambda read adapter](https://github.com/mtanda/aws_lambda_read_adapter) |
 | 9462 | [PHP OPcache Exporter](https://github.com/czhujer/php_opcache_exporter)  |
 | 9463 | [Virgin Media/Liberty Global Hub3 Exporter](https://github.com/welbymcroberts/hub3_exporter) |
-| 9464 | [OpenTelemetry Prometheus Metric Exporter](https://github.com/open-telemetry/opentelemetry-js/tree/master/packages/opentelemetry-exporter-prometheus)  |
+| 9464 | [OpenTelemetry Node.js Prometheus Metric Exporter](https://github.com/open-telemetry/opentelemetry-js/tree/master/packages/opentelemetry-exporter-prometheus)  |
 | 9465 | [Hetzner Cloud k8s Cloud Controller Manager](https://github.com/hetznercloud/hcloud-cloud-controller-manager) |
 | 9466 | [MQTT push gateway](https://github.com/Svedrin/mqtt-pushgateway) |
 | 9467 | [nginx-prometheus-shiny-exporter](https://github.com/serge-name/nginx-prometheus-shiny-exporter) |
