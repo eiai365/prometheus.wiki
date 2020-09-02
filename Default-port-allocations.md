@@ -677,6 +677,7 @@ If you do not have a public repository with working code, please do not allocate
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9898 | [FreeBSD NFS Exporter](https://github.com/Axcient/freebsd-nfs-exporter) |
 | 9899 | [Kafka Configs Metrics Exporter](https://github.com/EladLeev/kafka-config-metrics) |
 | 9900 | [NVMe Exporter](https://github.com/yongseokoh/nvme_exporter) |
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
