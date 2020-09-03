@@ -554,7 +554,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9629 | [Prometheus GitLab notifier](https://github.com/FUSAKLA/prometheus-gitlab-notifier) |
 | 9630 | [nftables exporter](https://github.com/Sheridan/nftables_exporter) |
 | 9631 | [A OP5 Monitor exporter](https://github.com/opsdis/monitor-exporter) |
-| 9632 | [Opflex-server Exporter](https://github.com/noironetworks/opflex) |
+| 9632 | [Opflex-server Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
 | 9633 | [smartctl exporter](https://github.com/Sheridan/smartctl_exporter) |
 | 9634 | [Aerospike ttl exporter](https://github.com/Alb0t/aerospike-ttl-exporter) |
 | 9635 | [Fail2Ban Exporter](https://github.com/lfuelling/fail2ban-exporter) |
