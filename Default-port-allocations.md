@@ -677,6 +677,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9752 | [VMWare VC Exporter](https://github.com/Intrinsec/govc_exporter) |
 | 9753 | [Alertmanager Exporter](https://github.com/shalb/alertmanager-exporter) |
 | 9754 | [Libreswan IPsec Traffic Exporter](https://github.com/drabo/ipsec_traffic_exporter) |
+| 9755 | [OpenWeatherMap Exporter](https://github.com/Tenzer/openweathermap-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | ... | "FREE" (pick a port in between here please) |
