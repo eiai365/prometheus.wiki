@@ -679,6 +679,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9754 | [Libreswan IPsec Traffic Exporter](https://github.com/drabo/ipsec_traffic_exporter) |
 | 9755 | [OpenWeatherMap Exporter](https://github.com/Tenzer/openweathermap-exporter) |
 | 9756 | [GitHub API rate limit Exporter](https://github.com/lunarway/github-ratelimit-exporter) |
+| 9757 | [Intel® Optane™ PMCE Exporter (aka. IPMCTL Exporter)](https://github.com/intel/ipmctl-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | ... | "FREE" (pick a port in between here please) |
