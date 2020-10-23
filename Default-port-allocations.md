@@ -728,6 +728,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 19091 | [Transmission Exporter](https://github.com/metalmatze/transmission-exporter) |
 | 19999 | [Netdata](https://github.com/firehol/netdata) |
 | 24231 | [Fluent Plugin for Prometheus](https://github.com/kazegusuri/fluent-plugin-prometheus) |
+| 29091 | [Simple Transmission Exporter](https://github.com/sandrotosi/simple-transmission-exporter)
 | 42004 | [ProxySQL exporter](https://github.com/percona/proxysql_exporter) |
 | 44323 | [PCP exporter](https://github.com/performancecopilot/pcp/blob/master/man/man3/pmwebapi.3) |
 | 61091 | [DCOS exporter](https://docs.d2iq.com/mesosphere/dcos/1.13/metrics/) |
