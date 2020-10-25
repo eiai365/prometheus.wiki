@@ -684,6 +684,7 @@ If you do not have a public repository with working code, please do not allocate
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
+| 9805 | [traceroute exporter](https://github.com/jefsg/traceroute-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9898 | [FreeBSD NFS Exporter](https://github.com/Axcient/freebsd-nfs-exporter) |
 | 9899 | [Kafka Configs Metrics Exporter](https://github.com/EladLeev/kafka-config-metrics) |
