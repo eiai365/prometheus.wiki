@@ -534,7 +534,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9609 | [netapp exporter](https://github.com/jenningsloy318/netapp_exporter) |
 | 9610 | [kubernetes_exporter](https://github.com/shalb-docker/kubernetes_exporter) |
 | 9611 | [speedport_exporter](https://gitlab.com/chrko/speedport-exporter) |
-| 9612 | [Opflex-agent Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
+| 9612 | [GitHub Exporter](https://github.com/xrstf/github_exporter) |
 | 9613 | [Azure Health Exporter](https://github.com/FXinnovation/azure-health-exporter)  |
 | 9614 | [NUT upsc Exporter](https://github.com/jzck/prometheus-upsc-exporter) |
 | 9615 | [Mellanox mlx5 Exporter](https://github.com/david-macmahon/prometheus-mlx5-exporter) |
