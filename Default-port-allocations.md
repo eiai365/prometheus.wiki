@@ -690,6 +690,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
 | 9805 | [traceroute exporter](https://github.com/jefsg/traceroute-exporter)
 | ... | "FREE" (pick a port in between here please) |
+| 9897 | [Kubernetes Cloud Cost Exporter](https://github.com/agilestacks/korral) |
 | 9898 | [FreeBSD NFS Exporter](https://github.com/Axcient/freebsd-nfs-exporter) |
 | 9899 | [Kafka Configs Metrics Exporter](https://github.com/EladLeev/kafka-config-metrics) |
 | 9900 | [NVMe Exporter](https://github.com/yongseokoh/nvme_exporter) |
