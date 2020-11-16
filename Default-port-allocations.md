@@ -686,6 +686,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9761 | [SML Exporter](https://github.com/mweinelt/sml-exporter) |
 | 9762 | [Neon Service Standard Exporter](https://github.com/nforgeio/neonKUBE)
 | 9763 | [Synology ActiveBackup Exporter](https://github.com/codemonauts/activebackup-prometheus-exporter)
+| 9764 | [Mercure](https://mercure.rocks)
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
