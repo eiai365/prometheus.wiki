@@ -689,6 +689,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9764 | [Mercure](https://mercure.rocks)
 | 9765 | [SGX exporter](https://github.com/woju/prometheus-sgx-exporter)
 | 9766 | [DockerHub Rate-Limit Exporter](https://github.com/hairyhenderson/dockerhub_ratelimit_exporter)
+| 9767 | [FreeBSD RCTL Exporter](https://github.com/yo000/rctl_exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
