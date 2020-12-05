@@ -691,7 +691,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9766 | [DockerHub Rate-Limit Exporter](https://github.com/hairyhenderson/dockerhub_ratelimit_exporter)
 | 9767 | [FreeBSD RCTL Exporter](https://github.com/yo000/rctl_exporter)
 | 9768 | [DockerHub Ratelimit Exporter](https://github.com/dohq/dockerhub_ratelimit_exporter)
-| ... | "FREE" (pick a port in between here please) |
+| 9769 | [Altaro Backup Exporter](https://github.com/raph2i/altaro_backup_exporter) |
 | 9770 | [Hilink exporter](https://github.com/eliecharra/hilink-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
