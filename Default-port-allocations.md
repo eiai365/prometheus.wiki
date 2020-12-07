@@ -694,6 +694,7 @@ If you do not have a public repository with working code, please do not allocate
 | 9769 | [Altaro Backup Exporter](https://github.com/raph2i/altaro_backup_exporter) |
 | 9770 | [Hilink exporter](https://github.com/eliecharra/hilink-exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
 | 9805 | [traceroute exporter](https://github.com/jefsg/traceroute-exporter)
