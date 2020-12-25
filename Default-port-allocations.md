@@ -703,6 +703,8 @@ If you do not have a public repository with working code, please do not allocate
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
 | 9805 | [traceroute exporter](https://github.com/jefsg/traceroute-exporter)
 | ... | "FREE" (pick a port in between here please) |
+| 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9896 | [py-air-control Air Quality Exporter](https://github.com/urbas/py-air-control-exporter) |
 | 9897 | [Kubernetes Cloud Cost Exporter](https://github.com/agilestacks/korral) |
 | 9898 | [FreeBSD NFS Exporter](https://github.com/Axcient/freebsd-nfs-exporter) |
