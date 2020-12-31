@@ -678,8 +678,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9739 | [Kafka Consumer Lag Monitoring](https://github.com/omarsmak/kafka-consumer-lag-monitoring) |
 | 9740 | [flightdeck](https://github.com/mdlayher/flightdeck) |
 | 9741 | [IBM Spectrum Exporter](https://github.com/topine/ibm-spectrum-exporter) |
-
-
 | 9742 | [Nature Remo E series Exporter](https://github.com/sorah/remo-e-exporter) |
 | 9742 | [transmission-exporter](https://github.com/dominikh/go-transmission/tree/master/cmd/transmission-exporter)
 | 9743 | [sma-exporter](https://github.com/dr0ps/sma_exporter)
