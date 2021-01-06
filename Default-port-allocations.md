@@ -717,6 +717,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9773 | [Philips Hue Exporter](https://github.com/aexel90/hue_exporter) |
 | 9774 | [MP707 exporter](https://github.com/nradchenko/mp707_exporter) |
 | 9775 | [GitLab CI Server Exporter](https://gitlab.com/rsrchboy/gitlab_ciserver_exporter) |
+| 9776 | [alertmanager-filter](https://github.com/swoga/alertmanager-filter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
