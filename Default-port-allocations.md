@@ -726,6 +726,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9806 | [mpd exporter](https://git.sr.ht/~matthiasbeyer/prometheus-mpd-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
+| 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9896 | [py-air-control Air Quality Exporter](https://github.com/urbas/py-air-control-exporter) |
 | 9897 | [Kubernetes Cloud Cost Exporter](https://github.com/agilestacks/korral) |
