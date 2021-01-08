@@ -721,6 +721,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9777 | [ufiber-exporter](https://github.com/swoga/ufiber-exporter) |
 | 9778 | [Octopus Energy Exporter](https://github.com/jamie-34254/octoexporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
 | 9803 | [site24x7 Exporter](https://github.com/svenstaro/site24x7_exporter) |
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
