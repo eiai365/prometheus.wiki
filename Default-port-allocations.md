@@ -720,7 +720,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9776 | [alertmanager-filter](https://github.com/swoga/alertmanager-filter) |
 | 9777 | [ufiber-exporter](https://github.com/swoga/ufiber-exporter) |
 | 9778 | [Octopus Energy Exporter](https://github.com/jamie-34254/octoexporter) |
-| 9779 | [Kubernetes Stats Exporter](https://github.com/utilitywarehouse/kube-stats-exporter) |
+| 9779 | [Kubernetes Summary Exporter](https://github.com/utilitywarehouse/kube-summary-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
