@@ -540,7 +540,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9610 | [kubernetes_exporter](https://github.com/shalb-docker/kubernetes_exporter) |
 | 9611 | [speedport_exporter](https://gitlab.com/chrko/speedport-exporter) |
 | 9612 | [GitHub Exporter](https://github.com/xrstf/github_exporter) |
-| 9612 | [Opflex-agent Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
 | 9613 | [Azure Health Exporter](https://github.com/FXinnovation/azure-health-exporter)  |
 | 9614 | [NUT upsc Exporter](https://github.com/jzck/prometheus-upsc-exporter) |
 | 9615 | [Mellanox mlx5 Exporter](https://github.com/david-macmahon/prometheus-mlx5-exporter) |
@@ -561,7 +560,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9630 | [nftables exporter](https://github.com/Sheridan/nftables_exporter) |
 | 9631 | [A OP5 Monitor exporter](https://github.com/opsdis/monitor-exporter) |
 | 9632 | [Belkin Wemo Insight exporter (WIP)](https://github.com/sbates130272/wemo-exporter) |
-| 9632 | [Opflex-server Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
 | 9633 | [smartctl exporter](https://github.com/Sheridan/smartctl_exporter) |
 | 9634 | [Aerospike ttl exporter](https://github.com/Alb0t/aerospike-ttl-exporter) |
 | 9635 | [Fail2Ban Exporter](https://github.com/lfuelling/fail2ban-exporter) |
@@ -734,6 +732,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9894 | [Opflex-agent Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
+| 9895 | [Opflex-server Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
 | 9896 | [py-air-control Air Quality Exporter](https://github.com/urbas/py-air-control-exporter) |
 | 9897 | [Kubernetes Cloud Cost Exporter](https://github.com/agilestacks/korral) |
 | 9898 | [FreeBSD NFS Exporter](https://github.com/Axcient/freebsd-nfs-exporter) |
