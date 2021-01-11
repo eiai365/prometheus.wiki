@@ -721,6 +721,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9777 | [ufiber-exporter](https://github.com/swoga/ufiber-exporter) |
 | 9778 | [Octopus Energy Exporter](https://github.com/jamie-34254/octoexporter) |
 | 9779 | [Kubernetes Summary Exporter](https://github.com/utilitywarehouse/kube-summary-exporter) |
+| 9780 | [Hitron CODA Cable Modem Exporter](https://github.com/hairyhenderson/hitron_coda_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
