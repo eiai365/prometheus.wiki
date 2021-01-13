@@ -372,7 +372,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9446 | [Orange Livebox DSL modem Exporter](https://github.com/jeanfabrice/livebox-exporter) |
 | 9447 | [Resque Exporter](https://github.com/kaorimatz/resque_exporter) |
 | 9448 | [EventStore Exporter](https://github.com/marcinbudny/eventstore_exporter) |
-| 9449 | [OMERO.server Exporter ](https://github.com/IDR/omero-prometheus-tools) |
+| 9449 | [OMERO.server Exporter ](https://github.com/ome/omero-prometheus-tools) |
 | 9450 | [Habitat Exporter](https://github.com/chef/habitat_exporter) |
 | 9451 | [Reindexer Exporter](https://github.com/igtulm/reindexer_exporter) |
 | 9452 | [FreeBSD Jail Exporter](https://github.com/phyber/jail_exporter) |
