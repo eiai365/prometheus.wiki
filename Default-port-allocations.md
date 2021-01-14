@@ -722,6 +722,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9779 | [Kubernetes Summary Exporter](https://github.com/utilitywarehouse/kube-summary-exporter) |
 | 9780 | [Hitron CODA Cable Modem Exporter](https://github.com/hairyhenderson/hitron_coda_exporter) |
 | 9781 | [TCP traceroute exporter](https://github.com/jeanfabrice/prometheus-tcptraceroute-exporter) |
+| 9782 | [RabbitMQ cluster operator](https://github.com/rabbitmq/cluster-operator) |
 | ... | "FREE" (pick a port in between here please) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
@@ -776,6 +777,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 9097 | [JIRAlert](https://github.com/alin-sinpalean/jiralert) |
 | 9099 | [SNMP Trapper](https://github.com/chrusty/prometheus_webhook_snmptrapper) |
 | 9100 - 9999 | **_see standard port range above!_** |
+| 15692 | [rabbitmq_prometheus](https://github.com/rabbitmq/rabbitmq-server/tree/master/deps/rabbitmq_prometheus) |
 | 16995 | [Storidge exporter](https://github.com/Storidge/cio-user-docs/blob/master/integrations/prometheus.md) |
 | 19091 | [Transmission Exporter](https://github.com/metalmatze/transmission-exporter) |
 | 19999 | [Netdata](https://github.com/firehol/netdata) |
