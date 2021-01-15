@@ -723,6 +723,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9780 | [Hitron CODA Cable Modem Exporter](https://github.com/hairyhenderson/hitron_coda_exporter) |
 | 9781 | [TCP traceroute exporter](https://github.com/jeanfabrice/prometheus-tcptraceroute-exporter) |
 | 9782 | [RabbitMQ cluster operator](https://github.com/rabbitmq/cluster-operator) |
+| 9783 | [ServerTech Exporter](https://github.com/tynany/servertech_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
