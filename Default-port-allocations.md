@@ -732,6 +732,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9804 | [gnmic gNMI CLI Client and Collector](https://github.com/karimra/gnmic)
 | 9805 | [traceroute exporter](https://github.com/jefsg/traceroute-exporter)
 | 9806 | [mpd exporter](https://git.sr.ht/~matthiasbeyer/prometheus-mpd-exporter)
+| 9807 | [Sunspec Solar Energy Exporter](https://github.com/inosion/prometheus-sunspec-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
