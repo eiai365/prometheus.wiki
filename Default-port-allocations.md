@@ -727,6 +727,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9784 | [Shelly Exporter](https://github.com/aexel90/shelly_exporter) |
 | 9785 | [bcg exporter](https://github.com/natesales/bcg-exporter) |
 | 9786 | [ArvanCloud exporter](https://github.com/arvancloud/ar-prometheus-exporter) |
+| 9787 | [fritzbox_exporter](https://github.com/pdreker/fritzbox_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
