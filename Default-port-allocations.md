@@ -731,6 +731,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9788 | [T-Rex NVIDIA GPU Miner Exporter](https://github.com/dennisstritzke/trex_exporter) |
 | 9789 | [Lagerist](https://github.com/Svedrin/lagerist) Disk latency exporter |
 | 9790 | [Sentry Exporter](https://github.com/italux/sentry-prometheus-exporter) to collect issues & events metrics from your projects |
+| 9791 | [openhab_exporter](https://github.com/pdreker/openhab_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9800 | [Akamai Global Traffic Management Metrics Exporter](https://github.com/akamai/akamai-gtm-metrics-exporter) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
