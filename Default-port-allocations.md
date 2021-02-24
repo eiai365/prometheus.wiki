@@ -734,6 +734,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9791 | [openhab_exporter](https://github.com/pdreker/openhab_exporter) |
 | 9792 | [smartrg808ac_exporter](https://github.com/AdamIsrael/smartrg808ac_exporter) |
 | 9793 | [X.509 Certificate Exporter](https://github.com/enix/x509-certificate-exporter) |
+| 9794 | [Lenovo XClarity Exporter](https://github.com/crooks/xclarity_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9799 | [prommsd](https://github.com/G-Research/prommsd) - Prometheus Monitoring Safety Device; alert roundtrip tester |
 | 9800 | [Akamai Global Traffic Management Metrics Exporter](https://github.com/akamai/akamai-gtm-metrics-exporter) |
