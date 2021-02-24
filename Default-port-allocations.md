@@ -734,6 +734,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9791 | [openhab_exporter](https://github.com/pdreker/openhab_exporter) |
 | 9792 | [smartrg808ac_exporter](https://github.com/AdamIsrael/smartrg808ac_exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9799 | [prommsd](https://github.com/G-Research/prommsd) - Prometheus Monitoring Safety Device; alert roundtrip tester |
 | 9800 | [Akamai Global Traffic Management Metrics Exporter](https://github.com/akamai/akamai-gtm-metrics-exporter) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
 | 9802 | [blackbox websocket exporter](https://github.com/smohsensh/blackbox-websocket-exporter) |
