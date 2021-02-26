@@ -736,6 +736,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9793 | [X.509 Certificate Exporter](https://github.com/enix/x509-certificate-exporter) |
 | 9794 | [Lenovo XClarity Exporter](https://github.com/crooks/xclarity_exporter) |
 | 9795 | [Prometheus Eaton UPS Exporter](https://github.com/psyinfra/prometheus-eaton-ups-exporter) |
+| 9796 | [alertdog webhook](https://github.com/errm/alertdog) |
 | ... | "FREE" (pick a port in between here please) |
 | 9799 | [prommsd](https://github.com/G-Research/prommsd) - Prometheus Monitoring Safety Device; alert roundtrip tester |
 | 9800 | [Akamai Global Traffic Management Metrics Exporter](https://github.com/akamai/akamai-gtm-metrics-exporter) |
