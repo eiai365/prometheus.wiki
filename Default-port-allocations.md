@@ -752,6 +752,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
 | 9889 | [CloudVector MicroSensor Exporter](https://github.com/arecabay) |
 | 9890 | Weaponry pgSCV (WIP) |
+| 9891 | [Dell/EMC XtremIO Exporter](https://github.com/cthiel42/prometheus-xtremio-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9894 | [Opflex-agent Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
 | 9895 | [Opflex-server Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
