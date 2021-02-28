@@ -748,6 +748,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9806 | [mpd exporter](https://git.sr.ht/~matthiasbeyer/prometheus-mpd-exporter)
 | 9807 | [Sunspec Solar Energy Exporter](https://github.com/inosion/prometheus-sunspec-exporter)
 | 9808 | [Celery Exporter](https://github.com/danihodovic/celery-exporter)
+| 9809 | [ct-exporter](https://github.com/Hsn723/ct-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
