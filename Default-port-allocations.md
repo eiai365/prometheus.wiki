@@ -738,7 +738,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9795 | [Prometheus Eaton UPS Exporter](https://github.com/psyinfra/prometheus-eaton-ups-exporter) |
 | 9796 | [alertdog webhook](https://github.com/errm/alertdog) |
 | 9797 | [dmarc-metrics-exporter](https://github.com/jgosmann/dmarc-metrics-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9798 | [slurm-job-exporter](https://github.com/guilbaults/slurm-job-exporter) |
 | 9799 | [prommsd](https://github.com/G-Research/prommsd) - Prometheus Monitoring Safety Device; alert roundtrip tester |
 | 9800 | [Akamai Global Traffic Management Metrics Exporter](https://github.com/akamai/akamai-gtm-metrics-exporter) |
 | 9801 | [Akamai Edge DNS Traffic Exporter](https://github.com/akamai/akamai-edgedns-traffic-exporter) |
