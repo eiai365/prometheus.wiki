@@ -750,7 +750,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9807 | [Sunspec Solar Energy Exporter](https://github.com/inosion/prometheus-sunspec-exporter)
 | 9808 | [Celery Exporter](https://github.com/danihodovic/celery-exporter)
 | 9809 | [ct-exporter](https://github.com/Hsn723/ct-exporter)
-| 9810 | [Crowdsec Exporter](https://docs.crowdsec.net/Crowdsec/v1/observability/prometheus/)
 | ... | "FREE" (pick a port in between here please) |
 | 9812 | [FreeRADIUS exporter](https://github.com/semaphor-dk/freeradius_exporter) |
 | ... | "FREE" (pick a port in between here please) |
@@ -791,6 +790,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | ---- | -------- |
 | 3903 | [mtail](https://github.com/google/mtail) |
 | 5555 | [prometheus-jdbc-exporter](https://github.com/sysco-middleware/prometheus-jdbc-exporter), any Java DB driver |
+| 6060 | [Crowdsec Exporter](https://docs.crowdsec.net/Crowdsec/v1/observability/prometheus/)
 | 7300 | [MidoNet agent](https://github.com/midonet/midonet) |
 | 8080 | [cAdvisor (Container Advisor)](https://github.com/google/cadvisor) / [Traefik](https://docs.traefik.io/observability/metrics/prometheus/) |
 | 8082 | [trickster](https://github.com/Comcast/trickster) |
