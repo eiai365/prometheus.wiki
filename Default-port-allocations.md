@@ -629,7 +629,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9693 | [Sigma Air Manager Exporter](https://github.com/MarcusCalidus/sigma-air-manager-exporter) |
 | 9694 | [Per-User usage Exporter for Cisco XE LNSs](https://github.com/TheHolm/cisco-lns-promethius-exported) |
 | 9695 | [CIFS Exporter](https://github.com/shibumi/cifs-exporter)  |
-| 9696 | [Jitsi Videobridge Exporter](https://github.com/slrz/jvb-exporter)  |
+| ... | "FREE" (pick a port in between here please) |
 | 9697 | [Tendermint Blockchain Exporter](https://github.com/dmitry-ee/tendermint-prometheus-exporter) |
 | 9698 | [Integrated Dell Remote Access Controller (iDRAC) Exporter](https://github.com/greenpau/idrac_exporter)  |
 | 9699 | [Pyncette Exporter](https://github.com/tibordp/pyncette/blob/master/src/pyncette/prometheus.py) 
