@@ -751,6 +751,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9808 | [Celery Exporter](https://github.com/danihodovic/celery-exporter)
 | 9809 | [ct-exporter](https://github.com/Hsn723/ct-exporter)
 | ... | "FREE" (pick a port in between here please) |
+| 9812 | [FreeRADIUS exporter](https://github.com/semaphor-dk/freeradius_exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
