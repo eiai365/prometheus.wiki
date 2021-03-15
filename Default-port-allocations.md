@@ -750,6 +750,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9807 | [Sunspec Solar Energy Exporter](https://github.com/inosion/prometheus-sunspec-exporter)
 | 9808 | [Celery Exporter](https://github.com/danihodovic/celery-exporter)
 | 9809 | [ct-exporter](https://github.com/Hsn723/ct-exporter)
+| 9810 | [rtrtr exporter](https://github.com/NLnetLabs/rtrtr)
 | ... | "FREE" (pick a port in between here please) |
 | 9812 | [FreeRADIUS exporter](https://github.com/semaphor-dk/freeradius_exporter) |
 | ... | "FREE" (pick a port in between here please) |
