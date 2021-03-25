@@ -770,6 +770,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9900 | [NVMe Exporter](https://github.com/yongseokoh/nvme_exporter) |
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
+| 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
 | 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter)|
