@@ -657,7 +657,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9720 | [Moodle DB Exporter](https://github.com/debugloop/moodledb_exporter) | 
 | 9721 | [GTP Exporter](https://github.com/wmnsk/gtp_exporter) |
 | 9722 | [Miele Exporter](https://github.com/gebn/miele_exporter) |
-| 9723 | "FREE" |
+| 9723 | [zrepl internal exporter](https://github.com/zrepl/zrepl) |
 | 9723 | [OpenVPN AAD Authenticator](https://github.com/jkroepke/openvpn_aad_authenticator) |
 | 9724 | [FreeSWITCH Exporter](https://github.com/znerol/prometheus-freeswitch-exporter) |
 | 9725 | [sunnyboy_exporter](https://github.com/roidelapluie/sunnyboy_exporter) |
