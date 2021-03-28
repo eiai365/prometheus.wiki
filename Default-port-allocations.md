@@ -753,6 +753,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9811 | [zrepl internal exporter](https://github.com/zrepl/zrepl) |
 | ... | "FREE" (pick a port in between here please) |
 | 9812 | [FreeRADIUS exporter](https://github.com/semaphor-dk/freeradius_exporter) |
+| 9813 | [IBM MQ Appliance exporter](https://github.com/fitchos/mqa-prometheus) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
