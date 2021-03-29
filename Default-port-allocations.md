@@ -775,8 +775,9 @@ If you do not have a public repository with working code or you do not intend to
 | ... | "FREE" (pick a port in between here please) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | ... | "FREE" (pick a port in between here please) |
-| 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
+| ... | "FREE" (pick a port in between here please) |
+| 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
 | ... | "FREE" (pick a port in between here please) |
 | 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter)|
 | 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
