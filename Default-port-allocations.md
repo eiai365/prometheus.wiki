@@ -751,12 +751,12 @@ If you do not have a public repository with working code or you do not intend to
 | 9809 | [ct-exporter](https://github.com/Hsn723/ct-exporter)
 | 9810 | [rtrtr exporter](https://github.com/NLnetLabs/rtrtr)
 | 9811 | [zrepl internal exporter](https://github.com/zrepl/zrepl) |
-| ... | "FREE" (pick a port in between here please) |
 | 9812 | [FreeRADIUS exporter](https://github.com/semaphor-dk/freeradius_exporter) |
 | 9813 | [IBM MQ Appliance exporter](https://github.com/fitchos/mqa-prometheus) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
 | 9889 | [CloudVector MicroSensor Exporter](https://github.com/arecabay) |
 | 9890 | Weaponry pgSCV (WIP) |
@@ -770,15 +770,22 @@ If you do not have a public repository with working code or you do not intend to
 | 9899 | [Kafka Configs Metrics Exporter](https://github.com/EladLeev/kafka-config-metrics) |
 | 9900 | [NVMe Exporter](https://github.com/yongseokoh/nvme_exporter) |
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
+| ... | "FREE" (pick a port in between here please) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter)|
 | 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
 | 9988 | [Ping Identity Exporter](https://github.com/mjavier2k/ping-identity-exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9990 | [Wildfly Exporter](https://docs.wildfly.org/18/Admin_Guide.html#MicroProfile_Metrics_SmallRye) |
+| ... | "FREE" (pick a port in between here please) |
 | 9999 | [Exporter exporter](https://github.com/QubitProducts/exporter_exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
