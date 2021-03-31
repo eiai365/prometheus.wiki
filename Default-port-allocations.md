@@ -775,6 +775,7 @@ If you do not have a public repository with working code or you do not intend to
 | ... | "FREE" (pick a port in between here please) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9942 | DRBD exporter via [drbdd](https://github.com/LINBIT/drbdd) |
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
