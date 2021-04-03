@@ -665,7 +665,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9728 | [NGINX-RTMP Exporter](https://github.com/mauricioabreu/nginx_rtmp_prometheus) |
 | 9729 | [libvirtd_exporter](https://git.cyberia.club/services/libvirtd_exporter) |
 | 9730 | [lynis_exporter](https://github.com/MauveSoftware/lynis_exporter) |
-| 9731 | [Nebula MAM Exporter](https://github.com/nebulabroadcast/nebula-prometheus-exporter) |
+| 9731 | [Nebula Exporter (unified exporter for broadcasters)](https://github.com/immstudios/promexp) |
 | 9732 | [nftables_exporter](https://github.com/Intrinsec/nftables_exporter) |
 | 9733 | [honeypot_exporter](https://github.com/Intrinsec/honeypot_exporter) |
 | 9734 | [A10-Networks Prometheus Exporter](https://github.com/a10networks/PrometheusExporter) |
