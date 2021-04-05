@@ -754,6 +754,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9812 | [FreeRADIUS exporter](https://github.com/semaphor-dk/freeradius_exporter) |
 | 9813 | [IBM MQ Appliance exporter](https://github.com/fitchos/mqa-prometheus) |
 | 9814 | [strongSwan/IPSec/vici Exporter](https://github.com/jlti-dev/ipsec_exporter) |
+| 9815 | [Asterisk Exporter](https://github.com/robinmarechal/asterisk_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9818 | [Time Exporter](https://github.com/dmitry-ee/time_exporter) |
 | ... | "FREE" (pick a port in between here please) |
