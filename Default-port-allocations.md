@@ -791,7 +791,7 @@ If you do not have a public repository with working code or you do not intend to
 | ... | "FREE" (pick a port in between here please) |
 | 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
 | 9988 | [Ping Identity Exporter](https://github.com/mjavier2k/ping-identity-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9989 | [Google Cloud Status Dashboard exporter](https://github.com/DazWilkin/gcp-status) 
 | 9990 | [Wildfly Exporter](https://docs.wildfly.org/18/Admin_Guide.html#MicroProfile_Metrics_SmallRye) |
 | ... | "FREE" (pick a port in between here please) |
 | 9999 | [Exporter exporter](https://github.com/QubitProducts/exporter_exporter) |
