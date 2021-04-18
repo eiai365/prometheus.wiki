@@ -756,7 +756,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9814 | [strongSwan/IPSec/vici Exporter](https://github.com/jlti-dev/ipsec_exporter) |
 | 9815 | [Asterisk Exporter](https://github.com/robinmarechal/asterisk_exporter) |
 | 9816 | [openrc-exporter](https://git.sr.ht/~tomleb/openrc-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9817 | [starlink-exporter](https://github.com/danopstech/starlink_exporter) |
 | 9818 | [Time Exporter](https://github.com/dmitry-ee/time_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
