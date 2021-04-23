@@ -760,6 +760,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9818 | [Time Exporter](https://github.com/dmitry-ee/time_exporter) |
 | 9819 | [puppet-agent-exporter](https://github.com/retailnext/puppet-agent-exporter) |
 | 9820 | [Christ Elektronik CLM5IP Exporter](https://github.com/christmann/clm5ip_exporter/) |
+| 9821 | [WIP: cgroups_exporter](https://github.com/phpHavok/cgroups_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
