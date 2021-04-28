@@ -781,6 +781,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9900 | [NVMe Exporter](https://github.com/yongseokoh/nvme_exporter) |
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
 | ... | "FREE" (pick a port in between here please) |
+| 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
