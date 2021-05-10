@@ -762,6 +762,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9820 | [Christ Elektronik CLM5IP Exporter](https://github.com/christmann/clm5ip_exporter/) |
 | 9821 | [WIP: cgroups_exporter](https://github.com/phpHavok/cgroups_exporter) |
 | 9822 | [Meraki dashboard data exporter using API](https://github.com/TheHolm/meraki-dashboard-promethus-exporter) |
+| 9823 | [Grafana Alerts Exporter](https://github.com/robinmarechal/grafana_alerts_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9825 | [Helium miner (validator) exporter](https://github.com/tedder/miner_exporter) |
 | ... | "FREE" (pick a port in between here please) |
