@@ -767,6 +767,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9825 | [Helium miner (validator) exporter](https://github.com/tedder/miner_exporter) |
 | 9826 | [CraftBeerPi 3 exporter](https://github.com/jo-hannes/craftbeerpi3_exporter) |
 | 9827 | [Jenkins node status exporter](https://github.com/arsiesys/jenkins-node-state-exporter) |
+| 9828 | [4D Server exporter](https://github.com/ThomasMaul/Prometheus_4D_Exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
