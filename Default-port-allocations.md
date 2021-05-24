@@ -770,6 +770,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9828 | [4D Server exporter](https://github.com/ThomasMaul/Prometheus_4D_Exporter) |
 | 9829 | [Helium hotspot exporter](https://github.com/tedder/helium_hotspot_exporter) |
 | 9830 | [IPTables/NFTables exporter](https://github.com/klausman/nfprom) |
+| 9831 | [RctMon - RCT Inverter metrics extractor](https://github.com/svalouch/rctmon) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
