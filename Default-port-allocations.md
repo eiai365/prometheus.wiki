@@ -772,6 +772,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9830 | [IPTables/NFTables exporter](https://github.com/klausman/nfprom) |
 | 9831 | [RctMon - RCT Inverter metrics extractor](https://github.com/svalouch/rctmon) |
 | 9832 | [P1Exporter - Dutch Electricity Smart Meter Exporter](https://github.com/TheDutchMC/prometheus-p1-exporter)
+| 9833 | [Graylog Server Exporter](https://github.com/Graylog2/graylog2-server/)
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
