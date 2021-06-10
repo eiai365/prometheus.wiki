@@ -779,6 +779,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9877 | [Clash exporter](https://github.com/elonzh/clash_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9880 | [lanstats_exporter](https://github.com/shusugmt/lanstats_exporter) |
+| 9881 | [RADIUS exporter](https://github.com/devon-mar/radius-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
 | 9889 | [CloudVector MicroSensor Exporter](https://github.com/arecabay) |
