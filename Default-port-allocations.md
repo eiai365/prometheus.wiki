@@ -801,6 +801,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9942 | DRBD exporter via [drbdd](https://github.com/LINBIT/drbdd) |
