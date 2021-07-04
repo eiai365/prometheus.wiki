@@ -724,7 +724,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9782 | [RabbitMQ cluster operator](https://github.com/rabbitmq/cluster-operator) |
 | 9783 | [ServerTech Exporter](https://github.com/tynany/servertech_exporter) |
 | 9784 | [Shelly Exporter](https://github.com/aexel90/shelly_exporter) |
-| 9785 | [bcg exporter](https://github.com/natesales/bcg-exporter) |
+| 9785 | [Pathvector](https://github.com/natesales/pathvector) |
 | 9786 | [ArvanCloud exporter](https://github.com/arvancloud/ar-prometheus-exporter) |
 | 9787 | [fritzbox_exporter](https://github.com/pdreker/fritzbox_exporter) |
 | 9788 | [T-Rex NVIDIA GPU Miner Exporter](https://github.com/dennisstritzke/trex_exporter) |
