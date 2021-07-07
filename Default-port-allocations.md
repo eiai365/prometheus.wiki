@@ -782,6 +782,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
 | 9877 | [Clash exporter](https://github.com/elonzh/clash_exporter) |
+| 9878 | [Prometheus Relay Exporter(https://github.com/hhromic/prometheus-relay-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9880 | [lanstats_exporter](https://github.com/shusugmt/lanstats_exporter) |
 | 9881 | [RADIUS exporter](https://github.com/devon-mar/radius-exporter) |
