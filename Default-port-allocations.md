@@ -777,6 +777,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9835 | [Nvidia GPU Exporter (utkuozdemir)](https://github.com/utkuozdemir/nvidia_gpu_exporter)
 | 9836 | [JetBrains Floating License Server Exporter](https://github.com/mkreu/jetbrains-fls-exporter)
 | 9837 | [Steam Exporter (A2S_INFO)](https://github.com/xperimental/steam-exporter) |
+| 9838 | [Halon exporter](https://github.com/tobiasbp/halon_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | ... | "FREE" (pick a port in between here please) |
