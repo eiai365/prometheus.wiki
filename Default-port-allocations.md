@@ -779,6 +779,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9837 | [Steam Exporter (A2S_INFO)](https://github.com/xperimental/steam-exporter) |
 | 9838 | [Halon exporter](https://github.com/tobiasbp/halon_exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9840 | [Kafka Connect exporter](https://github.com/findelabs/kafka-connect-exporter-rs) |
+| ... | "FREE" (pick a port in between here please) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
