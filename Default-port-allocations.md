@@ -653,7 +653,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9716 | [Signald webhook receiver](https://github.com/dgl/alertmanager-webhook-signald) | 
 | 9717 | [TPLink EasySmart Switch Exporter](https://github.com/thelastguardian/tplinkexporter)  | 
 | 9718 | [Warp10 Exporter](https://github.com/centreon/warp10-sensision-exporter) | 
-| 9719 | [Pgpool-II Exporter](https://github.com/pengbo0328/pgpool2_exporter)  | 
+| 9719 | [Pgpool-II Exporter](https://github.com/pgpool/pgpool2_exporter) | 
 | 9720 | [Moodle DB Exporter](https://github.com/debugloop/moodledb_exporter) | 
 | 9721 | [GTP Exporter](https://github.com/wmnsk/gtp_exporter) |
 | 9722 | [Miele Exporter](https://github.com/gebn/miele_exporter) |
