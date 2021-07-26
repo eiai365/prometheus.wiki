@@ -817,7 +817,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
-| 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics)|
+| 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics) *(0.4.x+)*|
 | ... | "FREE" (pick a port in between here please) |
 | 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
 | ... | "FREE" (pick a port in between here please) |
