@@ -780,6 +780,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9838 | [Halon exporter](https://github.com/tobiasbp/halon_exporter) |
 | 9839 | [What Active Users Exporter](https://github.com/stfsy/prometheus-what-active-users-exporter)
 | 9840 | [Kafka Connect exporter](https://github.com/findelabs/kafka-connect-exporter-rs) |
+| 9841 | [A2S Exporter](https://github.com/armsnyder/a2s-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | ... | "FREE" (pick a port in between here please) |
