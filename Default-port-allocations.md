@@ -781,6 +781,9 @@ If you do not have a public repository with working code or you do not intend to
 | 9839 | [What Active Users Exporter](https://github.com/stfsy/prometheus-what-active-users-exporter)
 | 9840 | [Kafka Connect exporter](https://github.com/findelabs/kafka-connect-exporter-rs) |
 | 9841 | [A2S Exporter](https://github.com/armsnyder/a2s-exporter) |
+| 9842 | [Butler SOS (Qlik Sense monitoring tool) Exporter](https://github.com/ptarmiganlabs/butler-sos) |
+| 9843 | [Butler (Qlik Sense DevOps toolbox) Exporter](https://github.com/ptarmiganlabs/butler). WIP |
+| 9843 | [Butler CW (Qlik Sense cache warming tool) Exporter](https://github.com/ptarmiganlabs/butler-cw). WIP |
 | ... | "FREE" (pick a port in between here please) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | ... | "FREE" (pick a port in between here please) |
