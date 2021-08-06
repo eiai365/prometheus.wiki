@@ -784,6 +784,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9842 | [Butler SOS (Qlik Sense monitoring tool) Exporter](https://github.com/ptarmiganlabs/butler-sos) |
 | 9843 | [Butler (Qlik Sense DevOps toolbox) Exporter](https://github.com/ptarmiganlabs/butler). WIP |
 | 9843 | [Butler CW (Qlik Sense cache warming tool) Exporter](https://github.com/ptarmiganlabs/butler-cw). WIP |
+| 9844 | [8430FT Exporter](https://github.com/dernasherbrezon/8430ft_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | ... | "FREE" (pick a port in between here please) |
