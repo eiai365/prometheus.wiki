@@ -787,6 +787,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9844 | [8430FT Exporter](https://github.com/dernasherbrezon/8430ft_exporter) |
 | 9845 | [LVM exporter](https://github.com/hansmi/prometheus-lvm-exporter) |
 | 9846 | [Cluster Exporter](https://github.com/GSI-HPC/prometheus-cluster-exporter) |
+| 9847 | [StayRTR Exporter](https://github.com/bgp/stayrtr) |
 | ... | "FREE" (pick a port in between here please) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | ... | "FREE" (pick a port in between here please) |
