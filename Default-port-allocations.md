@@ -816,6 +816,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9902 | [Andrews & Arnold line status exporter](https://github.com/daveio/aaisp-exporter)
 | 9903 | [strongswan/libreswan IPsec stats exporter](https://github.com/sergeymakinen/ipsec_exporter)
 | ... | "FREE" (pick a port in between here please) |
+| 9905 | [MongoDB Atlas exporter ](https://github.com/commercetools/mongodbatlas_exporter)
+| ... | "FREE" (pick a port in between here please) |
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | ... | "FREE" (pick a port in between here please) |
