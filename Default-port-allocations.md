@@ -788,6 +788,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9845 | [LVM exporter](https://github.com/hansmi/prometheus-lvm-exporter) |
 | 9846 | [Cluster Exporter](https://github.com/GSI-HPC/prometheus-cluster-exporter) |
 | 9847 | [StayRTR Exporter](https://github.com/bgp/stayrtr) |
+| 9848 | [Pimoroni Enviro and Enviro+ environmental monitoring sensor exporter](https://github.com/terradolor/prometheus-enviro-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9862 | [sensatronics_exporter](https://github.com/gerberprototyping/sensatronics_exporter) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
