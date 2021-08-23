@@ -202,7 +202,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9279 | [InstaClustr Exporter](https://github.com/fcgravalos/instaclustr_exporter) |
 | 9280 | [Citrix NetScaler Exporter](https://github.com/rokett/Citrix-NetScaler-Exporter) |
 | 9281 | [Fastd Exporter](https://github.com/freifunk-darmstadt/fastd-exporter) |
-| 9282 | [FreeSWITCH Exporter](https://github.com/moises-silva/mod_prometheus) |
+| 9282 | [FreeSWITCH Exporter](https://github.com/moises-silva/mod_prometheus) (Rust) - [[alternative in Go](https://github.com/florentchauveau/freeswitch_exporter)] |
 | 9283 | [Ceph ceph-mgr "prometheus" plugin](https://github.com/ceph/ceph) |
 | 9284 | [Gobetween](https://github.com/yyyar/gobetween)  |
 | 9285 | [Database exporter](https://github.com/Corundex/database_exporter) (oracle/postgres/mssql/mysql sql queries) |
