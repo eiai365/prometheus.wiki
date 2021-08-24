@@ -790,6 +790,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9847 | [StayRTR Exporter](https://github.com/bgp/stayrtr) |
 | 9848 | [Pimoroni Enviro and Enviro+ environmental monitoring sensor exporter](https://github.com/terradolor/prometheus-enviro-exporter) |
 | 9849 | [modbusrtu_exporter](https://github.com/dernasherbrezon/modbusrtu_exporter) |
+| 9850 | [Monnit Sensors MQTT Exporter](https://github.com/braxton9460/monnit-mqtt-exporter) WIP |
 | ... | "FREE" (pick a port in between here please) |
 | 9862 | [sensatronics_exporter](https://github.com/gerberprototyping/sensatronics_exporter) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
