@@ -765,7 +765,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9823 | [Grafana Alerts Exporter](https://github.com/robinmarechal/grafana_alerts_exporter) |
 | 9824 | [Chia Node Exporter](https://github.com/speedmann/prometheus-chia-exporter) |
 | 9825 | [Helium miner (validator) exporter](https://github.com/tedder/miner_exporter) |
-| 9826 | [CraftBeerPi 3 exporter](https://github.com/jo-hannes/craftbeerpi3_exporter) |
+| 9826 | [CraftBeerPi exporter](https://github.com/jo-hannes/craftbeerpi_exporter) |
 | 9827 | [Jenkins node status exporter](https://github.com/arsiesys/jenkins-node-state-exporter) |
 | 9828 | [4D Server exporter](https://github.com/ThomasMaul/Prometheus_4D_Exporter) |
 | 9829 | [Helium hotspot exporter](https://github.com/tedder/helium_hotspot_exporter) |
