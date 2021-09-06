@@ -796,6 +796,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9854 | [pgBackRest Exporter](https://github.com/woblerr/pgbackrest_exporter)|
 | 9855 | [Prow Exporter](https://github.com/xrstf/prow_exporter) |
 | 9856 | [iRODS Exporter](https://github.com/lexis-project/-irods-prometheus-exporter) |
+| 9857 | [Bobcat Exporter](https://github.com/pperzyna/bobcat_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9862 | [sensatronics_exporter](https://github.com/gerberprototyping/sensatronics_exporter) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
