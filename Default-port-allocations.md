@@ -803,6 +803,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | 9864 | [Radio Thermostat Exporter](https://github.com/andrewlow/radio-thermostat-exporter)
 | ... | "FREE" (pick a port in between here please) |
+| 9870 | [Siebel Exporter](https://github.com/barkadron/siebel_exporter)
+| ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
 | 9877 | [Clash exporter](https://github.com/elonzh/clash_exporter) |
