@@ -841,6 +841,8 @@ If you do not have a public repository with working code or you do not intend to
 | ... | "FREE" (pick a port in between here please) |
 | 9942 | DRBD exporter via [drbd-reactor](https://github.com/LINBIT/drbd-reactor) |
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
+| 9944 | [NFSv4 server exporter](https://github.com/Gandi/prometheus-linux-nfsdv4-exporter) |
+| 9945 | [jbod - Generic storage enclosure tool](https://github.com/Gandi/jbod-rs) |
 | ... | "FREE" (pick a port in between here please) |
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
 | 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics) *(0.4.x+)*|
