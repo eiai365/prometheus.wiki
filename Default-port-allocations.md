@@ -851,6 +851,7 @@ If you do not have a public repository with working code or you do not intend to
 | ... | "FREE" (pick a port in between here please) |
 | 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter)|
 | 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
+| 9985 | [GemStone/64 exporter (in development)] |
 | ... | "FREE" (pick a port in between here please) |
 | 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
 | 9988 | [Ping Identity Exporter](https://github.com/mjavier2k/ping-identity-exporter) |
