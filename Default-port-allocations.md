@@ -866,6 +866,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9995 | [Disk usage exporter](https://github.com/dundee/disk_usage_exporter) |
 | 9996 | [NVML exporter](https://github.com/oko/nvml-exporter-rs) |
 | ... | "FREE" (pick a port in between here please) |
+| 9998 | [ARM HWCPipe Exporter](https://github.com/ylz-at/arm-hwcpipe-exporter) |
 | 9999 | [Exporter exporter](https://github.com/QubitProducts/exporter_exporter) |
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
