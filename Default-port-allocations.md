@@ -863,6 +863,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9993 | [Sense Energy exporter](https://github.com/ejsuncy/sense_energy_prometheus_exporter) |
 | 9994 | [Checkpoint exporter](https://github.com/RespiroConsulting/CheckPointExporter) |
 | 9995 | [Disk usage exporter](https://github.com/dundee/disk_usage_exporter) |
+| 9996 | [NVML exporter](https://github.com/oko/nvml-exporter-rs) |
 | ... | "FREE" (pick a port in between here please) |
 | 9999 | [Exporter exporter](https://github.com/QubitProducts/exporter_exporter) |
 
