@@ -799,6 +799,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9857 | [Bobcat Exporter](https://github.com/pperzyna/bobcat_exporter) |
 | 9858 | [Sysload Exporter](https://github.com/egmc/sysload_exporter) |
 | 9859 | [Tesla Wall Connector Exporter](https://github.com/benclapp/tesla_wall_connector_exporter) |
+| 9860 | [Noether Exporter](https://github.com/cartesi/noether) |
 | ... | "FREE" (pick a port in between here please) |
 | 9862 | [sensatronics_exporter](https://github.com/gerberprototyping/sensatronics_exporter) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
