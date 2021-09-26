@@ -800,7 +800,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9858 | [Sysload Exporter](https://github.com/egmc/sysload_exporter) |
 | 9859 | [Tesla Wall Connector Exporter](https://github.com/benclapp/tesla_wall_connector_exporter) |
 | 9860 | [Noether Exporter](https://github.com/cartesi/noether) |
-| 9861 | IQair Exporter (coming soon at https://github.com/packetslave)
+| 9861 | [IQair Exporter](https://github.com/Packetslave/iqair_exporter) |
 | 9862 | [sensatronics_exporter](https://github.com/gerberprototyping/sensatronics_exporter) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | 9864 | [Radio Thermostat Exporter](https://github.com/andrewlow/radio-thermostat-exporter)
