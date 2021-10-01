@@ -804,6 +804,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9862 | [sensatronics_exporter](https://github.com/gerberprototyping/sensatronics_exporter) |
 | 9863 | [Zulip Exporter](https://github.com/brokenpip3/zulip-exporter)
 | 9864 | [Radio Thermostat Exporter](https://github.com/andrewlow/radio-thermostat-exporter)
+| 9865 | [Alamos FE2 Exporter](https://github.com/codemonauts/prometheus-fe2-exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9870 | [Siebel Exporter](https://github.com/barkadron/siebel_exporter)
 | ... | "FREE" (pick a port in between here please) |
