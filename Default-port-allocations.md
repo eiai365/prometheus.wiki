@@ -831,7 +831,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9901 | [Envoy proxy](https://github.com/envoyproxy/envoy), since [v1.7.0](https://www.envoyproxy.io/docs/envoy/v1.7.0/intro/version_history#id1) ([doc](https://www.envoyproxy.io/docs/envoy/latest/operations/admin#get--stats?format=prometheus)) |
 | 9902 | [Andrews & Arnold line status exporter](https://github.com/daveio/aaisp-exporter)
 | 9903 | [strongswan/libreswan IPsec stats exporter](https://github.com/sergeymakinen/ipsec_exporter)
-| ... | "FREE" (pick a port in between here please) |
+| 9904 | [haraka exporter](https://github.com/mailprotector/haraka-plugin-prometheus) |
 | 9905 | [MongoDB Atlas exporter ](https://github.com/commercetools/mongodbatlas_exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
