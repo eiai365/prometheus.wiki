@@ -835,6 +835,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9904 | [haraka exporter](https://github.com/mailprotector/haraka-plugin-prometheus) |
 | 9905 | [MongoDB Atlas exporter ](https://github.com/commercetools/mongodbatlas_exporter)
 | ... | "FREE" (pick a port in between here please) |
+| 9909 | [NetMeter Exporter](https://github.com/ssbostan/netmeter-exporter) |
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | ... | "FREE" (pick a port in between here please) |
