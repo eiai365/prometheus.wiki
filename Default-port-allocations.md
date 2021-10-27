@@ -175,7 +175,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9253 | [PHP-FPM exporter](https://github.com/JamesBarwell/phpfpm_exporter) [[alternative](https://github.com/kumina/phpfpm_exporter)] [[alternative](https://github.com/hipages/php-fpm_exporter)] [[alternative (for k8s envs)](https://github.com/oleh-ozimok/php-fpm-exporter)] |
 | 9254 | [Kafka Burrow exporter](https://github.com/jirwin/burrow_exporter) |
 | 9255 | [Google Stackdriver exporter](https://github.com/frodenas/stackdriver_exporter) |
-| 9256 | [td-agent exporter](https://github.com/matsumana/td-agent_exporter) |
+| 9256 | [Process exporter](https://github.com/ncabatoff/process-exporter) / [td-agent exporter](https://github.com/matsumana/td-agent_exporter) |
 | 9257 | [S.M.A.R.T. exporter](https://github.com/cloudandheat/prometheus_smart_exporter) |
 | 9258 | [Hello Sense Exporter](https://github.com/xperimental/hello-exporter) |
 | 9259 | [Azure Resources Exporter](https://github.com/FXinnovation/azure-resources-exporter) |
