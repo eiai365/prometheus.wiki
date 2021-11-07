@@ -865,6 +865,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9988 | [Ping Identity Exporter](https://github.com/mjavier2k/ping-identity-exporter) |
 | 9989 | [Google Cloud Status Dashboard exporter](https://github.com/DazWilkin/gcp-status) 
 | 9990 | [Wildfly Exporter](https://docs.wildfly.org/18/Admin_Guide.html#MicroProfile_Metrics_SmallRye) |
+| 9991 | [AuthLog Exporter](https://github.com/woblerr/authlog_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9993 | [Sense Energy exporter](https://github.com/ejsuncy/sense_energy_prometheus_exporter) |
 | 9994 | [Checkpoint exporter](https://github.com/RespiroConsulting/CheckPointExporter) |
