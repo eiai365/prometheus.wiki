@@ -834,6 +834,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9903 | [strongswan/libreswan IPsec stats exporter](https://github.com/sergeymakinen/ipsec_exporter)
 | 9904 | [haraka exporter](https://github.com/mailprotector/haraka-plugin-prometheus) |
 | 9905 | [MongoDB Atlas exporter ](https://github.com/commercetools/mongodbatlas_exporter)
+| 9906 | [ClamAV daemon stats exporter](https://github.com/sergeymakinen/clamav_exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9909 | [NetMeter Exporter](https://github.com/ssbostan/netmeter-exporter) |
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
