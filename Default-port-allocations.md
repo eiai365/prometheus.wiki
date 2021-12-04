@@ -867,7 +867,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9989 | [Google Cloud Status Dashboard exporter](https://github.com/DazWilkin/gcp-status) 
 | 9990 | [Wildfly Exporter](https://docs.wildfly.org/18/Admin_Guide.html#MicroProfile_Metrics_SmallRye) |
 | 9991 | [AuthLog Exporter](https://github.com/woblerr/authlog_exporter) |
-| 9992 | [Homeworks Exporter](https://github.com/jdb/homeworks_exporter) WIP - Setting up repository soon! |
+| 9992 | [Homeworks Exporter](https://github.com/jbarwick/homeworks-service) |
 | 9993 | [Sense Energy exporter](https://github.com/ejsuncy/sense_energy_prometheus_exporter) |
 | 9994 | [Checkpoint exporter](https://github.com/RespiroConsulting/CheckPointExporter) |
 | 9995 | [Disk usage exporter](https://github.com/dundee/disk_usage_exporter) |
