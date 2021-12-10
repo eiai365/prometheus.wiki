@@ -808,7 +808,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9866 | [rtrmon](https://github.com/bgp/stayrtr) (separate deamon in stayrtr repo) |
 | 9867 | [nfs-subdir-external-provisioner Exporter](https://github.com/weibeld/nfs-subdir-external-provisioner-exporter) |
 | 9868 | [CVMFS exporter](https://github.com/guilbaults/cvmfs-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9869 | [Clash Prometheus Exporter](https://github.com/Fizzadar/clash-prometheus-exporter) |
 | 9870 | [Siebel Exporter](https://github.com/barkadron/siebel_exporter)
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
