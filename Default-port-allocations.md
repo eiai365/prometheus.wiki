@@ -809,7 +809,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9867 | [nfs-subdir-external-provisioner Exporter](https://github.com/weibeld/nfs-subdir-external-provisioner-exporter) |
 | 9868 | [CVMFS exporter](https://github.com/guilbaults/cvmfs-exporter) |
 | 9869 | [Clash Prometheus Exporter](https://github.com/Fizzadar/clash-prometheus-exporter) |
-| 9870 | [Siebel Exporter](https://github.com/barkadron/siebel_exporter)
+| 9870 | [Siebel Exporter](https://github.com/barkadron/siebel_exporter) |
+| 9871 | [Tesla Powerwall Exporter](https://github.com/foogod/powerwall_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
