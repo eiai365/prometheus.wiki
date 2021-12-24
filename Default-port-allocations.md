@@ -890,6 +890,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | Port | Exporter |
 | ---- | -------- |
 | 3903 | [mtail](https://github.com/google/mtail) |
+| 4040 | [prometheus-nginxlog-exporter](https://github.com/martin-helmich/prometheus-nginxlog-exporter) |
 | 5555 | [prometheus-jdbc-exporter](https://github.com/sysco-middleware/prometheus-jdbc-exporter), any Java DB driver |
 | 6060 | [Crowdsec Exporter](https://docs.crowdsec.net/Crowdsec/v1/observability/prometheus/)
 | 7300 | [MidoNet agent](https://github.com/midonet/midonet) |
