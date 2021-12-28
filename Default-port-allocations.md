@@ -806,11 +806,12 @@ If you do not have a public repository with working code or you do not intend to
 | 9864 | [Radio Thermostat Exporter](https://github.com/andrewlow/radio-thermostat-exporter) |
 | 9865 | [Alamos FE2 Exporter](https://github.com/codemonauts/prometheus-fe2-exporter) |
 | 9866 | [rtrmon](https://github.com/bgp/stayrtr) (separate deamon in stayrtr repo) |
-| 9867 | [nfs-subdir-external-provisioner Exporter](https://github.com/weibeld/nfs-subdir-external-provisioner-exporter) |
+| 9867 | [nfs-subdir-external-provisioner-exporter](https://github.com/weibeld/nfs-subdir-external-provisioner-exporter) |
 | 9868 | [CVMFS exporter](https://github.com/guilbaults/cvmfs-exporter) |
 | 9869 | [Clash Prometheus Exporter](https://github.com/Fizzadar/clash-prometheus-exporter) |
 | 9870 | [Siebel Exporter](https://github.com/barkadron/siebel_exporter) |
 | 9871 | [Tesla Powerwall Exporter](https://github.com/foogod/powerwall_exporter) |
+| 9872 | [File Exporter](https://github.com/weibeld/file-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9875 | [OTRS Exporter](https://github.com/JulianDroste/otrs_exporter)
 | 9876 | [energomera-exporter Energomera's electricity meter exporter](https://github.com/peak-load/energomera_exporter) |
