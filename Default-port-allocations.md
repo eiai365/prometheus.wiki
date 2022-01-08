@@ -847,6 +847,13 @@ If you do not have a public repository with working code or you do not intend to
 | 9909 | [NetMeter Exporter](https://github.com/ssbostan/netmeter-exporter) |
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
+| 9914 | [Chia Full Node Exporter WIP](https://github.com/chia-network/chia-blockchain) |
+| 9915 | [Chia Farmer Exporter WIP](https://github.com/chia-network/chia-blockchain) |
+| 9916 | [Chia Harvester Exporter WIP](https://github.com/chia-network/chia-blockchain) |
+| 9917 | [Chia Wallet Exporter WIP](https://github.com/chia-network/chia-blockchain) |
+| 9918 | [Chia Timelord Exporter WIP](https://github.com/chia-network/chia-blockchain) |
+| 9919 | [Chia Crawler Exporter WIP](https://github.com/chia-network/chia-blockchain) |
+| 9920 | [Chia DNS Seeder Exporter WIP](https://github.com/chia-network/chia-blockchain) |
 | ... | "FREE" (pick a port in between here please) |
 | 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
 | ... | "FREE" (pick a port in between here please) |
