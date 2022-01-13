@@ -829,7 +829,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9889 | [CloudVector MicroSensor Exporter](https://github.com/arecabay) |
 | 9890 | [Weaponry pgSCV](https://github.com/weaponry/pgscv) for PostgreSQL environments |
 | 9891 | [Dell/EMC XtremIO Exporter](https://github.com/cthiel42/prometheus-xtremio-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9892 | [Pimoroni Enviro+ Exporter](https://github.com/sterlingphoenix/enviroplus_exporter) |
 | 9893 | [SONiC Exporter](https://github.com/kamelnetworks/sonic_exporter)
 | 9894 | [Opflex-agent Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
 | 9895 | [Opflex-server Exporter](https://github.com/noironetworks/opflex/blob/master/docs/prometheus.md) |
