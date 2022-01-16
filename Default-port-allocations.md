@@ -823,6 +823,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9881 | [RADIUS exporter](https://github.com/devon-mar/radius-exporter) |
 | 9882 | [PODMAN exporter](https://github.com/navidys/podman_exporter) |
 | 9883 | [Prometheus HTML exporter](https://github.com/GusAntoniassi/prometheus-html-exporter) (under development)|
+| 9884 | [Borg backup exporter](https://github.com/k0ral/borg-exporter)|
 | ... | "FREE" (pick a port in between here please) |
 | 9887 | [Salicru EQX inverter](https://github.com/alejandroscf/prometheus_salicru_exporter) |
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
