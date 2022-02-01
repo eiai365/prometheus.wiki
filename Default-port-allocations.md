@@ -871,7 +871,7 @@ If you do not have a public repository with working code or you do not intend to
 | ... | "FREE" (pick a port in between here please) |
 | 9955 | [Cloudkeeper metrics exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckmetrics) |
 | 9956 | [Cloudkeeper worker exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckworker) |
-| 9957 | Solar logging stick 3 exporter WIP (bhavin192) |
+| 9957 | [Solar logging stick exporter](https://gitlab.com/bhavin192/lsx-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
 | 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics) *(0.4.x+)*|
