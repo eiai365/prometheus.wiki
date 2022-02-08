@@ -860,6 +860,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9920 | [Chia DNS Seeder Exporter WIP](https://github.com/chia-network/chia-blockchain) |
 | ... | "FREE" (pick a port in between here please) |
 | 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
+| 9923 | [YOURLS exporter](https://github.com/just1not2/prometheus-exporter-yourls) |
 | ... | "FREE" (pick a port in between here please) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | ... | "FREE" (pick a port in between here please) |
