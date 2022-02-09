@@ -825,7 +825,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9883 | [Prometheus HTML exporter](https://github.com/GusAntoniassi/prometheus-html-exporter) (under development)|
 | 9884 | [Borg backup exporter](https://github.com/k0ral/borg-exporter)|
 | 9885 | [Tesla exporter](https://github.com/wywywywy/tesla-prometheus-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9886 | [RouterOS exporter](https://github.com/welbymcroberts/routeros_exporter) |
 | 9887 | [Salicru EQX inverter](https://github.com/alejandroscf/prometheus_salicru_exporter) |
 | 9888 | [Volume Exporter](https://github.com/mnadeem/volume_exporter) |
 | 9889 | [CloudVector MicroSensor Exporter](https://github.com/arecabay) |
