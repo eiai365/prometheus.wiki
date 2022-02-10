@@ -883,7 +883,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter)|
 | 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
 | 9985 | [GemStone/64 exporter (in development)] |
-| ... | "FREE" (pick a port in between here please) |
+| 9986 | [EOS exporter](https://github.com/cern-eos/eos_exporter) |
 | 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
 | 9988 | [Ping Identity Exporter](https://github.com/mjavier2k/ping-identity-exporter) |
 | 9989 | [Google Cloud Status Dashboard exporter](https://github.com/DazWilkin/gcp-status) 
