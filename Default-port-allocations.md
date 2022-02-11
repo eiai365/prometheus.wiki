@@ -359,7 +359,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9433 | [Knot exporter](https://github.com/ghedo/knot_exporter) |
 | 9434 | [OpenSIPS exporter](https://github.com/VoIPGRID/opensips_exporter) |
 | 9435 | [eBPF exporter](https://github.com/cloudflare/ebpf_exporter) |
-| 9436 | [mikrotik-exporter](https://github.com/nshttpd/mikrotik-exporter) |
+| 9436 | [nshttpd/mikrotik-exporter](https://github.com/nshttpd/mikrotik-exporter), [swoga/mikrotik-exporter](https://github.com/swoga/mikrotik-exporter) |
 | 9437 | [Dell EMC Isilon Exporter](https://github.com/paychex/prometheus-isilon-exporter) |
 | 9438 | [Dell EMC ECS Exporter](https://github.com/paychex/prometheus-emcecs-exporter) |
 | 9439 | [Bitcoind exporter](https://github.com/LePetitBloc/bitcoind-exporter)  |
