@@ -858,7 +858,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9918 | [Chia Timelord Exporter WIP](https://github.com/chia-network/chia-blockchain) |
 | 9919 | [Chia Crawler Exporter WIP](https://github.com/chia-network/chia-blockchain) |
 | 9920 | [Chia DNS Seeder Exporter WIP](https://github.com/chia-network/chia-blockchain) |
-| ... | "FREE" (pick a port in between here please) |
+| 9921 | [Hasura Exporter](https://github.com/zolamk/hasura-exporter)|
 | 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
 | 9923 | [YOURLS exporter](https://github.com/just1not2/prometheus-exporter-yourls) |
 | ... | "FREE" (pick a port in between here please) |
