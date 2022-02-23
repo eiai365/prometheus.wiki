@@ -861,6 +861,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9921 | [Hasura Exporter](https://github.com/zolamk/hasura-exporter)|
 | 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
 | 9923 | [YOURLS exporter](https://github.com/just1not2/prometheus-exporter-yourls) |
+| 9924 | [Systemd Resolved Exporter](https://github.com/egmc/systemd_resolved_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | ... | "FREE" (pick a port in between here please) |
