@@ -852,6 +852,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | 9914 | [Chia Exporter](https://github.com/chia-network/chia-exporter) |
+| 9915 | [Promdress](https://gitlab.one.com/systems/one.com-promdress) |
 | ... | "FREE" (pick a port in between here please) |
 | 9921 | [Hasura Exporter](https://github.com/zolamk/hasura-exporter)|
 | 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
