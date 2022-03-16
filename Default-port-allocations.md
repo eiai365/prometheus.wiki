@@ -860,6 +860,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9923 | [YOURLS exporter](https://github.com/just1not2/prometheus-exporter-yourls) |
 | 9924 | [Systemd Resolved Exporter](https://github.com/egmc/systemd_resolved_exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9932 | [Tezos Node Exporter](https://gitlab.com/tezos/tezos) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9942 | DRBD exporter via [drbd-reactor](https://github.com/LINBIT/drbd-reactor) |
