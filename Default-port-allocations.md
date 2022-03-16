@@ -872,6 +872,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9956 | [Cloudkeeper worker exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckworker) |
 | 9957 | [Solar logging stick exporter](https://gitlab.com/bhavin192/lsx-exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9960 | [Solanteq SOLAR](https://solanteq.com) |
+| ... | "FREE" (pick a port in between here please) |
 | 9966 | [OpenVAS exporter](https://github.com/ModeClearCode/openvas_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
