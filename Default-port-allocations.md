@@ -854,6 +854,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9914 | [Chia Exporter](https://github.com/chia-network/chia-exporter) |
 | 9915 | [Powerpal Exporter](https://github.com/aashley/powerpal_exporter) |
 | 9916 | [Dependency-Track Exporter](https://github.com/jetstack/dependency-track-exporter) |
+| 9917 | [Suricata Exporter](https://github.com/corelight/suricata_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9921 | [Hasura Exporter](https://github.com/zolamk/hasura-exporter)|
 | 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
