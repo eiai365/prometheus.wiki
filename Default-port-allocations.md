@@ -857,7 +857,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9917 | [Suricata Exporter](https://github.com/corelight/suricata_exporter) |
 | 9918 | [Shelly Plug Exporter](https://github.com/lukassoo/ShellyExporters) |
 | 9919 | [zedhook](https://github.com/mdlayher/zedhook) |
-| 9920 | "FREE" (pick a port in between here please) |
+| 9920 | [ddwrt-collector](https://github.com/camelusferus/ddwrt_collector) |
 | 9921 | [Hasura Exporter](https://github.com/zolamk/hasura-exporter)|
 | 9922 | [samba_exporter](https://github.com/imker25/samba_exporter) |
 | 9923 | [YOURLS exporter](https://github.com/just1not2/prometheus-exporter-yourls) |
