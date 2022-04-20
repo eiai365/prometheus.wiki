@@ -873,6 +873,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9944 | [NFSv4 server exporter](https://github.com/Gandi/prometheus-linux-nfsdv4-exporter) |
 | 9945 | [jbod - Generic storage enclosure tool](https://github.com/Gandi/jbod-rs) |
 | 9949 | [TACACS Exporter](https://github.com/devon-mar/tacacs-exporter) |
+| 9950 | [Raritan PDU Exporter](https://github.com/psyinfra/prometheus-raritan-pdu-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9955 | [Cloudkeeper metrics exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckmetrics) |
 | 9956 | [Cloudkeeper worker exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckworker) |
