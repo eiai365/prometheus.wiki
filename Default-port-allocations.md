@@ -868,6 +868,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | 9934 | [Zyxel GS1200 Exporter](https://github.com/robinelfrink/gs1200-exporter) |
 | ... | "FREE" (pick a port in between here please) |
+| 9941 | [huawei-lte-exporter](https://github.com/herbetom/huawei-lte-exporter) |
 | 9942 | DRBD exporter via [drbd-reactor](https://github.com/LINBIT/drbd-reactor) |
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
 | 9944 | [NFSv4 server exporter](https://github.com/Gandi/prometheus-linux-nfsdv4-exporter) |
