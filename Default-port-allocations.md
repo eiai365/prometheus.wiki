@@ -884,6 +884,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9961 | [Speedify Exporter](https://github.com/willshen/speedify_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9966 | [OpenVAS exporter](https://github.com/ModeClearCode/openvas_exporter) |
+| 9967 | [clamscan-exporter](https://github.com/FortnoxAB/clamscan-exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
 | 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics) *(0.4.x+)*|
