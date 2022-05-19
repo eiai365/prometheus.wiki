@@ -869,6 +869,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9934 | [Zyxel GS1200 Exporter](https://github.com/robinelfrink/gs1200-exporter) |
 | 9935 | [Onionprobe](https://gitlab.torproject.org/tpo/onion-services/onionprobe) |
 | ... | "FREE" (pick a port in between here please) |
+| 9940 | [minecraft-prometheus-exporter](https://github.com/sladkoff/minecraft-prometheus-exporter) |
 | 9941 | [huawei-lte-exporter](https://github.com/herbetom/huawei-lte-exporter) |
 | 9942 | DRBD exporter via [drbd-reactor](https://github.com/LINBIT/drbd-reactor) |
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
