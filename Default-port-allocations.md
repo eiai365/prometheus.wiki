@@ -891,7 +891,7 @@ If you do not have a public repository with working code or you do not intend to
 | ... | "FREE" (pick a port in between here please) |
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
 | 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics) *(0.4.x+)*|
-| ... | "FREE" (pick a port in between here please) |
+| 9971 | [AMD SMI Exporter](https://github.com/amd/amd_smi_exporter) |
 | 9977 | [VMware vROps exporter](https://github.com/sapcc/vrops-exporter)|
 | ... | "FREE" (pick a port in between here please) |
 | 9979 | [ElastAlert 2](https://github.com/jertel/elastalert2)|
