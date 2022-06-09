@@ -887,7 +887,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9960 | [Solanteq SOLAR](https://solanteq.com) |
 | 9961 | [Speedify Exporter](https://github.com/willshen/speedify_exporter) |
 | 9962 | [Cilium Agent](https://github.com/cilium/cilium) |
-| 9963 | [Cilium Operator(https://github.com/cilium/cilium) |
+| 9963 | [Cilium Operator](https://github.com/cilium/cilium) |
 | 9964 | [Cilium proxy](https://github.com/cilium/proxy) |
 | 9965 | [Hubble](https://github.com/cilium/hubble) |
 | 9966 | [OpenVAS exporter](https://github.com/ModeClearCode/openvas_exporter) |
