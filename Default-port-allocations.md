@@ -881,6 +881,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9950 | [Raritan PDU Exporter](https://github.com/psyinfra/prometheus-raritan-pdu-exporter) |
 | 9951 | [PVE Node Discovery](https://github.com/gerberprototyping/pve-node-discovery) |
 | 9952 | [Chia Price Exporter](https://github.com/stefan-lange/chia-price-exporter) |
+| 9953 | Spacelift Exporter (in development) |
 | ... | "FREE" (pick a port in between here please) |
 | 9955 | [Cloudkeeper metrics exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckmetrics) |
 | 9956 | [Cloudkeeper worker exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckworker) |
