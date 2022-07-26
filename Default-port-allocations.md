@@ -897,7 +897,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9965 | [Hubble](https://github.com/cilium/hubble) |
 | 9966 | [OpenVAS exporter](https://github.com/ModeClearCode/openvas_exporter) |
 | 9967 | [clamscan-exporter](https://github.com/FortnoxAB/clamscan-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9968 | [vertica-exporter] (https://github.com/vertica/vertica-exporter) |
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
 | 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics) *(0.4.x+)*|
 | 9971 | [AMD SMI Exporter](https://github.com/amd/amd_smi_exporter) |
