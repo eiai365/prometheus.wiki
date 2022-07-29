@@ -918,7 +918,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9992 | [Homeworks Exporter](https://github.com/jbarwick/homeworks-service) |
 | 9993 | [Sense Energy exporter](https://github.com/ejsuncy/sense_energy_prometheus_exporter) |
 | 9994 | [Checkpoint exporter](https://github.com/RespiroConsulting/CheckPointExporter) |
-| 9995 | [Disk usage exporter](https://github.com/dundee/disk_usage_exporter) |
+| 9995 | [Disk usage exporter](https://github.com/dundee/disk_usage_exporter) and [NUT exporter](https://github.com/HON95/prometheus-nut-exporter) |
 | 9996 | [NVML exporter](https://github.com/oko/nvml-exporter-rs) |
 | 9997 | [sockstat exporter](https://github.com/psvmcc/sockstat_exporter) |
 | 9998 | [ARM HWCPipe Exporter](https://github.com/ylz-at/arm-hwcpipe-exporter) |
