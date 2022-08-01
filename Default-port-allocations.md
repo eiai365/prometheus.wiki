@@ -903,7 +903,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9977 | [VMware vROps exporter](https://github.com/sapcc/vrops-exporter)|
 | 9978 | [gpsd exporter](https://github.com/natesales/gpsd-exporter) |
 | 9979 | [sfptpd exporter](https://github.com/natesales/sfptpd-exporter) |
-| ... | "FREE" (pick a port in between here please) |
 | 9979 | [ElastAlert 2](https://github.com/jertel/elastalert2)|
 | 9980 | [Login Exporter](https://github.com/uniwue-rz/login_exporter)|
 | 9981 | [TP-Link P110 Exporter](https://github.com/ijohanne/prometheus-tplink-p110-exporter)|
