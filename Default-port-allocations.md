@@ -793,6 +793,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9850 | [Monnit Sensors MQTT Exporter](https://github.com/braxton9460/monnit-mqtt-exporter) WIP |
 | 9851 | [SCTP Exporter](https://github.com/philipfoulkes/sctp_exporter)|
 | 9852 | [Starwind vSAN Exporter](https://github.com/evoicefire/starwind-vsan-exporter)|
+| 9853 | [JDBC Exporter](https://github.com/ThePrez/prometheus-jdbc-exporter)|
 | 9854 | [pgBackRest Exporter](https://github.com/woblerr/pgbackrest_exporter)|
 | 9855 | [Prow Exporter](https://github.com/xrstf/prow_exporter) |
 | 9856 | [iRODS Exporter](https://github.com/lexis-project/-irods-prometheus-exporter) |
