@@ -851,6 +851,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9908 | [BorgBase exporter](https://git.sr.ht/~tomleb/borgbase-exporter) |
 | 9909 | [NetMeter Exporter](https://github.com/ssbostan/netmeter-exporter) |
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9913 | [Nginx VTS Exporter](https://github.com/hnlq715/nginx-vts-exporter) |
 | 9914 | [Chia Exporter](https://github.com/chia-network/chia-exporter) |
 | 9915 | [Powerpal Exporter](https://github.com/aashley/powerpal_exporter) |
@@ -865,6 +866,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9924 | [Systemd Resolved Exporter](https://github.com/egmc/systemd_resolved_exporter) |
 | 9925 | [Statuspage exporter](https://github.com/vladvasiliu/statuspage-exporter) |
 | 9926 | [Ceph exporter](https://github.com/ceph/ceph/tree/feature-exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9932 | [Tezos Node Exporter](https://gitlab.com/tezos/tezos) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | 9934 | [Zyxel GS1200 Exporter](https://github.com/robinelfrink/gs1200-exporter) |
@@ -872,12 +874,14 @@ If you do not have a public repository with working code or you do not intend to
 | 9936 | [LiteSpeed Ingress Controller](https://github.com/litespeedtech/helm-chart/tree/main/helm-chart-sources/ls-k8s-webadc)
 | 9937 | [Vault Assessment Prometheus Exporter](https://github.com/tomtom-international/vault-assessment-prometheus-exporter)
 | 9938 | [Hitron CGNV4 exporter](https://github.com/yrro/hitron-exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9940 | [minecraft-prometheus-exporter](https://github.com/sladkoff/minecraft-prometheus-exporter) |
 | 9941 | [huawei-lte-exporter](https://github.com/herbetom/huawei-lte-exporter) |
 | 9942 | DRBD exporter via [drbd-reactor](https://github.com/LINBIT/drbd-reactor) |
 | 9943 | [FileStat Exporter](https://github.com/michael-doubez/filestat_exporter) |
 | 9944 | [NFSv4 server exporter](https://github.com/Gandi/prometheus-linux-nfsdv4-exporter) |
 | 9945 | [jbod - Generic storage enclosure tool](https://github.com/Gandi/jbod-rs) |
+| ... | "FREE" (pick a port in between here please) |
 | 9949 | [TACACS Exporter](https://github.com/devon-mar/tacacs-exporter) |
 | 9950 | [Raritan PDU Exporter](https://github.com/psyinfra/prometheus-raritan-pdu-exporter) |
 | 9951 | [PVE Node Discovery](https://github.com/gerberprototyping/pve-node-discovery) |
@@ -901,6 +905,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9969 | [poudriere exporter](https://rnd.phryk.net/phryk-evil-mad-sciences-llc/prometheus_poudriere)|
 | 9970 | [UnifiedMetrics](https://github.com/Cubxity/UnifiedMetrics) *(0.4.x+)*|
 | 9971 | [AMD SMI Exporter](https://github.com/amd/amd_smi_exporter) |
+| ... | "FREE" (pick a port in between here please) |
 | 9977 | [VMware vROps exporter](https://github.com/sapcc/vrops-exporter)|
 | 9978 | [gpsd exporter](https://github.com/natesales/gpsd-exporter) |
 | 9979 | [sfptpd exporter](https://github.com/natesales/sfptpd-exporter) |
