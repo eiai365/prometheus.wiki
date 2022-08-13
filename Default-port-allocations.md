@@ -892,7 +892,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9955 | [Cloudkeeper metrics exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckmetrics) |
 | 9956 | [Cloudkeeper worker exporter](https://github.com/someengineering/cloudkeeper/tree/main/ckworker) |
 | 9957 | [Solar logging stick exporter](https://gitlab.com/bhavin192/lsx-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9958 | [HDSentinel Exporter](https://github.com/qusielle/hdsentinel-exporter) |
 | 9959 | [Authelia](https://www.authelia.com/reference/guides/metrics/#prometheus) |
 | 9960 | [Solanteq SOLAR](https://solanteq.com) |
 | 9961 | [Speedify Exporter](https://github.com/willshen/speedify_exporter) |
