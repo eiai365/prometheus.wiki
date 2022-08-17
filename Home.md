@@ -1,3 +1,3 @@
-For Prometheus usage documentation, see [https://prometheus.io](https://bit.ly/350amvh)
+For Prometheus usage documentation, see https://prometheus.io
 
 This wiki only contains limited internal development information.
