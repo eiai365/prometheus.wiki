@@ -875,7 +875,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9936 | [LiteSpeed Ingress Controller](https://github.com/litespeedtech/helm-chart/tree/main/helm-chart-sources/ls-k8s-webadc)
 | 9937 | [Vault Assessment Prometheus Exporter](https://github.com/tomtom-international/vault-assessment-prometheus-exporter)
 | 9938 | [Hitron CGNV4 exporter](https://github.com/yrro/hitron-exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9939 | [IBM Z CEX Device Plugin Prometheus Exporter](https://github.com/ibm-s390-cloud/k8s-cex-dev-plugin) |
 | 9940 | [minecraft-prometheus-exporter](https://github.com/sladkoff/minecraft-prometheus-exporter) |
 | 9941 | [huawei-lte-exporter](https://github.com/herbetom/huawei-lte-exporter) |
 | 9942 | DRBD exporter via [drbd-reactor](https://github.com/LINBIT/drbd-reactor) |
