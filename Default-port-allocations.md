@@ -867,6 +867,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9924 | [Systemd Resolved Exporter](https://github.com/egmc/systemd_resolved_exporter) |
 | 9925 | [Statuspage exporter](https://github.com/vladvasiliu/statuspage-exporter) |
 | 9926 | [Ceph exporter](https://github.com/ceph/ceph/tree/feature-exporter) |
+| 9927 | Lunatic exporter WIP @HurricanKai
 | ... | "FREE" (pick a port in between here please) |
 | 9932 | [Tezos Node Exporter](https://gitlab.com/tezos/tezos) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
