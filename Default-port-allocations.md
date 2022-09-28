@@ -869,6 +869,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9926 | [Ceph exporter](https://github.com/ceph/ceph/tree/feature-exporter) |
 | 9927 | Lunatic exporter WIP @HurricanKai
 | ... | "FREE" (pick a port in between here please) |
+| 9931 | [VSCode Exporter](https://github.com/guicaulada/vscode-exporter) |
 | 9932 | [Tezos Node Exporter](https://gitlab.com/tezos/tezos) |
 | 9933 | [Patroni Exporter](https://github.com/gopaytech/patroni_exporter) |
 | 9934 | [Zyxel GS1200 Exporter](https://github.com/robinelfrink/gs1200-exporter) |
