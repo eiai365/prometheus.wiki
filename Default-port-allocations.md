@@ -867,7 +867,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9924 | [Systemd Resolved Exporter](https://github.com/egmc/systemd_resolved_exporter) |
 | 9925 | [Statuspage exporter](https://github.com/vladvasiliu/statuspage-exporter) |
 | 9926 | [Ceph exporter](https://github.com/ceph/ceph/tree/feature-exporter) |
-| 9927 | Lunatic exporter WIP @HurricanKai
+| 9927 | [Nagios exporter](https://github.com/wbollock/nagios_exporter) |
 | 9928 | [bpftrace exporter](https://github.com/andreasgerstmayr/bpftrace_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9931 | [VSCode Exporter](https://github.com/guicaulada/vscode-exporter) |
