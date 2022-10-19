@@ -911,6 +911,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9971 | [AMD SMI Exporter](https://github.com/amd/amd_smi_exporter) |
 | 9972 | [SRS](https://github.com/ossrs/srs) *(v5.0.67+)*|
 | 9973 | [Excel Exporter](https://github.com/MarcusCalidus/excel-exporter) |
+| 9974 | [Meilisearch Exporter](https://github.com/scottaglia/meilisearch_exporter) |
 | ... | "FREE" (pick a port in between here please) |
 | 9977 | [VMware vROps exporter](https://github.com/sapcc/vrops-exporter)|
 | 9978 | [gpsd exporter](https://github.com/natesales/gpsd-exporter) |
