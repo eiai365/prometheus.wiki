@@ -869,7 +869,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9926 | [Ceph exporter](https://github.com/ceph/ceph/tree/feature-exporter) |
 | 9927 | [Nagios exporter](https://github.com/wbollock/nagios_exporter) |
 | 9928 | [bpftrace exporter](https://github.com/andreasgerstmayr/bpftrace_exporter) |
-| ... | "FREE" (pick a port in between here please) |
+| 9929 | [ThirdAI exporter](https://github.com/ThirdAILabs/Demos) |
 | 9930 | [OpenROADM NETCONF Exporter WIP](https://github.com/utdal/openroadm_exporter) |
 | 9931 | [VSCode Exporter](https://github.com/guicaulada/vscode-exporter) |
 | 9932 | [Tezos Node Exporter](https://gitlab.com/tezos/tezos) |
