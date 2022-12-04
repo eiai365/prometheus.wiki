@@ -887,7 +887,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9944 | [NFSv4 server exporter](https://github.com/Gandi/prometheus-linux-nfsdv4-exporter) |
 | 9945 | [jbod - Generic storage enclosure tool](https://github.com/Gandi/jbod-rs) |
 | 9946 | [Shelly 3EM Exporter](https://github.com/lukassoo/ShellyExporters) |
-| ... | "FREE" (pick a port in between here please) |
+| 9947 | [Emporia Smart Devices Exporter](https://github.com/sbates130272/emvue-exporter) |
 | 9948 | [nextdns-exporter](https://github.com/raylas/nextdns-exporter) |
 | 9949 | [TACACS Exporter](https://github.com/devon-mar/tacacs-exporter) |
 | 9950 | [Raritan PDU Exporter](https://github.com/psyinfra/prometheus-raritan-pdu-exporter) |
