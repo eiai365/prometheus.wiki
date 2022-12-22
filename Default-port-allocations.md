@@ -972,6 +972,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 9099 | [SNMP Trapper](https://github.com/chrusty/prometheus_webhook_snmptrapper) |
 | 9100 - 9999 | **_see standard port range above!_** |
 | 15692 | [rabbitmq_prometheus](https://github.com/rabbitmq/rabbitmq-server/tree/master/deps/rabbitmq_prometheus) |
+| 15693 | [silverpeak-prometheus](https://github.com/ipHeaders/silverpeak-prometheus) |
 | 16995 | [Storidge exporter](https://github.com/Storidge/cio-user-docs/blob/master/integrations/prometheus.md) |
 | 17871 | [qBittorrent Exporter](https://github.com/caseyscarborough/qbittorrent-exporter) |
 | 19091 | [Transmission Exporter](https://github.com/metalmatze/transmission-exporter) |
