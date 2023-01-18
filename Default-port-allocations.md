@@ -849,6 +849,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9906 | [ClamAV daemon stats exporter](https://github.com/sergeymakinen/clamav_exporter) |
 | 9907 | [Postfix stats exporter](https://github.com/sergeymakinen/postfix_exporter) |
 | 9908 | [BorgBase exporter](https://git.sr.ht/~tomleb/borgbase-exporter) |
+| 9909 | [Aruba Exporter](https://github.com/slashdoom/aruba_exporter) |
 | 9909 | [NetMeter Exporter](https://github.com/ssbostan/netmeter-exporter) |
 | 9910 | [anynode Exporter](https://https://github.com/net-brain/AnynodeExporter) |
 | 9911 | [Zeek](https://github.com/zeek/zeek) |
