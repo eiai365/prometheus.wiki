@@ -45,6 +45,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9124 | [FreeBSD sysctl exporter](https://github.com/freebsd/freebsd-src/tree/main/usr.sbin/prometheus_sysctl_exporter) ([documentation](https://www.freebsd.org/cgi/man.cgi?query=prometheus_sysctl_exporter)) |
 | 9125 | [StatsD exporter](http://github.com/prometheus/statsd_exporter): Ingestion |
 | 9126 | [New Relic exporter](https://github.com/jfindley/newrelic_exporter) |
+| 9126 | [Dynatrace Exporter](https://github.com/Apside-TOP/dynatrace_exporter) |
 | 9127 | [PgBouncer exporter](http://git.cbaines.net/prometheus-pgbouncer-exporter/) |
 | 9128 | [Ceph exporter](https://github.com/digitalocean/ceph_exporter/) |
 | 9129 | [HAProxy Log exporter](http://git.cbaines.net/prometheus-haproxy-log-exporter/) |
