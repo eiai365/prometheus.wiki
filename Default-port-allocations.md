@@ -980,6 +980,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 19091 | [Transmission Exporter](https://github.com/metalmatze/transmission-exporter) |
 | 19999 | [Netdata](https://github.com/firehol/netdata) |
 | 24231 | [Fluent Plugin for Prometheus](https://github.com/kazegusuri/fluent-plugin-prometheus) |
+| 28272 | [Nagios Check Exporter](https://github.com/AlexanderBeyn/nagios_check_exporter) |
 | 29091 | [Simple Transmission Exporter](https://github.com/sandrotosi/simple-transmission-exporter)
 | 36123 | [Homebridge Prometheus Exporter](https://github.com/lstrojny/homebridge-prometheus-exporter)
 | 36333 | [Prometheus Weathermen](https://github.com/lstrojny/prometheus-weathermen)
