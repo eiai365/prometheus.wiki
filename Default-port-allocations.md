@@ -928,7 +928,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9982 | [Traefik](https://doc.traefik.io/traefik/) |
 | 9983 | [Sia Exporter](https://github.com/tbenz9/sia_exporter) |
 | 9984 | [CouchDB exporter](https://github.com/gesellix/couchdb-exporter) |
-| 9985 | FREE |
+| 9985 | [BungeeCord Prometheus Exporter](https://github.com/weihao/bungeecord-prometheus-exporter) |
 | 9986 | [EOS exporter](https://github.com/cern-eos/eos_exporter) |
 | 9987 | [NetApp Solidfire Exporter](https://github.com/mjavier2k/solidfire-exporter) |
 | 9988 | [Ping Identity Exporter](https://github.com/mjavier2k/ping-identity-exporter) |
