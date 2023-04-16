@@ -682,7 +682,8 @@ If you do not have a public repository with working code or you do not intend to
 | 9743 | [sma-exporter](https://github.com/dr0ps/sma_exporter) |
 | 9744 | [NSX-T Exporter](https://github.com/jk8s/nsxt_exporter)
 | 9744 | [Waveplus Radon Sensor Exporter](https://github.com/jeremybz/waveplus_exporter) |
-| 9745 | [Cryptowat Exporter](https://github.com/nbarrientos/cryptowat_exporter)
+| 9745 | [Cryptowat Exporter](https://github.com/nbarrientos/cryptowat_exporter) |
+| 9747 | [StatusPage Exporter](https://github.com/sergeyshevch/statuspage-exporter) |
 | 9756 | [sma-inverter-exporter](https://github.com/dr0ps/sma_inverter_exporter) |
 | 9746 | [LDAP_exporter.py](https://github.com/CJosso/ldap_exporter.py)
 | 9746 | [supercronic](https://github.com/aptible/supercronic/) |
