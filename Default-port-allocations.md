@@ -696,7 +696,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9752 | [VMWare VC Exporter](https://github.com/Intrinsec/govc_exporter) |
 | 9753 | [Alertmanager Exporter](https://github.com/shalb/alertmanager-exporter) |
 | 9754 | [Libreswan IPsec Traffic Exporter](https://github.com/drabo/ipsec_traffic_exporter) |
-| 9755 | [OpenWeatherMap Exporter](https://github.com/Tenzer/openweathermap-exporter) |
+| 9755 | [OpenWeatherMap Exporter](https://github.com/Tenzer/openweathermap-exporter) [[alternative with support for the Air Pollution API](https://github.com/m-rtijn/openweathermap_exporter)]|
 | 9756 | [GitHub API rate limit Exporter](https://github.com/lunarway/github-ratelimit-exporter) |
 | 9757 | [Intel® Optane™ PMCE Exporter (aka. IPMCTL Exporter)](https://github.com/intel/ipmctl-exporter) |
 | 9758 | [SUSE Saptune exporter](https://github.com/SUSE/saptune) |
