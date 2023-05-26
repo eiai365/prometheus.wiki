@@ -657,7 +657,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9719 | [Pgpool-II Exporter](https://github.com/pgpool/pgpool2_exporter) |
 | 9720 | [Moodle DB Exporter](https://github.com/debugloop/moodledb_exporter) |
 | 9721 | [GTP Exporter](https://github.com/wmnsk/gtp_exporter) |
-| 9722 | [Miele Exporter](https://github.com/gebn/miele_exporter) |
+| 9722 | [TfL Cycles Exporter](https://github.com/gebn/tflcycles_exporter) |
 | 9723 | [OpenVPN AAD Authenticator](https://github.com/jkroepke/openvpn_aad_authenticator) |
 | 9724 | [FreeSWITCH Exporter](https://github.com/znerol/prometheus-freeswitch-exporter) |
 | 9725 | [sunnyboy_exporter](https://github.com/roidelapluie/sunnyboy_exporter) |
@@ -683,7 +683,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9744 | [NSX-T Exporter](https://github.com/jk8s/nsxt_exporter)
 | 9744 | [Waveplus Radon Sensor Exporter](https://github.com/jeremybz/waveplus_exporter) |
 | 9745 | [Cryptowat Exporter](https://github.com/nbarrientos/cryptowat_exporter) |
-| 9746 | [TfL Cycles Exporter](https://github.com/gebn/tflcycles_exporter) |
 | 9747 | [StatusPage Exporter](https://github.com/sergeyshevch/statuspage-exporter) |
 | 9756 | [sma-inverter-exporter](https://github.com/dr0ps/sma_inverter_exporter) |
 | 9746 | [LDAP_exporter.py](https://github.com/CJosso/ldap_exporter.py)
