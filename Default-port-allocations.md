@@ -955,6 +955,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 
 | Port | Exporter |
 | ---- | -------- |
+| 2223 | [Inspektor Gadget](https://github.com/inspektor-gadget/inspektor-gadget)
 | 3105 | [Solis Exporter](https://github.com/candlerb/solis_exporter)
 | 3903 | [mtail](https://github.com/google/mtail) |
 | 4040 | [prometheus-nginxlog-exporter](https://github.com/martin-helmich/prometheus-nginxlog-exporter) |
