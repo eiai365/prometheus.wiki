@@ -91,7 +91,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9168 | [gitlab-monitor](https://gitlab.com/gitlab-org/gitlab-monitor/) |
 | 9169 | [Lustre exporter](https://github.com/HewlettPackard/lustre_exporter) |
 | 9170 | [Docker Hub Exporter](https://github.com/infinityworksltd/docker-hub-exporter) |
-| 9171 | [GitHub Exporter](https://github.com/infinityworksltd/github-exporter) [[alternative](https://github.com/jkroepke/github_exporter)] |
+| 9171 | [GitHub Exporter](https://github.com/githubexporter/github-exporter) [[alternative](https://github.com/jkroepke/github_exporter)] |
 | 9172 | [Script Exporter](https://github.com/adhocteam/script_exporter) |
 | 9173 | [Rancher Exporter](https://github.com/infinityworksltd/prometheus-rancher-exporter) |
 | 9174 | [Docker-Cloud Exporter](https://github.com/infinityworksltd/docker-cloud-exporter) |
