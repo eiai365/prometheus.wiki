@@ -981,6 +981,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 15693 | [silverpeak-prometheus](https://github.com/ipHeaders/silverpeak-prometheus) |
 | 16995 | [Storidge exporter](https://github.com/Storidge/cio-user-docs/blob/master/integrations/prometheus.md) |
 | 17871 | [qBittorrent Exporter](https://github.com/caseyscarborough/qbittorrent-exporter) |
+| 18899 | [Solana Wallet Exporter](https://github.com/solbound-dev/solana_wallet_exporter) |
 | 19091 | [Transmission Exporter](https://github.com/metalmatze/transmission-exporter) |
 | 19999 | [Netdata](https://github.com/firehol/netdata) |
 | 24231 | [Fluent Plugin for Prometheus](https://github.com/kazegusuri/fluent-plugin-prometheus) |
