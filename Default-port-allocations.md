@@ -991,6 +991,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 29091 | [Simple Transmission Exporter](https://github.com/sandrotosi/simple-transmission-exporter)
 | 36123 | [Homebridge Prometheus Exporter](https://github.com/lstrojny/homebridge-prometheus-exporter)
 | 36333 | [Prometheus Weathermen](https://github.com/lstrojny/prometheus-weathermen)
+| 39100 | [Open Telekom Cloud Prometheus Exporter](https://github.com/iits-consulting/otc-prometheus-exporter) |
 | 42004 | [ProxySQL exporter](https://github.com/percona/proxysql_exporter) |
 | 44322 | [Performance Co-Pilot exporter](https://man7.org/linux/man-pages/man3/pmwebapi.3.html) |
 | 44323 | [PCP exporter](https://github.com/performancecopilot/pcp/blob/master/man/man3/pmwebapi.3) |
