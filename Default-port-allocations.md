@@ -978,6 +978,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10001 | [justmysocks_exporter](https://github.com/wulabing/justmysocks_exporter) |
 | 10002 | [Lemmy](https://github.com/LemmyNet/lemmy) |
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
+| 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
 | 12345 | [journald-exporter](https://github.com/dead-claudia/journald-exporter) |
 | 15692 | [rabbitmq_prometheus](https://github.com/rabbitmq/rabbitmq-server/tree/master/deps/rabbitmq_prometheus) |
 | 15693 | [silverpeak-prometheus](https://github.com/ipHeaders/silverpeak-prometheus) |
