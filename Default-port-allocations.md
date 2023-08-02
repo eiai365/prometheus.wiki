@@ -978,6 +978,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10001 | [justmysocks_exporter](https://github.com/wulabing/justmysocks_exporter) |
 | 10002 | [Lemmy](https://github.com/LemmyNet/lemmy) |
 | 10003 | [ecowater_prometheus_exporter](https://github.com/ejsuncy/ecowater_prometheus_exporter) |
+| 10004 | [openziti_exporter](https://github.com/enthus-it/openziti_exporter) |
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
 | 12345 | [journald-exporter](https://github.com/dead-claudia/journald-exporter) |
