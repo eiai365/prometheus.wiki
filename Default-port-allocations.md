@@ -735,7 +735,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9791 | [openhab_exporter](https://github.com/pdreker/openhab_exporter) |
 | 9792 | [smartrg808ac_exporter](https://github.com/AdamIsrael/smartrg808ac_exporter) |
 | 9793 | [X.509 Certificate Exporter](https://github.com/enix/x509-certificate-exporter) |
-| 9794 | [Lenovo XClarity Exporter](https://github.com/crooks/xclarity_exporter) |
+| 9794 | [Lenovo XClarity Exporter](https://github.com/crooks/xclarity_exporter) or [OpenOTP Exporter](https://github.com/crooks/openotp_exporter) |
 | 9795 | [Prometheus Eaton UPS Exporter](https://github.com/psyinfra/prometheus-eaton-ups-exporter) |
 | 9796 | [alertdog webhook](https://github.com/errm/alertdog) |
 | 9797 | [dmarc-metrics-exporter](https://github.com/jgosmann/dmarc-metrics-exporter) |
