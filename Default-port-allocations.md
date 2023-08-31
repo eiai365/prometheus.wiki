@@ -918,7 +918,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9972 | [SRS](https://github.com/ossrs/srs) *(v5.0.67+)* |
 | 9973 | [Excel Exporter](https://github.com/MarcusCalidus/excel-exporter) |
 | 9974 | [Meilisearch Exporter](https://github.com/scottaglia/meilisearch_exporter) |
-| 9975 | [iowatcher-ng Exporter](https://github.com/sbates130272/iowatcher-ng) |
+| 9975 | [ntpd-rs](https://github.com/pendulum-project/ntpd-rs) [iowatcher-ng Exporter](https://github.com/sbates130272/iowatcher-ng) |
 | 9976 | [Apple Time Machine Exporter](https://github.com/znerol/prometheus-timemachine-exporter) |
 | 9977 | [VMware vROps exporter](https://github.com/sapcc/vrops-exporter) |
 | 9978 | [gpsd exporter](https://github.com/natesales/gpsd-exporter) |
