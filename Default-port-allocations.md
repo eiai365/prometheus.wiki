@@ -186,7 +186,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9262 | [Bloomsky exporter](https://github.com/krazylek/bloomsky-prometheus-exporter) |
 | 9263 | [VMWare Guest exporter](https://github.com/ncabatoff/vmwareguest-exporter) |
 | 9264 | [Nest exporter](https://github.com/jcollie/nest_exporter) |
-| 9265 | [Weather exporter](https://github.com/celliott/weather_exporter) |
+| 9265 | [Weather exporter](https://github.com/gca3020/weather_exporter) |
 | 9266 | [OpenHAB exporter](https://github.com/jcollie/openhab_exporter) |
 | 9267 | [Nagios Livestatus Exporter](https://github.com/m-lab/prometheus-nagios-exporter) |
 | 9268 | [CrateDB remote remote read/write adapter](https://github.com/crate/crate_adapter) |
