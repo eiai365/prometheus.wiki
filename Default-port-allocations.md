@@ -974,6 +974,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 8404 | [HA Proxy (v2+)](https://www.haproxy.com/blog/haproxy-exposes-a-prometheus-metrics-endpoint/) |
 | 9001 | [freeRouter exporter](http://freerouter.nop.hu/) |
 | 9042 | [rds_exporter](https://github.com/percona/rds_exporter) |
+| 9045 | [Prometheus Alertecho](https://github.com/observabilitystack/prometheus-alertecho) |
 | 9087 | [Telegram bot for Alertmanager](https://github.com/inCaller/prometheus_bot) |
 | 9097 | [JIRAlert](https://github.com/alin-sinpalean/jiralert) |
 | 9099 | [SNMP Trapper](https://github.com/chrusty/prometheus_webhook_snmptrapper) |
