@@ -986,6 +986,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10005 | [Digicert Exporter](https://github.com/vareversat/digicert_exporter) |
 | 10006 | [Qsys Exporter](https://github.com/llamafilm/qsys-plugin-prometheus-exporter) |
 | 10007 | [Time of Use Exporter](https://github.com/benclapp/time_of_use_exporter) |
+| 10008 | [Ceph NVMe-oF Exporter](https://github.com/ceph/ceph-nvmeof) |
 | 10010 | [Herpstat SpyderWeb Exporter](https://github.com/jjack/herpstat_spyderweb_exporter) |
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
