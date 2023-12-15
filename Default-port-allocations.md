@@ -559,7 +559,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9627 | [Artifactory Exporter](https://github.com/mikejoh/artifactory-exporter) |
 | 9628 | [Solace PubSub+ Exporter](https://github.com/dabgmx/solace_exporter) |
 | 9629 | [Prometheus GitLab notifier](https://github.com/FUSAKLA/prometheus-gitlab-notifier) |
-| 9630 | [nftables exporter](https://github.com/Sheridan/nftables_exporter) |
+| 9630 | [nftables exporter](https://github.com/Sheridan/nftables_exporter) or [FreeBSD pfctl Exporter](https://github.com/tykling/pfctl_exporter)|
 | 9631 | [A OP5 Monitor exporter](https://github.com/opsdis/monitor-exporter) |
 | 9632 | [Belkin Wemo Insight exporter (WIP)](https://github.com/sbates130272/wemo-exporter) |
 | 9633 | [smartctl exporter](https://github.com/Sheridan/smartctl_exporter) |
