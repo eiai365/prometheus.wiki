@@ -989,6 +989,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10008 | [Ceph NVMe-oF Exporter](https://github.com/ceph/ceph-nvmeof) |
 | 10009 | [Shelly Plus Plug Exporter](https://github.com/lukassoo/ShellyExporters) |
 | 10010 | [Herpstat SpyderWeb Exporter](https://github.com/jjack/herpstat_spyderweb_exporter) |
+| 10012 | [dmarc_srg_exporter](https://github.com/h3po/prometheus-dmarc_srg_exporter) |
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
 | 11111 | [Foreman Exporter](https://github.com/fgouteroux/foreman_exporter) |
