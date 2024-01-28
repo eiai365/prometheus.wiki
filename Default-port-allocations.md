@@ -722,7 +722,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9777 | [ufiber-exporter](https://github.com/swoga/ufiber-exporter) |
 | 9778 | [Octopus Energy Exporter](https://github.com/jamie-34254/octoexporter) |
 | 9779 | [Kubernetes Summary Exporter](https://github.com/utilitywarehouse/kube-summary-exporter) |
-| 9780 | [Hitron CODA Cable Modem Exporter](https://github.com/hairyhenderson/hitron_coda_exporter) |
+| 9780 | [Hitron CODA Cable Modem Exporter](https://github.com/hairyhenderson/hitron_coda_exporter) (or [Sagemcom F@st Exporter](https://github.com/hairyhenderson/sagemcom_fast_exporter))|
 | 9781 | [TCP traceroute exporter](https://github.com/jeanfabrice/prometheus-tcptraceroute-exporter) |
 | 9782 | [RabbitMQ cluster operator](https://github.com/rabbitmq/cluster-operator) |
 | 9783 | [ServerTech Exporter](https://github.com/tynany/servertech_exporter) |
