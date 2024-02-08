@@ -997,6 +997,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
 | 10200 | [Hardware Observer Operator](https://github.com/canonical/hardware-observer-operator/) |
 | 11111 | [Foreman Exporter](https://github.com/fgouteroux/foreman_exporter) |
+| 11112 | [Threshold Exporter](https://github.com/fgouteroux/threshold_exporter) |
 | 12345 | [journald-exporter](https://github.com/dead-claudia/journald-exporter) |
 | 15692 | [rabbitmq_prometheus](https://github.com/rabbitmq/rabbitmq-server/tree/master/deps/rabbitmq_prometheus) |
 | 15693 | [silverpeak-prometheus](https://github.com/ipHeaders/silverpeak-prometheus) |
