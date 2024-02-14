@@ -456,6 +456,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9526 | [kafka_lag_exporter](https://github.com/mbode/kafka_lag_exporter) |
 | 9527 | [Netgear Cable Modem Exporter](https://github.com/ickymettle/netgear_cm_exporter) |
 | 9528 | [Total Connect Comfort Exporter](https://github.com/ksanislo/tcc-exporter) |
+| 9528 | [Prusalink Exporter](https://github.com/mmanjos/prometheus-prusalink-exporter)
 | 9529 | [Octoprint exporter](https://github.com/wywywywy/octoprint_exporter) |
 | 9530 | [Custom Prometheus Exporter](https://github.com/marckhouzam/custom-prometheus-exporter) |
 | 9531 | [JFrog Artifactory Exporter](https://github.com/peimanja/artifactory_exporter) |
