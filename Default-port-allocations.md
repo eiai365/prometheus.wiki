@@ -685,12 +685,11 @@ If you do not have a public repository with working code or you do not intend to
 | 9744 | [NSX-T Exporter](https://github.com/jk8s/nsxt_exporter)
 | 9744 | [Waveplus Radon Sensor Exporter](https://github.com/jeremybz/waveplus_exporter) |
 | 9745 | [Cryptowat Exporter](https://github.com/nbarrientos/cryptowat_exporter) |
-| 9747 | [StatusPage Exporter](https://github.com/sergeyshevch/statuspage-exporter) |
-| 9756 | [sma-inverter-exporter](https://github.com/dr0ps/sma_inverter_exporter) |
 | 9746 | [LDAP_exporter.py](https://github.com/CJosso/ldap_exporter.py)
 | 9746 | [supercronic](https://github.com/aptible/supercronic/) |
 | 9747 | [TED5000 Energy monitor exporter](https://github.com/prg3/ted5000_exporter)
 | 9747 | [spectrum_virtualize_exporter](https://github.com/bluecmd/spectrum_virtualize_exporter) |
+| 9747 | [StatusPage Exporter](https://github.com/sergeyshevch/statuspage-exporter) |
 | 9748 | [cloudstats_exporter](https://launchpad.net/cloudstats) |
 | 9749 | [Maddy Mail Server metrics endpoint](https://github.com/foxcpp/maddy) |
 | 9750 | [c-lightning prometheus exporter](https://github.com/lightningd/plugins/tree/master/prometheus) |
@@ -700,6 +699,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9754 | [Libreswan IPsec Traffic Exporter](https://github.com/drabo/ipsec_traffic_exporter) |
 | 9755 | [OpenWeatherMap Exporter](https://github.com/Tenzer/openweathermap-exporter) [[alternative with support for the Air Pollution API](https://github.com/m-rtijn/openweathermap_exporter)]|
 | 9756 | [GitHub API rate limit Exporter](https://github.com/lunarway/github-ratelimit-exporter) |
+| 9756 | [sma-inverter-exporter](https://github.com/dr0ps/sma_inverter_exporter) |
 | 9757 | [Intel® Optane™ PMCE Exporter (aka. IPMCTL Exporter)](https://github.com/intel/ipmctl-exporter) |
 | 9758 | [SUSE Saptune exporter](https://github.com/SUSE/saptune) |
 | 9759 | [AWS Subnet Exporter](https://github.com/xrstf/aws_exporter) |
