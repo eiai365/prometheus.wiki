@@ -562,7 +562,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9629 | [Prometheus GitLab notifier](https://github.com/FUSAKLA/prometheus-gitlab-notifier) |
 | 9630 | [nftables exporter](https://github.com/Sheridan/nftables_exporter) or [FreeBSD pfctl Exporter](https://github.com/tykling/pfctl_exporter)|
 | 9631 | [A OP5 Monitor exporter](https://github.com/opsdis/monitor-exporter) |
-| 9632 | [Belkin Wemo Insight exporter (WIP)](https://github.com/sbates130272/wemo-exporter) |
+| 9632 | [Belkin Wemo Insight exporter (WIP)](https://github.com/sbates130272/wemo-exporter) or [certmonger exporter](https://github.com/yrro/certmonger-exporter)|
 | 9633 | [smartctl exporter](https://github.com/Sheridan/smartctl_exporter) |
 | 9634 | [Aerospike ttl exporter](https://github.com/Alb0t/aerospike-ttl-exporter) |
 | 9635 | [Fail2Ban Exporter](https://github.com/lfuelling/fail2ban-exporter)
