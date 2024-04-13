@@ -713,7 +713,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9767 | [FreeBSD RCTL Exporter](https://github.com/yo000/rctl_exporter) |
 | 9768 | [DockerHub Ratelimit Exporter](https://github.com/dohq/dockerhub_ratelimit_exporter) |
 | 9769 | [Altaro Backup Exporter](https://github.com/raph2i/altaro_backup_exporter) |
-| 9770 | [Hilink exporter](https://github.com/eliecharra/hilink-exporter) |
+| 9770 | [Hilink exporter](https://github.com/eliecharra/hilink-exporter), [rsync.net exporter](https://github.com/yrro/rsync.net-exporter) |
 | 9771 | [Synology Backup Exporter](https://github.com/raph2i/synology_backup_exporter) |
 | 9772 | [NJmon Exporter](https://github.com/crooks/njmon_exporter) |
 | 9773 | [Philips Hue Exporter](https://github.com/aexel90/hue_exporter) |
