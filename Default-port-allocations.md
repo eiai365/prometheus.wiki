@@ -529,7 +529,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9596 | [Azure Elastic SQL Exporter](https://github.com/benclapp/azure_elastic_sql_exporter) |
 | 9597 | [GitHub Vulnerability Alerts Exporter](https://github.com/ZeitOnline/github_vulnerability_exporter) |
 | 9598 | [Vector Logs & Metrics Router Exporter](https://github.com/timberio/vector) |
-| 9599 | [Pirograph Exporter ](https://github.com/marco-m/pirograph) |
+| 9599 | [Pirograph Exporter](https://github.com/marco-m/pirograph), [Liquidsoap](https://www.liquidsoap.info) |
 | 9600 | [CircleCI Exporter](https://github.com/kronostechnologies/prometheus-exporter-circleci) |
 | 9601 | [MessageBird Exporter](https://github.com/roaldnefs/messagebird_exporter) |
 | 9602 | [Modbus Exporter](https://github.com/RichiH/modbus_exporter) |
