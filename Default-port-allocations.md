@@ -717,6 +717,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9771 | [Synology Backup Exporter](https://github.com/raph2i/synology_backup_exporter) |
 | 9772 | [NJmon Exporter](https://github.com/crooks/njmon_exporter) |
 | 9773 | [Philips Hue Exporter](https://github.com/aexel90/hue_exporter) |
+| 9773 | [SHA Exporter](https://github.com/crooks/sha_exporter) |
 | 9774 | [MP707 exporter](https://github.com/nradchenko/mp707_exporter) |
 | 9775 | [GitLab CI Server Exporter](https://gitlab.com/rsrchboy/gitlab_ciserver_exporter) |
 | 9776 | [alertmanager-filter](https://github.com/swoga/alertmanager-filter) |
