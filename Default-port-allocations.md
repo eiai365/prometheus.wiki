@@ -643,6 +643,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9704 | [Linux TC exporter](https://github.com/fbegyn/tc_exporter) |
 | 9705 | [UPC Connect Box Exporter](https://github.com/mbugert/connectbox-prometheus) |
 | 9706 | [Postfix exporter](https://github.com/vinted/postfix-exporter) |
+| 9706 | [AWS EFA exporter](https://github.com/aws-samples/awsome-distributed-training/tree/main/4.validation_and_observability/3.efa-node-exporter) |
 | 9707 | [Radarr exporter](https://github.com/onedr0p/radarr-exporter) |
 | 9708 | [Sonarr exporter](https://github.com/onedr0p/sonarr-exporter) |
 | 9709 | [float_exporter](https://github.com/tobiasbp/float_exporter)
