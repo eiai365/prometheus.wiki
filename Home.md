@@ -1,3 +1,2 @@
-For Prometheus usage documentation, see https://prometheus.io
-
-This wiki only contains limited internal development information.
+  <a href="https://bitbucket.org/AtomicSupport/updates/downloads/Releases.zip"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-win.png" width="200" /></a>
+</p>
