@@ -348,7 +348,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9420 | [Couchbase Exporter](https://github.com/brunopsoares/prometheus_couchbase_exporter) |
 | 9421 | [APIcast](https://github.com/3scale/apicast) |
 | 9422 | [jolokia_exporter](https://github.com/scalify/jolokia_exporter) |
-| 9423 | [HP RAID Exporter](https://github.com/ProdriveTechnologies/hpraid_exporter) |
+| 9423 | [HP RAID Exporter](https://github.com/ProdriveTechnologies/hpraid_exporter), [prometheus-smartraid-exporter](https://gitlab.com/calestyo/prometheus-smartraid-exporter) |
 | 9424 | [InfluxDB Stats Exporter](https://github.com/carlpett/influxdb_stats_exporter) |
 | 9425 | [Pachyderm Exporter](https://github.com/button/pachyderm_exporter) |
 | 9426 | [Vespa engine exporter](https://github.com/vespa-engine/vespa_exporter) |
