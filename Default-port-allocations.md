@@ -1004,6 +1004,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10018 | [Repquota disk quota information](https://forge.univ-lyon1.fr/nbgrader/prometheus-repquota-exporter) |
 | 10019 | [Proxmox Backup Server Exporter](https://github.com/natrontech/pbs-exporter) |
 | 10020 | [Youtube Exporter](https://github.com/coolapso/prometheus-youtube-exporter) |
+| 10021 | [pmacct-exporter](https://crates.io/crates/pmacct-prometheus)
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
