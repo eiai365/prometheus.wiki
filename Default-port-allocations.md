@@ -1008,9 +1008,10 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10022 | [Shelly Plus 1 PM Exporter](https://github.com/lukassoo/ShellyExporters) |
 | 10023 | [fishymetrics](https://github.com/Comcast/fishymetrics) |
 | 10024 | [Shelly Plus PM Mini Exporter](https://github.com/lukassoo/ShellyExporters) |
-| 10025 | FREE |
+| 10025 | [Bsky Firehose Exporter](https://github.com/benclapp/bsky_firehose_exporter) |
 | 10026 | [mcexport](https://github.com/scrayosnet/mcexport) (Minecraft Probing Exporter) |
 | 10027 | [osm2pgsql-replication](https://github.com/openstreetmap/prometheus-exporters/tree/main/exporters/osm2pgsql) (osm2pgsql replication) |
+| 10028 | FREE |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
