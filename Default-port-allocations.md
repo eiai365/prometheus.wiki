@@ -63,6 +63,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9141 | [Zookeeper exporter](https://github.com/carlpett/zookeeper_exporter) |
 | 9141 | [Ping Exporter](https://github.com/wbollock/ping_exporter) |
 | 9142 | [BIG-IP exporter](https://github.com/ExpressenAB/bigip_exporter) |
+| 9142 | [BIG-IP Exporter](https://github.com/txst-sysops/prometheus-exporter-bigip) (forked, WIP) |
 | 9143 | [Cloudmonitor exporter](https://github.com/ExpressenAB/cloudmonitor_exporter) |
 | 9144 | [grok_exporter](https://github.com/fstab/grok_exporter) |
 | 9145 | [Aerospike exporter](https://github.com/alicebob/asprom) |
@@ -95,7 +96,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9171 | [GitHub Exporter](https://github.com/githubexporter/github-exporter) [[alternative](https://github.com/jkroepke/github_exporter)] |
 | 9172 | [Script Exporter](https://github.com/adhocteam/script_exporter) |
 | 9173 | [Rancher Exporter](https://github.com/infinityworksltd/prometheus-rancher-exporter) |
-| 9173 | [BIG-IP Exporter](https://github.com/txst-sysops/prometheus-exporter-bigip) (WIP) |
 | 9174 | [Docker-Cloud Exporter](https://github.com/infinityworksltd/docker-cloud-exporter) |
 | 9175 | [Saltstack exporter](https://github.com/BonnierNews/saltstack_exporter) |
 | 9176 | [OpenVPN exporter](https://github.com/kumina/openvpn_exporter) |
