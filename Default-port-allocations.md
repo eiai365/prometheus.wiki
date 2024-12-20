@@ -300,7 +300,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9373 | [GCP Service Discovery](https://github.com/m-lab/gcp-service-discovery) |
 | 9374 | ["Smokeping" prober"](https://github.com/SuperQ/smokeping_exporter) |
 | 9375 | [Particle Exporter](https://github.com/DazWilkin/particle-exporter) |
-| 9376 | [Falco](https://github.com/falcosecurity/falco) |
+| 9376 | [falco-exporter](https://github.com/falcosecurity/falco-exporter) (deprecated) |
 | 9377 | [Cisco ACI Exporter](https://github.com/RavuAlHemio/prometheus_aci_exporter) |
 | 9378 | [etcd gRPC Proxy Exporter](https://github.com/coreos/etcd) |
 | 9379 | [etcd Exporter](https://github.com/coreos/etcd) |
@@ -971,6 +971,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 6060 | [Crowdsec Exporter](https://docs.crowdsec.net/Crowdsec/v1/observability/prometheus/)
 | 7300 | [MidoNet agent](https://github.com/midonet/midonet) |
 | 7355 | [CS:GO Exporter](https://github.com/kinduff/csgo_exporter) |
+| 8765 | [Falco](https://github.com/falcosecurity/falco) |
 | 8080 | [cAdvisor (Container Advisor)](https://github.com/google/cadvisor) / [Traefik](https://docs.traefik.io/observability/metrics/prometheus/) |
 | 8082 | [trickster](https://github.com/Comcast/trickster) |
 | 8088 | [Fawkes](https://www.fawkesrobotics.org) |
