@@ -444,7 +444,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9513 | [OpenConfig Streaming Telemetry Exporter](https://github.com/exaring/openconfig-streaming-telemetry-exporter) |
 | 9514 | [App Stores exporter](https://github.com/timoa/app-stores-prometheus-exporter) (Google Play & Itunes) |
 | 9515 | [swarm-exporter](https://github.com/jeinwag/swarm-exporter) |
-| 9516 | [Prometheus Speedtest Exporter](https://github.com/jeanralphaviles/prometheus_speedtest) |
+| 9516 | [Prometheus Speedtest Exporter](https://github.com/jeanralphaviles/prometheus_speedtest) (or [prometheus-speedtest-exporter](https://github.com/lpicanco/prometheus-speedtest-exporter) in Rust) |
 | 9517 | [Matroschka Prober](https://github.com/exaring/matroschka-prober) |
 | 9518 | [Crypto Stock Exchange's Funds Exporter](https://github.com/a0s/crypto-funds-exporter) |
 | 9519 | [Acurite Exporter](https://github.com/kadaan/acurite_exporter) |
