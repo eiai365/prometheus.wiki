@@ -1015,6 +1015,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10027 | [osm2pgsql-replication](https://github.com/openstreetmap/prometheus-exporters/tree/main/exporters/osm2pgsql) (osm2pgsql replication) |
 | 10028 | [Shelly EM Exporter](https://github.com/lukassoo/ShellyExporters) |
 | 10029 | [rasdaemon Exporter](https://github.com/sanecz/prometheus-rasdaemon-exporter) |
+| 10030 | [dcexport](https://github.com/scrayosnet/dcexport) (Discord Guild Exporter) |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
