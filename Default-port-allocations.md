@@ -378,6 +378,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9449 | [OMERO.server Exporter ](https://github.com/ome/omero-prometheus-tools) |
 | 9450 | [Habitat Exporter](https://github.com/chef/habitat_exporter) |
 | 9451 | [Reindexer Exporter](https://github.com/igtulm/reindexer_exporter) |
+| 9451 | [Starlink Exporter](https://github.com/joshuasing/starlink_exporter) |
 | 9452 | [FreeBSD Jail Exporter](https://github.com/phyber/jail_exporter) |
 | 9453 | [midonet-kubernetes](https://github.com/midonet/midonet-kubernetes) |
 | 9454 | [NVIDIA SMI Exporter](https://github.com/a0s/nvidia-smi-exporter) |
