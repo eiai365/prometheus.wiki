@@ -1028,6 +1028,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 11112 | [Threshold Exporter](https://github.com/fgouteroux/threshold_exporter) |
 | 12345 | [journald-exporter](https://github.com/dead-claudia/journald-exporter) |
 | 15692 | [rabbitmq_prometheus](https://github.com/rabbitmq/rabbitmq-server/tree/master/deps/rabbitmq_prometheus) |
+| 15353 | [dns_exporter](https://github.com/tykling/dns_exporter) |
 | 15693 | [silverpeak-prometheus](https://github.com/ipHeaders/silverpeak-prometheus) |
 | 16995 | [Storidge exporter](https://github.com/Storidge/cio-user-docs/blob/master/integrations/prometheus.md) |
 | 17871 | [qBittorrent Exporter](https://github.com/caseyscarborough/qbittorrent-exporter) |
