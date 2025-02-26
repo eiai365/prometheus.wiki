@@ -250,7 +250,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9323 | [Docker Prometheus Metrics](https://github.com/docker/docker) under `/metrics` endpoint |
 | 9324 | [Bird Routing Daemon Exporter](https://github.com/czerwonk/bird_exporter) |
 | 9325 | [oVirt Exporter](https://github.com/czerwonk/ovirt_exporter) |
-| 9326 | [JunOS Exporter](https://github.com/czerwonk/junos_exporter) |
+| 9326 | [JunOS Exporter](https://github.com/czerwonk/junos_exporter) [[alternative](https://github.com/minefuto/junos-exporter)] |
 | 9327 | [S3 Exporter](https://github.com/jamotion/s3-exporter) |
 | 9328 | [OpenLDAP syncrepl Exporter](https://github.com/ThoreKr/syncrepl_exporter) |
 | 9329 | [CUPS Exporter](https://github.com/ThoreKr/cups_exporter) |
