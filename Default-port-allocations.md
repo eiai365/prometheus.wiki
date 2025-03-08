@@ -830,7 +830,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9879 | [Prometheus VMware ESXi exporter](https://github.com/devinotelecom/prometheus-vmware-exporter) yet to be updated [PR](https://github.com/devinotelecom/prometheus-vmware-exporter/pull/22) |
 | 9880 | [lanstats_exporter](https://github.com/shusugmt/lanstats_exporter) |
 | 9881 | [RADIUS exporter](https://github.com/devon-mar/radius-exporter) |
-| 9882 | [PODMAN exporter](https://github.com/navidys/podman_exporter) |
+| 9882 | [PODMAN exporter](https://github.com/containers/prometheus-podman-exporter) |
 | 9883 | [Prometheus HTML exporter](https://github.com/GusAntoniassi/prometheus-html-exporter) (under development) |
 | 9884 | [Borg backup exporter](https://github.com/k0ral/borg-exporter) |
 | 9885 | [Tesla exporter](https://github.com/wywywywy/tesla-prometheus-exporter) |
