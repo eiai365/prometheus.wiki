@@ -970,6 +970,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 5006 | [Neptune Fusion Apex Exporter](https://github.com/dl-romero/neptune_exporter) |
 | 5555 | [prometheus-jdbc-exporter](https://github.com/sysco-middleware/prometheus-jdbc-exporter), any Java DB driver |
 | 6060 | [Crowdsec Exporter](https://docs.crowdsec.net/Crowdsec/v1/observability/prometheus/)
+| 7100 | [Scraparr](https://github.com/thecfu/scraparr) |
 | 7300 | [MidoNet agent](https://github.com/midonet/midonet) |
 | 7355 | [CS:GO Exporter](https://github.com/kinduff/csgo_exporter) |
 | 8765 | [Falco](https://github.com/falcosecurity/falco) |
@@ -1047,4 +1048,3 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 44322 | [Performance Co-Pilot exporter](https://man7.org/linux/man-pages/man3/pmwebapi.3.html) |
 | 44323 | [PCP exporter](https://github.com/performancecopilot/pcp/blob/master/man/man3/pmwebapi.3) |
 | 61091 | [DCOS exporter](https://docs.d2iq.com/mesosphere/dcos/1.13/metrics/) |
-| 7100 | [Scraparr](https://github.com/thecfu/scraparr) |
