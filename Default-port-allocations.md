@@ -1047,3 +1047,4 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 44322 | [Performance Co-Pilot exporter](https://man7.org/linux/man-pages/man3/pmwebapi.3.html) |
 | 44323 | [PCP exporter](https://github.com/performancecopilot/pcp/blob/master/man/man3/pmwebapi.3) |
 | 61091 | [DCOS exporter](https://docs.d2iq.com/mesosphere/dcos/1.13/metrics/) |
+| 7100 | [Scraparr](https://github.com/thecfu/scraparr) |
