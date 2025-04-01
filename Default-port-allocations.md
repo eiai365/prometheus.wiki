@@ -1020,6 +1020,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10030 | [dcexport](https://github.com/scrayosnet/dcexport) (Discord Guild Exporter) |
 | 10031 | [OpenCTI Exporter](https://github.com/weisshorn-cyd/opencti_exporter) |
 | 10032 | [Self Service Portal Exporter](https://github.com/freefd/ssp-exporter) |
+| 10033 | [ioping prober](https://github.com/dalees/ioping_prober) |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
