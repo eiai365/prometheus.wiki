@@ -265,8 +265,6 @@ If you do not have a public repository with working code or you do not intend to
 | 9338 | [cAdvisor (Container Advisor) alternate port](https://github.com/google/cadvisor) |
 | 9339 | FREE |
 | 9340 | [S3 Exporter](https://github.com/hnln-dev/s3-exporter) [[alternative](https://github.com/ribbybibby/s3_exporter)]
-| 9339 | [AWS S3 Exporter](https://github.com/ribbybibby/s3_exporter) |
-| 9340 | [(Financial) Quotes Exporter](https://github.com/marcopaganini/quotes-exporter) |
 | 9341 | [slurm exporter](https://github.com/vpenso/prometheus-slurm-exporter) |
 | 9342 | [FRR Exporter](https://github.com/tynany/frr_exporter) |
 | 9343 | [GridServer Exporter](https://github.com/mhale/gridserver-exporter) |
