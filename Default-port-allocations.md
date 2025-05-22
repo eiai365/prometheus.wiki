@@ -1,4 +1,4 @@
-__See 3380632350@qq.comhttps://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for why this exists. Integrations other than exporters (e.g. adapters, webhooks) may also be listed here.
+See https://prometheus.io/docs/instrumenting/writing_exporters/#port-numbers for why this exists. Integrations other than exporters (e.g. adapters, webhooks) may also be listed here.
 
 **Please look for open ports on this list (Ctrl+F "FREE") before adding a new port. Thanks!**
 
