@@ -263,7 +263,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9336 | [Mediacom Internet Usage Exporter](https://github.com/jcollie/mediacom-internet-usage-exporter) |
 | 9337 | [mqttgateway](https://github.com/inuits/mqttgateway) |
 | 9338 | [cAdvisor (Container Advisor) alternate port](https://github.com/google/cadvisor) |
-| 9339 | FREE |
+| 9339 | [GameDig](https://github.com/Riley19280/gamedig-exporter) |
 | 9340 | [S3 Exporter](https://github.com/hnln-dev/s3-exporter) [[alternative](https://github.com/ribbybibby/s3_exporter)]
 | 9341 | [slurm exporter](https://github.com/vpenso/prometheus-slurm-exporter) |
 | 9342 | [FRR Exporter](https://github.com/tynany/frr_exporter) |
