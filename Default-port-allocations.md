@@ -327,6 +327,7 @@ If you do not have a public repository with working code or you do not intend to
 | 9398 | [Open Hardware Monitor Exporter](https://github.com/rgl/OpenHardwareMonitorExporter) |
 | 9399 | [Prometheus SQL Exporter](https://github.com/free/sql_exporter) |
 | 9400 | [RIPE Atlas Exporter](https://github.com/czerwonk/atlas_exporter) |
+| 9400 | [Prometheus TWCli Exporter](https://github.com/pritpal-sabharwal/prometheus-twcli-exporter) |
 | 9401 | [1-Wire Exporter](https://github.com/bugroger/onewire-exporter) |
 | 9402 | [Google Cloud Platform Exporter](https://github.com/DazWilkin/gcp-exporter) |
 | 9403 | [Zerto Exporter](https://github.com/claranet/zerto-exporter) |
