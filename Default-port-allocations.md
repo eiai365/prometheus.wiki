@@ -1046,6 +1046,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 18899 | [Solana Wallet Exporter](https://github.com/solbound-dev/solana_wallet_exporter) |
 | 19091 | [Transmission Exporter](https://github.com/metalmatze/transmission-exporter) |
 | 19309 | [Mail TLSA Check Exporter](https://github.com/ietf-tools/mail-tlsa-check-exporter) |
+| 19500 | [Medusa Exporter for Apache Cassandra](https://github.com/woblerr/medusa_exporter) |
 | 19854 | [gpbackup Exporter](https://github.com/woblerr/gpbackup_exporter)
 | 19999 | [Netdata](https://github.com/firehol/netdata) |
 | 24231 | [Fluent Plugin for Prometheus](https://github.com/kazegusuri/fluent-plugin-prometheus) |
