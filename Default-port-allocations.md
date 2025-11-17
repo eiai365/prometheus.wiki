@@ -1038,6 +1038,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10998 | [E3DC Power Management System Exporter](https://github.com/MatrixCrawler/E3DC-Prometheus-Exporter)
 | 11111 | [Foreman Exporter](https://github.com/fgouteroux/foreman_exporter) |
 | 11112 | [Threshold Exporter](https://github.com/fgouteroux/threshold_exporter) |
+| 12000 | [dptech_exporter](https://github.com/dptech-dev/dptech_exporter) |
 | 12345 | [journald-exporter](https://github.com/dead-claudia/journald-exporter) |
 | 15692 | [rabbitmq_prometheus](https://github.com/rabbitmq/rabbitmq-server/tree/master/deps/rabbitmq_prometheus) |
 | 15353 | [dns_exporter](https://github.com/tykling/dns_exporter) |
