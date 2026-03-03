@@ -1032,6 +1032,8 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10038 | [Juniper Mist Exporter](https://github.com/gregwight/mistexporter) |
 | 10039 | [Cisco Catalyst 9800 Wireless Controller Exporter](https://github.com/umatare5/cisco-wnc-exporter) |
 | 10040 | [usbmon Exporter](https://github.com/holesch/usbmon-exporter) |
+| 10041 | [User Sessions Exporter](https://github.com/paragm/user_session_exporter) |
+| 10042 | [Topology Discovery Exporter](https://github.com/paragm/topology_discovery_exporter) |
 | 10080 | UNALLOCATED (To avoid collision with [Amanda](https://www.amanda.org/) and [blocked by web browsers](https://github.com/whatwg/fetch/pull/1214)
 | 10100 | [aws_quota_exporter](https://github.com/emylincon/aws_quota_exporter) |
 | 10101 | [Prometheus Android Exporter](https://github.com/birdthedeveloper/prometheus-android-exporter) |
