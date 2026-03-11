@@ -981,6 +981,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 8088 | [Fawkes](https://www.fawkesrobotics.org) |
 | 8089 | [prom2teams](https://github.com/idealista/prom2teams) |
 | 8181 | [UptimeScope](https://github.com/PyraScope/uptime-scope) |
+| 8182 | [KeywordScope](https://github.com/PyraScope/keyword-scope) |
 | 8292 | [Phabricator webhook for Alertmanager](https://github.com/knyar/phalerts) |
 | 8404 | [HA Proxy (v2+)](https://www.haproxy.com/blog/haproxy-exposes-a-prometheus-metrics-endpoint/) |
 | 9001 | [freeRouter exporter](http://freerouter.nop.hu/) |
