@@ -1015,7 +1015,7 @@ Add new exporters above. If there's a gap try to fill it, otherwise add 1 to the
 | 10020 | [Youtube Exporter](https://github.com/coolapso/prometheus-youtube-exporter) |
 | 10021 | [pmacct-exporter](https://crates.io/crates/pmacct-prometheus)
 | 10022 | [Shelly Plus 1 PM Exporter](https://github.com/lukassoo/ShellyExporters) |
-| 10023 | [fishymetrics](https://github.com/Comcast/fishymetrics) |
+| 10023 | [fishymetrics](https://github.com/Comcast/fishymetrics) BMC metrics via Redfish|
 | 10024 | [Shelly Plus PM Mini Exporter](https://github.com/lukassoo/ShellyExporters) |
 | 10025 | [Bsky Firehose Exporter](https://github.com/benclapp/bsky_firehose_exporter) |
 | 10026 | [mcexport](https://github.com/scrayosnet/mcexport) (Minecraft Probing Exporter) |
